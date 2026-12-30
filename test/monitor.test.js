@@ -178,10 +178,12 @@ test('IG 短影片觀看數', () => {
 });
 
 test('近 14 天清單：不含海巡，標出紀錄不滿 14 天的來源', () => {
-  const d = { feeds: { 'a:ig': { coverFrom: start }, 'a:th_post': { coverFrom: 0 }, 'a:yt_post': { coverFrom: 0 } }, items: [
+  const d = { feeds: { 'a:ig': { coverFrom: start }, 'a:th_post': { coverFrom: 0 }, 'a:yt_post': { coverFrom: 0 }, 'a:yt_video': { coverFrom: 0 }, 'a:yt_live': { coverFrom: 0 } }, items: [
     { a: 'a', type: 'yt_video', t: start }, { a: 'a', type: 'th_reply', t: start }, { a: 'b', type: 'yt_video', t: start },
     { a: 'a', type: 'ig_post', t: start - 13 * D }, { a: 'a', type: 'ig_post', t: start - 13 * D - 1 }] };
   const r = recent(d, 'a', day);
   assert.equal(r.items.length, 2);
   assert.deepEqual(r.short, ['IG']);
+  assert.equal(recent(d, 'a', day, 7).items.length, 1);
+  assert.equal(recent(d, 'a', day, 30).items.length, 3);
 });

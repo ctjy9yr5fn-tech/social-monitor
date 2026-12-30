@@ -70,6 +70,7 @@ dialog[open]{display:flex;flex-direction:column}
 .pt div{display:flex;justify-content:space-between;align-items:center;gap:10px}.pt h2{margin:0;font-size:24px;line-height:1.2;font-weight:900}
 .pt button{min-height:44px;padding:0 14px;border:2px solid var(--on);border-radius:22px;font-weight:700;font-size:15px;flex:none}
 .pt [aria-pressed=true]{background:var(--on);color:var(--sun)}
+.pt .range{display:flex;gap:6px;margin-right:auto}
 .pt nav{display:flex;gap:6px;overflow-x:auto;margin:10px -16px 0;padding:0 16px 4px}
 .pt p{margin:8px 0 0;font-size:15px;font-weight:700}
 #plist{overflow-y:auto;flex:1;padding:0 16px 16px}
@@ -92,6 +93,7 @@ footer{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:13px;
 footer p{flex:1 1 100%;margin:0 0 4px;font-size:15px;color:var(--ink)}
 footer span{display:flex;align-items:center;gap:6px}footer .cell{height:auto}footer .cell i{width:20px;height:20px;font-size:11px;box-shadow:none}
 @media(max-width:640px){
+.pt div{flex-wrap:wrap}.pt h2{flex:1}.pt .range{order:1;flex:1 1 100%}.pt .range button{flex:1}
 .pi{grid-template-columns:minmax(0,1fr) repeat(3,44px);gap:0 4px}.pi a{font-size:15px}.pi>.num{font-size:13px}#plist{padding:0 12px 12px}
 header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 1 100%}
 .row{grid-template-columns:46px repeat(9,minmax(0,1fr));padding:5px 4px}.head{padding:0 4px}.names{padding:5px 4px 0}.head svg{display:none}.head span{margin:0 1px}
@@ -109,7 +111,7 @@ header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 
 <p id="warn" hidden></p>
 <div id="board"></div>
 <footer>
-<p><strong>怎麼看內容：</strong>點任何一顆有數字的章，下方會展開當天發布的時間、標題、觀看數、讚數和留言數；再點標題，打開原本的影片或貼文。點<strong>名字</strong>可以看那個人近 14 天的所有內容和數據。</p>
+<p><strong>怎麼看內容：</strong>點任何一顆有數字的章，下方會展開當天發布的時間、標題、觀看數、讚數和留言數；再點標題，打開原本的影片或貼文。點<strong>名字</strong>可以看那個人近 7、14 或 30 天的所有內容和數據。</p>
 <span><b class="cell yes Instagram"><i class="num">3</i></b>更新 3 則（+ 是至少）</span>
 <span><b class="cell yes Instagram"><i>✓</i></b>有發限動（IG 不公開則數）</span>
 <span><b class="cell maybe Instagram"><i>有</i></b>目前有限動，午夜後確定是哪天發的</span>
@@ -236,18 +238,25 @@ let person = null;
 const big = n => n >= 10000 ? (n / 10000).toFixed(1).replace(/\.0$/, '') + '萬' : n.toLocaleString();
 
 function openPerson(acc) {
-  person = { acc, type: '', by: 't' };
+  person = { acc, type: '', by: 't', days: person?.days ?? 14 };
   drawPerson();
   $('person').showModal();
 }
 function drawPerson() {
-  const { acc, type, by } = person, box = $('person');
-  const { items: all, short } = recent(data, acc.id, dayOf(Date.now()));
+  const { acc, type, by, days } = person, box = $('person');
+  const { items: all, short } = recent(data, acc.id, dayOf(Date.now()), days);
   const items = all.filter(i => !type || i.type === type).sort((a, b) => (b[by] ?? -1) - (a[by] ?? -1) || b.t - a.t);
-  const top = el('div', 'pt'), line = el('div'), close = el('button', '', '關閉'), h = el('h2', '', `${acc.name}　近 ${LIST_DAYS} 天`), pick = el('nav');
+  const top = el('div', 'pt'), line = el('div'), close = el('button', '', '關閉'), h = el('h2', '', acc.name), pick = el('nav'), range = el('span', 'range');
   h.id = 'pname';
   close.onclick = () => box.close();
-  line.append(h, close);
+  for (const n of LIST_DAYS) {
+    const b = el('button', '', `${n} 天`);
+    b.id = 'pr-' + n;
+    b.setAttribute('aria-pressed', n === days);
+    b.onclick = () => { person.days = n; if (!recent(data, acc.id, dayOf(Date.now()), n).items.some(i => i.type === person.type)) person.type = ''; again(b.id); };
+    range.append(b);
+  }
+  line.append(h, range, close);
   pick.setAttribute('aria-label', '篩選類型');
   const again = id => { const x = pick.scrollLeft; drawPerson(); box.querySelector('nav').scrollLeft = x; $(id).focus({ preventScroll: true }); };
   for (const [id, name] of [['', '全部'], ...Object.entries(SHORT_NAME)]) {
@@ -344,7 +353,7 @@ function draw() {
   for (const ty of TYPES) names.append(el('span', '', { 長影片: '長片', 短影片: '短片', 海巡回覆: '海巡' }[ty.name] || ty.name));
   members.forEach((acc, r) => {
     const row = el('div', 'row'), who = el('button', 'who'), label = el('span');
-    who.setAttribute('aria-label', `看${acc.name}近 ${LIST_DAYS} 天的所有內容`);
+    who.setAttribute('aria-label', `看${acc.name}最近的所有內容`);
     who.onclick = () => openPerson(acc);
     let shown = null, done = 0;
     row.append(who);

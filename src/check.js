@@ -6,7 +6,8 @@ import { mergeFeed, mergeStory, mergeFans, prune } from './store.js';
 const root = new URL('../', import.meta.url);
 const DATA = new URL('site/data.json', root);
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
-const SHORTS_BACKFILL = 14 * 864e5;
+const SHORTS_BACKFILL = 30 * 864e5;
+const SHORTS_NEW = 10; // 14 天前的舊 Shorts 每輪每人最多補查幾支，分批補齊
 const now = Date.now();
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -76,6 +77,7 @@ async function youtube(acc, known) {
     yt_video: await tab(videos, 'videos', c => P.ytVideos(c, now).map(refine)),
     yt_short: await tab(shorts, 'shorts', async c => {
       const out = [];
+      let old = 0;
       for (const s of P.ytShorts(c)) {
         let it = known.get(s.id) ? { ...s, t: known.get(s.id).t, approx: known.get(s.id).approx } : s;
         it = refine(it);
@@ -88,7 +90,8 @@ async function youtube(acc, known) {
           it = { ...s, ...time };
         }
         out.push(it);
-        if (it.t < now - SHORTS_BACKFILL) break;
+        if (it.t < now - 14 * 864e5 && !known.get(s.id)) old++;
+        if (it.t < now - SHORTS_BACKFILL || old >= SHORTS_NEW) break;
       }
       return out;
     }),
@@ -137,11 +140,11 @@ let db = { items: [], feeds: {} };
 try { db = JSON.parse(await readFile(DATA, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
 const known = new Map(db.items.map(i => [i.id, i]));
 
-// 3 天內：越新越常更新（最久 6 小時一次）；3~14 天：YT 一天一次、IG 四天一次；更舊就停
-const isDue = (type, slow) => i => {
+// 3 天內：越新越常更新（最久 6 小時一次）；3~14 天：YT 一天一次、IG 四天一次；14~30 天再放慢成 1/7、1/3；更舊就停
+const isDue = (type, slow, slower) => i => {
   const age = now - i.t;
-  if (!type.test(i.type) || age > 14 * 864e5) return false;
-  const every = age < 3 * 864e5 ? Math.min(6 * 36e5, Math.max(25 * 6e4, age / 6)) : slow;
+  if (!type.test(i.type) || age > 30 * 864e5) return false;
+  const every = age < 3 * 864e5 ? Math.min(6 * 36e5, Math.max(25 * 6e4, age / 6)) : age < 14 * 864e5 ? slow : slower;
   return now - (i.statsAt ?? 0) > every;
 };
 const oldest = (a, b) => (a.statsAt ?? 0) - (b.statsAt ?? 0) || b.t - a.t;
@@ -172,7 +175,7 @@ try {
   });
 
   // IG 短影片的觀看數要逐支查。IG 查太快會限流，所以放在最後、慢慢查，一被限流就停，下一輪再補
-  const reels = db.items.filter(isDue(/^ig_reel$/, 4 * 864e5)).sort(oldest).slice(0, 8);
+  const reels = db.items.filter(isDue(/^ig_reel$/, 4 * 864e5, 12 * 864e5)).sort(oldest).slice(0, 8);
   let ok = 0, stop = '';
   for (const i of reels) {
     try {
@@ -192,7 +195,7 @@ try {
 } finally { await browser.close(); }
 
 // 影片讚數／留言數要逐支查
-const due = db.items.filter(isDue(/^yt_(video|short|live)$/, 864e5)).sort(oldest).slice(0, 60);
+const due = db.items.filter(isDue(/^yt_(video|short|live)$/, 864e5, 7 * 864e5)).sort(oldest).slice(0, 60);
 let failed = 0;
 await Promise.all(due.map(async i => {
   try {

@@ -58,13 +58,13 @@ export function cell(data, account, type, day) {
   return { state: 'wait', items };
 }
 
-// 某人近 14 天的內容（海巡回覆不算）
-export const LIST_DAYS = 14;
-export function recent(data, account, today) {
-  const from = today - LIST_DAYS + 1;
+// 某人近幾天的內容（海巡回覆不算）
+export const LIST_DAYS = [7, 14, 30];
+export function recent(data, account, today, span = 14) {
+  const from = today - span + 1;
   const items = data.items.filter(i => i.a === account && i.type !== 'th_reply' && dayOf(i.t) >= from && dayOf(i.t) <= today);
-  // 開始監控前看不到的部分：列出哪些來源的紀錄不滿 14 天
-  const short = [['ig', 'IG'], ['th_post', 'Threads'], ['yt_post', 'YT 貼文']]
+  // 開始監控前看不到的部分：列出哪些來源的紀錄不滿這段期間
+  const short = [['ig', 'IG'], ['th_post', 'Threads'], ['yt_post', 'YT 貼文'], ['yt_video', 'YT 長片'], ['yt_live', 'YT 直播']]
     .filter(([f]) => { const c = data.feeds[`${account}:${f}`]?.coverFrom; return c == null || c > dayStart(from); }).map(([, name]) => name);
   return { items, short };
 }
