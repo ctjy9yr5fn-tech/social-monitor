@@ -128,7 +128,7 @@ function detail(acc, type, c) {
   const ul = el('ul');
   const like = type.group === 'Threads' ? '愛心' : '讚';
   const sum = k => c.items.some(i => i[k] != null) ? c.items.reduce((n, i) => n + (i[k] ?? 0), 0) : null;
-  const num = n => (n >= 1000 ? '約 ' : '') + n.toLocaleString();
+  const num = n => (n >= 1000 && type.group === 'YouTube' ? '約 ' : '') + n.toLocaleString();
   const totals = [sum('views') != null && `觀看 ${num(sum('views'))}`, sum('likes') != null && `${like} ${sum('likes')}`, sum('comments') != null && `留言 ${sum('comments')}`].filter(Boolean);
   if (totals.length && c.items.length > 1) box.firstChild.textContent += `　合計 ${totals.join('　')}`;
   const hm = t => fmt(t, { hour: '2-digit', minute: '2-digit' });

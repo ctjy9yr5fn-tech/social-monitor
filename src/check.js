@@ -137,6 +137,10 @@ let db = { items: [], feeds: {} };
 try { db = JSON.parse(await readFile(DATA, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
 const known = new Map(db.items.map(i => [i.id, i]));
 
+const isDue = type => i => type.test(i.type) && now - i.t < 3 * 864e5
+  && now - (i.statsAt ?? 0) > Math.min(6 * 36e5, Math.max(25 * 6e4, (now - i.t) / 6));
+const oldest = (a, b) => (a.statsAt ?? 0) - (b.statsAt ?? 0) || b.t - a.t;
+
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || undefined });
 try {
   const [yt, meta] = await Promise.all([
@@ -161,12 +165,29 @@ try {
       console.log(`${a.name} ${name}: ${result.error ? '✗ ' + result.error : result.items.length + ' 筆'}`);
     }
   });
+
+  // IG 短影片的觀看數要逐支查。IG 查太快會限流，所以放在最後、慢慢查，一被限流就停，下一輪再補
+  const reels = db.items.filter(isDue(/^ig_reel$/)).sort(oldest).slice(0, 8);
+  let ok = 0, stop = '';
+  for (const i of reels) {
+    try {
+      await withPage(browser, async page => {
+        const r = await page.goto(`https://www.instagram.com/reel/${i.id}/embed/`, { waitUntil: 'domcontentloaded', timeout: 20000 });
+        if (r.status() === 429) { stop = '（被限流，提早停止）'; return; }
+        const stats = P.igReel(await page.content(), i.id);
+        for (const [k, v] of Object.entries(stats)) if (v != null) i[k] = v;
+        i.statsAt = now;
+        ok++;
+      });
+    } catch {} // 保留上次的數字，下次再試
+    if (stop) break;
+    await sleep(2000);
+  }
+  console.log(`IG 短影片互動數：更新 ${ok}/${reels.length}${stop}`);
 } finally { await browser.close(); }
 
 // 影片讚數／留言數要逐支查：越新越常更新（最久 6 小時一次），超過 3 天就不再更新
-const due = db.items.filter(i => /^yt_(video|short|live)$/.test(i.type) && now - i.t < 3 * 864e5
-  && now - (i.statsAt ?? 0) > Math.min(6 * 36e5, Math.max(25 * 6e4, (now - i.t) / 6)))
-  .sort((a, b) => (a.statsAt ?? 0) - (b.statsAt ?? 0) || b.t - a.t).slice(0, 60);
+const due = db.items.filter(isDue(/^yt_(video|short|live)$/)).sort(oldest).slice(0, 60);
 let failed = 0;
 await Promise.all(due.map(async i => {
   try {

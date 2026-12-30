@@ -184,6 +184,19 @@ export function igEmbed(html, username) {
   return { items, fans: ctx.followers_count ?? null, story: typeof ctx.has_public_story === 'boolean' ? ctx.has_public_story : null, complete: ctx.posts_count > 0 && ctx.posts_count <= items.length };
 }
 
+// 單支短影片的公開嵌入頁才有觀看數
+export function igReel(html, code) {
+  const m = /"contextJSON":("(?:[^"\\]|\\.)*")/.exec(html);
+  const media = m && [...find(JSON.parse(JSON.parse(m[1])), 'shortcode_media')].find(p => p?.shortcode === code);
+  if (!media) throw new Error('Instagram 沒有提供短影片資料');
+  const hidden = media.like_and_view_counts_disabled;
+  return {
+    views: hidden ? null : media.video_view_count ?? null,
+    likes: hidden ? null : media.edge_liked_by?.count ?? null,
+    comments: (media.edge_media_to_comment ?? media.edge_media_to_parent_comment)?.count ?? null,
+  };
+}
+
 export function threadsItems(jsons, username, type) {
   const out = new Map();
   for (const j of jsons) for (const items of find(j, 'thread_items')) {
