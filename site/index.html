@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>頻道例行公事</title>
 <meta name="claude:search" content="每日社群更新打卡板。每個帳號一列，YouTube 長影片、短影片、直播、貼文，Instagram 貼文、短影片、限動，Threads 發文與海巡回覆有新內容就蓋一顆平台色的章。上方是黃色標題區與一週長條圖，可切換日期、點章看內容連結。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
 <style>
 :root{color-scheme:light dark;--sun:#ffcb2e;--on:#17150f;--ink:light-dark(#17150f,#f6f1e4);--bg:light-dark(#fff,#17150f);--card:light-dark(#fff,#24211a);--sub:light-dark(#615c50,#b5ae9d);--line:light-dark(#17150f,#5b5546);--slot:light-dark(#a39c8a,#7a7362);--miss:light-dark(#c3200f,#ff8b7d);
 --yt:#dc2a22;--ig:#a92f98;--th:light-dark(#17150f,#f6f1e4);--thk:light-dark(#fff,#17150f)}
@@ -16,10 +16,14 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans TC"
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
 button:focus-visible,a:focus-visible{outline:3px solid #1d6fe0;outline-offset:2px}
 .wrap{max-width:900px;margin:auto;padding:0 14px}
+body.gou{--sun:#0f6f63;--on:#f1fbf7;--n:7;--w:62px;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+body.gou .num{font-family:"Archivo Black","Noto Sans SC",sans-serif}
+[hidden]{display:none!important}
+.cell[aria-expanded=true]:not(.yes) i{color:var(--on);border-color:var(--on)}
 body.fluff{--sun:#ffb1c4}
 body.ice{--sun:#122f6e;--on:#e6f5ff}
 .teams{display:flex;gap:6px;flex:1 1 100%}
-.teams button{min-height:44px;padding:0 18px;border:2px solid var(--on);border-radius:22px;font-weight:700}
+.teams button{white-space:nowrap;min-height:44px;padding:0 18px;border:2px solid var(--on);border-radius:22px;font-weight:700}
 .teams [aria-pressed=true]{background:var(--on);color:var(--sun)}
 header{background:var(--sun);color:var(--on);padding:20px 0 64px}
 header .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;justify-content:space-between;align-items:end}
@@ -35,13 +39,13 @@ h1{font-size:42px;line-height:1.15;margin:0;font-weight:900}
 main.wrap{margin-top:-46px;padding-bottom:28px}
 #warn{background:#17150f;color:#fff;padding:8px 14px;border-radius:8px;margin:0 0 10px;font-size:14px}
 #board{background:var(--card);border:2px solid var(--line);border-radius:16px;overflow:hidden}
-.row{display:grid;grid-template-columns:140px repeat(9,minmax(0,1fr));align-items:center;padding:7px 10px;border-top:2px dotted var(--slot)}
+.row{display:grid;grid-template-columns:140px repeat(var(--n,9),minmax(0,1fr));align-items:center;padding:7px 10px;border-top:2px dotted var(--slot)}
 .head{border:0;padding:0 10px;align-items:stretch}
 .head span{display:flex;gap:6px;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:14px;padding:8px 0;margin:0 2px;border-radius:0 0 10px 10px}
 .head svg{width:17px;height:17px;flex:none}
 .names{border:0;padding:6px 10px 2px}.names span{text-align:center;font-size:13px;color:var(--sub)}
 .four{grid-column:span 4}.three{grid-column:span 3}.two{grid-column:span 2}
-.YouTube{--c:var(--yt);--k:#fff}.Instagram{--c:var(--ig);--k:#fff}.Threads{--c:var(--th);--k:var(--thk)}
+.YouTube{--c:var(--yt);--k:#fff}.Instagram{--c:var(--ig);--k:#fff}.Telegram{--c:light-dark(#1c7db0,#5bb8e8);--k:#fff}.Threads{--c:var(--th);--k:var(--thk)}
 .head span{background:var(--c);color:var(--k)}
 .who{display:flex;align-items:center;gap:10px}.who{text-align:left;min-height:44px;border-radius:10px}.who strong{display:block;font-size:17px;line-height:1.2;font-weight:900;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .who small{color:var(--sub);font-size:13px;display:block}
@@ -93,10 +97,11 @@ footer{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:13px;
 footer p{flex:1 1 100%;margin:0 0 4px;font-size:15px;color:var(--ink)}
 footer span{display:flex;align-items:center;gap:6px}footer .cell{height:auto}footer .cell i{width:20px;height:20px;font-size:11px;box-shadow:none}
 @media(max-width:640px){
+.teams button{padding:0 11px;font-size:15px}
 .pt div{flex-wrap:wrap}.pt h2{flex:1}.pt .range{order:1;flex:1 1 100%}.pt .range button{flex:1}
 .pi{grid-template-columns:minmax(0,1fr) repeat(3,44px);gap:0 4px}.pi a{font-size:15px}.pi>.num{font-size:13px}#plist{padding:0 12px 12px}
 header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 1 100%}
-.row{grid-template-columns:46px repeat(9,minmax(0,1fr));padding:5px 4px}.head{padding:0 4px}.names{padding:5px 4px 0}.head svg{display:none}.head span{margin:0 1px}
+.row{grid-template-columns:var(--w,46px) repeat(var(--n,9),minmax(0,1fr));padding:5px 4px}.head{padding:0 4px}.names{padding:5px 4px 0}.head svg{display:none}.head span{margin:0 1px}
 .head span{font-size:13px;gap:4px}.face{display:none}.who h2{font-size:15px}.cell{height:46px}.cell i{width:32px;height:32px;font-size:14px}.who strong{font-size:14px}.fan{grid-template-columns:64px repeat(3,minmax(0,1fr))}.fan h4{font-size:14px}.wrap{padding:0 8px}}
 @media(max-width:640px){.cell .long{font-size:10px}.cell .live{font-size:9px}}
 </style>
@@ -123,6 +128,7 @@ header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 
 </main>
 <dialog id="person" aria-labelledby="pname"></dialog>
 <script type="module">
+import { simplify, zhHans } from './zh.js';
 import { TYPES, cell, dayOf, dayStart, growth, liveGain, recent, LIST_DAYS } from './status.js';
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -136,10 +142,10 @@ const ICON = {
 };
 const tally = d => {
   const n = { yes: 0, no: 0, wait: 0, maybe: 0, unknown: 0 };
-  for (const a of members) for (const ty of TYPES) n[cell(data, a.id, ty, d).state]++;
+  for (const a of members) for (const ty of types) n[cell(data, a.id, ty, d).state]++;
   return n;
 };
-let data, day, team, members = [], open = null, span = 7;
+let data, day, team, members = [], types = TYPES, open = null, span = 7;
 
 const fanAbout = f => f?.pts.at(-1)[1] >= 1000; // 滿 1000 訂閱後 YouTube 只給概數
 const ty_live = type => type.id === 'yt_live';
@@ -170,7 +176,7 @@ function detail(acc, type, c) {
       const mins = Math.round((i.dur || 0) / 6e4), span = mins ? `（${mins >= 60 ? Math.floor(mins / 60) + ' 小時 ' : ''}${mins % 60} 分）` : '';
       const now = i.live && i.live === data.feeds[acc.id + ':yt_live']?.lastOk;
       when = i.approx ? '時間約略' : `${i.rough ? '約 ' : ''}${hm(i.t)}–${now ? '直播中' : i.dur ? hm(i.t + i.dur) : '已結束'}`;
-      a.textContent += span;
+      a.textContent += zhHans(span);
     }
     const body = el('div'), stats = [i.live && i.watching != null && `${i.watching} 人正在看`, i.views != null && `觀看 ${num(i.views)}`, i.likes != null && `${like} ${i.likes}`, i.comments != null && `留言 ${i.comments}`].filter(Boolean);
     if (ty_live(type) && !i.approx) {
@@ -216,7 +222,10 @@ function pickTeam() {
   try { want = decodeURIComponent(location.hash.slice(1)); } catch {}
   team = teams.includes(want) ? want : teams[0];
   members = data.accounts.filter(a => a.team === team);
-  document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff' }[team] || '';
+  types = TYPES.filter(t => t.group !== 'Threads' || members.some(m => m.threads));
+  simplify(team === '狗哥K大'); // 這一隊整頁用簡體字
+  document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff', 狗哥K大: 'gou' }[team] || '';
+  $('teams').hidden = new URLSearchParams(location.search).has('solo'); // 網址加 ?solo 只看這一隊
   $('teams').replaceChildren(...teams.map(name => {
     const b = el('button', '', name);
     b.id = 'team-' + name;
@@ -302,7 +311,8 @@ function drawPerson() {
 $('person').onclick = e => { if (e.target === $('person')) $('person').close(); };
 
 function drawFans() {
-  const cols = [['yt', 'YouTube', 'YT 訂閱'], ['ig', 'Instagram', 'IG 粉絲'], ['th', 'Threads', 'Threads 粉絲']];
+  const cols = [['yt', 'YouTube', 'YT 訂閱'], ['ig', 'Instagram', 'IG 粉絲'], ['th', 'Threads', 'Threads 粉絲'], ['tg', 'Telegram', 'Telegram 訂閱']]
+    .filter(([p]) => p === 'th' ? members.some(m => m.threads) : p !== 'tg' || members.some(m => m.telegram));
   const top = el('div', 'fan top'), rows = [], days = [];
   top.append(el('div'), ...cols.map(([, cls, name]) => el('span', cls, name)));
   for (const acc of members) {
@@ -335,7 +345,7 @@ function drawFans() {
 }
 
 function draw() {
-  const today = dayOf(Date.now()), total = members.length * TYPES.length, sum = tally(day);
+  const today = dayOf(Date.now()), total = members.length * types.length, sum = tally(day);
   drawWeek(today, total);
   drawFans();
   $('score').replaceChildren(String(sum.yes), el('small', '', ` / ${total}`));
@@ -344,20 +354,21 @@ function draw() {
   board.replaceChildren(head, names);
   head.append(el('div'));
   for (const [g, span, label] of [['YouTube', 'four', 'YouTube'], ['Instagram', 'three', 'IG'], ['Threads', 'two', 'Threads']]) {
+    if (!types.some(t => t.group === g)) continue;
     const h = el('span', `${g} ${span}`);
     h.innerHTML = ICON[g];
     h.append(label);
     head.append(h);
   }
   names.append(el('div'));
-  for (const ty of TYPES) names.append(el('span', '', { 長影片: '長片', 短影片: '短片', 海巡回覆: '海巡' }[ty.name] || ty.name));
+  for (const ty of types) names.append(el('span', '', { 長影片: '長片', 短影片: '短片', 海巡回覆: '海巡' }[ty.name] || ty.name));
   members.forEach((acc, r) => {
     const row = el('div', 'row'), who = el('button', 'who'), label = el('span');
     who.setAttribute('aria-label', `看${acc.name}最近的所有內容`);
     who.onclick = () => openPerson(acc);
     let shown = null, done = 0;
     row.append(who);
-    TYPES.forEach((ty, k) => {
+    types.forEach((ty, k) => {
       const c = cell(data, acc.id, ty, day), key = acc.id + ':' + ty.id;
       const text = c.state === 'yes' ? (c.check ? '✓' : c.liveNow ? 'LIVE' : c.items.length + (c.partial ? '+' : '')) : LABEL[c.state];
       if (c.state === 'yes') done++;
@@ -371,7 +382,7 @@ function draw() {
       row.append(b);
       if (open === key) shown = detail(acc, ty, c);
     });
-    label.append(el('strong', '', acc.name), el('small', '', `${done} / ${TYPES.length}`));
+    label.append(el('strong', '', acc.name), el('small', '', `${done} / ${types.length}`));
     who.append(el('span', 'face', [...acc.name][0]), label);
     if (shown) row.append(shown);
     board.append(row);

@@ -3,7 +3,7 @@ on:
   workflow_dispatch: # 由 cron-job.org 每 30 分鐘觸發（GitHub 內建排程沒有動作）
   push:
     branches: [main]
-    paths: ['accounts.json', 'src/**', 'site/index.html', 'site/status.js', 'package*.json', '.github/workflows/monitor.yml']
+    paths: ['accounts.json', 'src/**', 'site/index.html', 'site/*.js', 'package*.json', '.github/workflows/monitor.yml']
 concurrency:
   group: monitor-${{ github.ref }}
 jobs:

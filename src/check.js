@@ -106,6 +106,14 @@ async function youtube(acc, known) {
   };
 }
 
+// 訂閱數抓不到就當這輪沒有，下一輪再試
+async function telegram(name) {
+  try {
+    const r = await fetch(`https://t.me/${name}`, { headers: { 'user-agent': UA, 'accept-language': 'en' }, signal: AbortSignal.timeout(15000) });
+    return r.ok ? P.telegramFans(await r.text()) : null;
+  } catch { return null; }
+}
+
 async function withPage(browser, fn) {
   const ctx = await browser.newContext({ locale: 'zh-TW', timezoneId: 'Asia/Taipei', viewport: { width: 1280, height: 1800 } });
   // 只需要文字資料，不下載圖片影片
@@ -117,7 +125,7 @@ const instagram = (browser, user) => feed(() => retry(() => withPage(browser, as
   const r = await page.goto(`https://www.instagram.com/${user}/embed/`, { waitUntil: 'domcontentloaded', timeout: 40000 });
   if (!r.ok()) throw new Error(`Instagram 回應 ${r.status()}`);
   const result = P.igEmbed(await page.content(), user);
-  if (!result.items.length) throw new Error('Instagram 沒有回傳貼文');
+  if (!result.items.length && !result.complete) throw new Error('Instagram 沒有回傳貼文');
   return result;
 }), 2));
 
@@ -156,18 +164,20 @@ try {
     (async () => { // IG / Threads 依帳號逐一跑，避免太密集被擋
       const out = [];
       for (const a of accounts) {
-        const [ig, post, reply] = await Promise.all([instagram(browser, a.instagram), threads(browser, a.threads, 'th_post'), threads(browser, a.threads, 'th_reply')]);
-        out.push({ ig, th_post: post, th_reply: reply });
+        const [ig, post, reply] = await Promise.all([instagram(browser, a.instagram), ...(a.threads ? [threads(browser, a.threads, 'th_post'), threads(browser, a.threads, 'th_reply')] : [])]);
+        const tg = a.telegram ? await telegram(a.telegram) : null;
+        out.push({ tg, feeds: { ig, ...(a.threads && { th_post: post, th_reply: reply }) } });
       }
       return out;
     })(),
   ]);
   accounts.forEach((a, i) => {
     const { fans: subs, ...tabs } = yt[i];
-    const fans = { yt: subs, ig: meta[i].ig.fans, th: meta[i].th_post.fans ?? meta[i].th_reply.fans };
+    const { tg, feeds: social } = meta[i];
+    const fans = { yt: subs, ig: social.ig.fans, ...(a.threads && { th: social.th_post.fans ?? social.th_reply.fans }), ...(a.telegram && { tg }) };
     for (const [p, n] of Object.entries(fans)) mergeFans(db, `${a.id}:${p}`, n, now);
-    console.log(`${a.name} 粉絲：YT ${fans.yt ?? '✗'} IG ${fans.ig ?? '✗'} Threads ${fans.th ?? '✗'}`);
-    for (const [name, result] of Object.entries({ ...tabs, ...meta[i] })) {
+    console.log(`${a.name} 粉絲：YT ${fans.yt ?? '✗'} IG ${fans.ig ?? '✗'}${a.threads ? ` Threads ${fans.th ?? '✗'}` : ''}${a.telegram ? ` Telegram ${fans.tg ?? '✗'}` : ''}`);
+    for (const [name, result] of Object.entries({ ...tabs, ...social })) {
       mergeFeed(db, `${a.id}:${name}`, a.id, result, now);
       if (name === 'ig') mergeStory(db, `${a.id}:ig_story`, result, now);
       console.log(`${a.name} ${name}: ${result.error ? '✗ ' + result.error : result.items.length + ' 筆'}`);

@@ -65,7 +65,7 @@ export function recent(data, account, today, span = 14) {
   const items = data.items.filter(i => i.a === account && i.type !== 'th_reply' && dayOf(i.t) >= from && dayOf(i.t) <= today);
   // 開始監控前看不到的部分：列出哪些來源的紀錄不滿這段期間
   const short = [['ig', 'IG'], ['th_post', 'Threads'], ['yt_post', 'YT 貼文'], ['yt_video', 'YT 長片'], ['yt_live', 'YT 直播']]
-    .filter(([f]) => { const c = data.feeds[`${account}:${f}`]?.coverFrom; return c == null || c > dayStart(from); }).map(([, name]) => name);
+    .filter(([f]) => { const feed = data.feeds[`${account}:${f}`]; return feed && (feed.coverFrom == null || feed.coverFrom > dayStart(from)); }).map(([, name]) => name);
   return { items, short };
 }
 

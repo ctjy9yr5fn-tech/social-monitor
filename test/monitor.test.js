@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { toHans } from '../site/zh.js';
 import * as P from '../src/parse.js';
 import { mergeFeed, mergeStory, mergeFans, reach } from '../src/store.js';
 import { cell, growth, liveGain, recent, TYPES, dayOf, dayStart } from '../site/status.js';
@@ -186,4 +187,22 @@ test('近 14 天清單：不含海巡，標出紀錄不滿 14 天的來源', () 
   assert.deepEqual(r.short, ['IG']);
   assert.equal(recent(d, 'a', day, 7).items.length, 1);
   assert.equal(recent(d, 'a', day, 30).items.length, 3);
+});
+
+test('Telegram 訂閱數', () => {
+  assert.equal(P.telegramFans('<div class="tgme_page_extra">1 234 subscribers</div>'), 1234);
+  assert.equal(P.telegramFans('<div class="tgme_page_extra">12 345 members, 56 online</div>'), 12345);
+  assert.equal(P.telegramFans('<div class="tgme_page_extra">@someone</div>'), null);
+});
+test('簡體分頁：用語轉換', () => {
+  assert.equal(toHans('短影片　讚 3　留言 0　限動'), '短视频　赞 3　评论 0　快拍');
+  assert.equal(toHans('7 天粉絲增長'), '7 天粉丝增长');
+});
+
+test('全新帳號：沒有內容不算讀取失敗', () => {
+  const html = `"contextJSON":${JSON.stringify(JSON.stringify({ context: { username: 'me', posts_count: 0, followers_count: 1, graphql_media: [] } }))}`;
+  const r = P.igEmbed(html, 'me');
+  assert.deepEqual([r.items.length, r.complete, r.fans], [0, true, 1]);
+  assert.equal(P.ytSubs({ header: {}, x: { tabRenderer: {} } }), 0);
+  assert.equal(P.ytSubs({ header: {}, x: [{ tabRenderer: {} }, { tabRenderer: {} }] }), null);
 });

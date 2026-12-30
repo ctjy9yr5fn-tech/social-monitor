@@ -98,7 +98,8 @@ export function count(text) {
 // 頻道頁首：「1.83 thousand subscribers」。滿 1000 後 YouTube 只給三位有效數字
 export function ytSubs(data) {
   const m = /([\d.,]+)\s*(thousand|million|K|M)?\s+subscribers?\b/i.exec(JSON.stringify(data?.header ?? ''));
-  if (!m) return null;
+  // 全新頻道（只有首頁分頁）0 訂閱時不顯示訂閱數；其他情況是頻道主隱藏了
+  if (!m) return data?.header && [...find(data, 'tabRenderer')].length === 1 ? 0 : null;
   return Math.round(Number(m[1].replace(/,/g, '')) * ({ t: 1e3, k: 1e3, m: 1e6 }[m[2]?.[0].toLowerCase()] || 1));
 }
 export function threadsFans(jsons, username) {
@@ -109,6 +110,12 @@ export function threadsFans(jsons, username) {
     return null;
   };
   return walk(jsons);
+}
+
+// t.me 公開頁：「1 234 subscribers」或群組的「1 234 members, 56 online」
+export function telegramFans(html) {
+  const m = /tgme_page_extra">\s*([\d\s\u00a0,.]+?)\s*(?:subscribers?|members?)\b/i.exec(html);
+  return m ? Number(m[1].replace(/\D/g, '')) : null;
 }
 
 // 影片頁：讚數直接有；留言數要用 token 再查一次
@@ -181,7 +188,7 @@ export function igEmbed(html, username) {
     comments: p.edge_media_to_comment?.count ?? null,
   }));
   // 帳號總貼文數不超過看得到的數量，代表已經看到全部
-  return { items, fans: ctx.followers_count ?? null, story: typeof ctx.has_public_story === 'boolean' ? ctx.has_public_story : null, complete: ctx.posts_count > 0 && ctx.posts_count <= items.length };
+  return { items, fans: ctx.followers_count ?? null, story: typeof ctx.has_public_story === 'boolean' ? ctx.has_public_story : null, complete: Number.isInteger(ctx.posts_count) && ctx.posts_count <= items.length };
 }
 
 // 單支短影片的公開嵌入頁才有觀看數

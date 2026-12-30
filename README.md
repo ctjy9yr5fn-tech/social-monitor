@@ -2,7 +2,7 @@
 
 監控名單上的帳號每天有沒有更新：YT 長影片／短影片／直播／貼文、IG 貼文／短影片／限動、Threads 發文／海巡回覆。
 
-- `accounts.json`：監控名單，增減帳號改這裡；`team` 相同的帳號會放在同一個分頁。
+- `accounts.json`：監控名單，增減帳號改這裡；`team` 相同的帳號會放在同一個分頁。沒有 `threads` 就不顯示那兩欄；有 `telegram` 會追蹤頻道訂閱數。
 - `.github/workflows/monitor.yml`：檢查並把結果存到 `site/data.json`。由 cron-job.org 每 30 分鐘呼叫 workflow_dispatch 觸發；停止更新時先檢查那邊的任務和 GitHub 金鑰。
 - `site/`：網頁。repo 開啟 GitHub Pages（Settings → Pages → Source 選 GitHub Actions）後，每次檢查完自動發布。
 
@@ -25,3 +25,4 @@ npm run serve   # 開 http://localhost:8080
 - 讚數與留言數：IG、YouTube、Threads 都有（作者隱藏或關閉時不顯示）。YouTube 影片發布 30 天內會更新（3 天內較頻繁，之後一天一次，14 天後一週一次）；IG 只更新最近 6 則，Threads 只更新最近 4 則。
 - 粉絲數從 2026-12-31 開始記錄，無法回補。IG、Threads 是精確數字；YouTube 滿 1,000 訂閱後只公開三位有效數字（例如 1,830），增減以 10 為單位跳動。
 - 觀看數：YouTube 長片、短片、直播都有，滿 1,000 是概數；IG 短影片也有（發布 30 天內更新，每輪最多查 8 支）。YouTube 貼文、IG 貼文、Threads 沒有公開觀看數。
+- 「狗哥K大」分頁的介面由 `site/zh.js` 轉成簡體；新增介面文字時，要把用到的繁體字補進對照表。
