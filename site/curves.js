@@ -12,28 +12,27 @@ const svg = (tag, attrs) => { const e = document.createElementNS(NS, tag); for (
 const date = d => new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', month: 'numeric', day: 'numeric' }).format(dayStart(d));
 const short = n => (n >= 10000 ? (n / 10000).toFixed(1).replace(/\.0$/, '') + '萬' : n.toLocaleString());
 
+// 回傳 [樣式, 變化, 說明, 總覽用短字]
 function trend(s, span) {
-  if (s.pending) return ['wait', `還有 ${s.pending} 則數字補查中，先不比較`];
-  if (s.prev == null) return ['wait', `前 ${span} 天紀錄不足，還不能比較`];
-  const before = `前 ${span} 天 ${short(s.prev)}`;
-  if (s.total === s.prev) return ['same', '持平', before];
+  if (s.pending) return ['wait', '補查中', `還差 ${s.pending} 則`];
+  if (s.prev == null) return ['wait', '還不能比較', `前 ${span} 天紀錄不足`];
+  const before = `前 ${span} 天 ${short(s.prev)}`, gap = Math.abs(s.total - s.prev);
+  if (!gap) return ['same', '持平', before];
+  // 前期是 0 或基數太小時，百分比會失真，改寫增減的數量
   const up = s.total > s.prev;
-  const pct = s.prev ? ` ${Math.round(Math.abs(s.total - s.prev) / s.prev * 100).toLocaleString()}%` : '';
-  return [up ? 'up' : 'down', `${up ? '▲ 增加' : '▼ 減少'}${pct || ' ' + short(Math.abs(s.total - s.prev))}`, before];
+  return [up ? 'up' : 'down', `${up ? '▲ 增加' : '▼ 減少'} ${s.prev && gap < s.prev * 10 ? Math.round(gap / s.prev * 100) + '%' : short(gap)}`, before];
 }
 
 function chart(box, s, label) {
-  const W = box.clientWidth, H = 104, L = 4, R = 8, T = 16, B = 20;
+  const W = box.clientWidth, H = 116, L = 8, R = 10, T = 24, B = 22;
   if (!W) return;
   const max = Math.max(...s.points.map(p => p.v ?? 0));
   const x = i => L + 6 + i * (W - L - R - 6) / (s.points.length - 1), y = v => H - B - (max ? v / max : 0) * (H - T - B);
   const g = svg('svg', { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: 'img', tabindex: 0, 'aria-label': `${label}每日折線圖，最高 ${max}` });
   g.append(svg('line', { x1: L, x2: W - R, y1: y(0), y2: y(0), class: 'axis' }));
-  if (max) g.append(svg('line', { x1: L, x2: W - R, y1: y(max), y2: y(max), class: 'grid' }));
-  const text = (tx, ty, t, anchor) => { const e = svg('text', { x: tx, y: ty, 'text-anchor': anchor }); e.textContent = t; g.append(e); };
-  text(L, 12, max ? `最高 ${short(max)}` : '', 'start');
-  text(L, H - 5, date(s.points[0].day), 'start');
-  text(W - R, H - 5, date(s.points.at(-1).day), 'end');
+  const text = (tx, ty, t, anchor, cls = '') => { const e = svg('text', { x: tx, y: ty, 'text-anchor': anchor, class: cls }); e.textContent = t; g.append(e); };
+  const end = s.points.length - 1, mid = Math.floor(end / 2);
+  for (const [i, anchor] of [[0, 'start'], [mid, 'middle'], [end, 'end']]) text(anchor === 'start' ? L : anchor === 'end' ? W - R : x(i), H - 5, date(s.points[i].day), anchor);
   // 沒有紀錄的日子斷開，不連成假的趨勢
   let run = [];
   const flush = () => {
@@ -45,7 +44,9 @@ function chart(box, s, label) {
   };
   s.points.forEach((p, i) => { if (p.v == null) flush(); else run.push([x(i), y(p.v)]); });
   flush();
-  s.points.forEach((p, i) => { if (p.v != null) g.append(svg('circle', { cx: x(i), cy: y(p.v), r: s.points.length > 7 ? 2.5 : 3.5, class: 'dot' })); });
+  s.points.forEach((p, i) => { if (p.v != null && p.n) g.append(svg('circle', { cx: x(i), cy: y(p.v), r: 4, class: 'dot' })); });
+  const top = s.points.findIndex(p => p.v === max);
+  text(x(top), y(max) - 9, short(max), x(top) < 30 ? 'start' : x(top) > W - 34 ? 'end' : 'middle', 'peak');
 
   const rule = svg('line', { y1: T, y2: H - B, class: 'rule', visibility: 'hidden' }), tip = el('div', 'tip');
   tip.hidden = true;
@@ -55,7 +56,7 @@ function chart(box, s, label) {
     at = Math.max(0, Math.min(s.points.length - 1, i));
     const p = s.points[at];
     rule.setAttribute('x1', x(at)); rule.setAttribute('x2', x(at)); rule.setAttribute('visibility', 'visible');
-    tip.textContent = `${date(p.day)}　${p.v == null ? '沒有紀錄' : `${p.v.toLocaleString()}（${p.n} 則）`}`;
+    tip.textContent = `${date(p.day)}　${p.v == null ? '沒有紀錄' : `${p.v.toLocaleString()}${p.n ? `（${p.n} 則）` : '（沒發布）'}`}`;
     tip.hidden = false;
     tip.style.left = Math.max(0, Math.min(W - tip.offsetWidth, x(at) - tip.offsetWidth / 2)) + 'px';
   };
@@ -83,32 +84,67 @@ function table(all, metrics) {
   return more;
 }
 
-export function drawCurves(root, data, acc, today, span) {
+export function drawCurves(root, data, acc, today, span, setSpan) {
   const last = today - 1; // 今天還沒過完，算到昨天才公平
-  const jobs = [];
-  root.replaceChildren(el('p', 'cn', `每個點是「那天發布的內容」到現在累積的數字，算到 ${date(last)}。越新的內容累積時間越短，最近兩三天通常會偏低。`));
+  const jobs = [], idle = [], cards = [];
+  const sum = el('section', 'sum'), head = el('header'), title = el('div'), range = el('nav'), t = el('table'), top = el('tr');
+  title.append(el('h2', '', `${acc.name} 最近 ${span} 天`), el('p', '', `${date(last - span + 1)}–${date(last)}，和前 ${span} 天相比`));
+  range.setAttribute('aria-label', '選擇期間');
+  for (const n of [7, 14]) {
+    const b = el('button', '', `${n} 天`);
+    b.id = 'cr-' + n;
+    b.setAttribute('aria-pressed', n === span);
+    b.onclick = () => setSpan(n);
+    range.append(b);
+  }
+  head.append(title, range);
+  top.append(...['', '觀看', '讚', '留言'].map(n => el('th', '', n)));
+  t.append(top);
   for (const [id, metrics] of GROUPS) {
-    const type = TYPES.find(t => t.id === id), card = el('section', `cg ${type.group}`), head = el('header'), grid = el('div', 'cc');
+    const type = TYPES.find(x => x.id === id), name = `${type.group === 'YouTube' ? 'YT' : 'IG'} ${type.name}`;
     const all = metrics.map(m => series(data, acc.id, type, m, last, span));
     const count = all[0].points.reduce((n, p) => n + p.n, 0);
-    head.append(el('h3', '', `${type.group === 'YouTube' ? 'YT' : 'IG'} ${type.name}`), el('span', '', `${span} 天發了 ${count} 則`));
-    card.append(head);
-    if (!count && all[0].prev === 0) card.append(el('p', 'cn', `最近 ${span * 2} 天都沒有發布。`));
-    else {
-      metrics.forEach((m, k) => {
-        const s = all[k], one = el('div', 'cm'), top = el('div', 'ct'), box = el('div', 'cx'), [cls, words, before] = trend(s, span);
-        const num = el('div');
-        num.append(el('span', '', NAME[m]), el('b', 'num', s.points.every(p => p.v == null) ? '–' : short(s.total)));
-        const diff = el('p', cls, words);
-        if (before) diff.append(el('small', '', before));
-        top.append(num, diff);
-        one.append(top, box);
-        grid.append(one);
-        jobs.push(() => chart(box, s, `${type.group} ${type.name}${NAME[m]}`));
-      });
-      card.append(grid, table(all, metrics));
+    if (!count && all[0].prev === 0) { idle.push(name); continue; }
+
+    // 總覽的一列
+    const tr = el('tr'), th = el('th'), go = el('button', type.group, name);
+    go.append(el('small', '', `${count} 則`));
+    go.onclick = () => document.getElementById('cg-' + id).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+    th.append(go);
+    tr.append(th);
+    for (const m of ['views', 'likes', 'comments']) {
+      const td = el('td'), s = all[metrics.indexOf(m)];
+      if (s) {
+        const [cls, words] = trend(s, span);
+        td.append(el('b', 'num', s.points.every(p => p.v == null) ? '–' : short(s.total)), el('span', cls, words.replace(/增加 |減少 /, '')));
+      } else td.append(el('span', 'wait', '不公開'));
+      tr.append(td);
     }
-    root.append(card);
+    t.append(tr);
+
+    // 各項曲線
+    const card = el('section', `cg ${type.group}`), bar = el('header'), grid = el('div', 'cc');
+    card.id = 'cg-' + id;
+    bar.append(el('h3', '', name), el('span', '', `${span} 天發了 ${count} 則`));
+    grid.style.setProperty('--n', metrics.length);
+    metrics.forEach((m, k) => {
+      const s = all[k], one = el('div', 'cm'), info = el('div', 'ct'), box = el('div', 'cx'), [cls, words, note] = trend(s, span);
+      const known = s.points.some(p => p.v != null);
+      info.append(el('h4', '', NAME[m]), el('b', 'num', known ? short(s.total) : '–'), el('p', cls, words), el('small', '', note));
+      one.append(info, box);
+      grid.append(one);
+      if (s.points.some(p => p.v)) jobs.push(() => chart(box, s, `${name}${NAME[m]}`));
+      else box.append(el('p', 'none', !known ? '還沒有數字' : s.points.some(p => p.v == null) ? '目前查到的都是 0' : count ? `這 ${span} 天都是 0` : `這 ${span} 天沒有發布`));
+    });
+    card.append(bar, grid, table(all, metrics));
+    cards.push(card);
   }
+  sum.append(head);
+  if (cards.length) sum.append(t);
+  if (idle.length) sum.append(el('p', 'cn', `最近 ${span * 2} 天都沒有發布：${idle.join('、')}`));
+  const help = el('details', 'help');
+  help.append(el('summary', '', '這些數字怎麼看'), el('p', '', '曲線上每個點是「那天發布的內容」到現在累積的數字，有圓點代表當天有發布。越新的內容累積時間越短，最近兩三天通常會偏低。今天還沒過完，所以算到昨天。'));
+  sum.append(help);
+  root.replaceChildren(sum, ...cards);
   jobs.forEach(f => f());
 }
