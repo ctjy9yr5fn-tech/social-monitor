@@ -159,3 +159,13 @@ test('粉絲數解析與 7 天增長', () => {
   assert.equal(liveGain(d.fans['a:ig'], start + H, start + D), 2);
   assert.equal(liveGain(d.fans['a:ig'], start - H, start + D), null);
 });
+
+test('觀看數', () => {
+  assert.equal(P.views(['51', '51 views']), 51);
+  assert.equal(P.views(['1 thousand views']), 1000);
+  assert.equal(P.views(['No views']), 0);
+  assert.equal(P.views(['9 watching'], 'watching'), 9);
+  assert.equal(P.views(['12 hours ago']), null);
+  const v = { shortsLockupViewModel: { onTap: { videoId: 'x' }, accessibilityText: '先看 3 views 再說, 233 views - play Short', overlayMetadata: { primaryText: { content: 't' } } } };
+  assert.equal(P.ytShorts(v)[0].views, 233);
+});

@@ -18,10 +18,10 @@ export function mergeFeed(db, key, account, result, now) {
   for (const it of result.items) {
     const old = known.get(it.id);
     if (old) {
-      for (const k of ['likes', 'comments']) if (it[k] !== undefined) old[k] = it[k];
+      for (const k of ['likes', 'comments', 'views', 'watching']) if (it[k] !== undefined) old[k] = it[k];
       if (it.type === 'yt_live') {
         if (it.live) { old.live = it.live; if (old.rough && !it.rough) { old.t = it.t; delete old.rough; } }
-        else if (old.dur == null) { old.dur = it.dur; delete old.live; }
+        else if (old.dur == null) { old.dur = it.dur; delete old.live; delete old.watching; }
       } else if (old.approx && !it.approx) { old.t = it.t; delete old.approx; }
       times.push(old.t);
       continue;

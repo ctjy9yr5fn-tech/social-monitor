@@ -37,6 +37,18 @@ export function ytTab(data, slug) {
 
 const clean = s => (s || '').replace(/\s+/g, ' ').trim().slice(0, 90);
 
+// 「1.5 thousand views」「No views」「9 watching」；滿 1000 是概數
+export function views(texts, unit = 'views?') {
+  for (const s of texts) {
+    if (typeof s !== 'string') continue;
+    const m = new RegExp(`([\\d.,]+)\\s*(thousand|million|K|M)?\\s+${unit}\\b`, 'i').exec(s);
+    if (m) return Math.round(Number(m[1].replace(/,/g, '')) * ({ t: 1e3, k: 1e3, m: 1e6 }[m[2]?.[0].toLowerCase()] || 1));
+    if (unit === 'views?' && /\bno views\b/i.test(s)) return 0;
+  }
+  return null;
+}
+const metaText = meta => [...find(meta?.metadata, 'accessibilityLabel'), ...find(meta?.metadata, 'content')];
+
 export function ytVideos(content, now) {
   const out = [];
   for (const v of find(content, 'lockupViewModel')) {
@@ -44,7 +56,7 @@ export function ytVideos(content, now) {
     const label = [...find(meta?.metadata, 'accessibilityLabel'), ...find(meta?.metadata, 'content')]
       .find(s => relativeTime(s, now));
     if (!label) continue; // 尚未首播的預告沒有「多久以前」
-    out.push({ id: v.contentId, type: 'yt_video', ...relativeTime(label, now), url: `https://www.youtube.com/watch?v=${v.contentId}`, title: clean(meta.title?.content) });
+    out.push({ id: v.contentId, type: 'yt_video', ...relativeTime(label, now), url: `https://www.youtube.com/watch?v=${v.contentId}`, title: clean(meta.title?.content), views: views(metaText(meta)) });
   }
   return out;
 }
@@ -56,13 +68,13 @@ export function ytLives(content, now) {
     const meta = v.metadata?.lockupMetadataViewModel;
     const base = { id: v.contentId, type: 'yt_live', url: `https://www.youtube.com/watch?v=${v.contentId}`, title: clean(meta?.title?.content) };
     const badges = [...find(v.contentImage, 'thumbnailBadgeViewModel')];
-    if (badges.some(b => /_LIVE$/.test(b.badgeStyle))) { out.push({ ...base, live: now }); continue; }
+    if (badges.some(b => /_LIVE$/.test(b.badgeStyle))) { out.push({ ...base, live: now, watching: views(metaText(meta), 'watching') }); continue; }
     const label = [...find(meta?.metadata, 'accessibilityLabel'), ...find(meta?.metadata, 'content')].find(s => relativeTime(s, now));
     const clock = badges.map(b => b.text).find(t => /^\d+(:\d\d)+$/.test(t || ''));
     if (!label) continue; // 預告
     const { t: end, approx } = relativeTime(label, now);
     const dur = clock ? clock.split(':').reduce((a, n) => a * 60 + Number(n), 0) * 1000 : 0;
-    out.push({ ...base, t: end - dur, dur, approx, rough: !/min|sec/i.test(label) });
+    out.push({ ...base, views: views(metaText(meta)), t: end - dur, dur, approx, rough: !/min|sec/i.test(label) });
   }
   return out;
 }
@@ -114,7 +126,7 @@ export function ytCommentCount(json) {
 export function ytShorts(content) {
   return [...find(content, 'shortsLockupViewModel')].map(v => {
     const id = [...find(v.onTap, 'videoId')][0];
-    return { id, type: 'yt_short', url: `https://www.youtube.com/shorts/${id}`, title: clean(v.overlayMetadata?.primaryText?.content) };
+    return { id, type: 'yt_short', url: `https://www.youtube.com/shorts/${id}`, title: clean(v.overlayMetadata?.primaryText?.content), views: views([v.accessibilityText?.match(/[^,]*$/)?.[0], v.accessibilityText]) };
   }).filter(v => v.id);
 }
 

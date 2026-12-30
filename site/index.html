@@ -89,7 +89,7 @@ header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 
 <p id="warn" hidden></p>
 <div id="board"></div>
 <footer>
-<p><strong>怎麼看內容：</strong>點任何一顆有數字的章，下方會展開當天發布的時間、標題、讚數和留言數；再點標題，打開原本的影片或貼文。</p>
+<p><strong>怎麼看內容：</strong>點任何一顆有數字的章，下方會展開當天發布的時間、標題、觀看數、讚數和留言數；再點標題，打開原本的影片或貼文。</p>
 <span><b class="cell yes Instagram"><i class="num">3</i></b>更新 3 則（+ 是至少）</span>
 <span><b class="cell yes Instagram"><i>✓</i></b>有發限動（IG 不公開則數）</span>
 <span><b class="cell maybe Instagram"><i>有</i></b>目前有限動，午夜後確定是哪天發的</span>
@@ -128,7 +128,8 @@ function detail(acc, type, c) {
   const ul = el('ul');
   const like = type.group === 'Threads' ? '愛心' : '讚';
   const sum = k => c.items.some(i => i[k] != null) ? c.items.reduce((n, i) => n + (i[k] ?? 0), 0) : null;
-  const totals = [sum('likes') != null && `${like} ${sum('likes')}`, sum('comments') != null && `留言 ${sum('comments')}`].filter(Boolean);
+  const num = n => (n >= 1000 ? '約 ' : '') + n.toLocaleString();
+  const totals = [sum('views') != null && `觀看 ${num(sum('views'))}`, sum('likes') != null && `${like} ${sum('likes')}`, sum('comments') != null && `留言 ${sum('comments')}`].filter(Boolean);
   if (totals.length && c.items.length > 1) box.firstChild.textContent += `　合計 ${totals.join('　')}`;
   const hm = t => fmt(t, { hour: '2-digit', minute: '2-digit' });
   if (c.check) {
@@ -148,7 +149,7 @@ function detail(acc, type, c) {
       when = i.approx ? '時間約略' : `${i.rough ? '約 ' : ''}${hm(i.t)}–${now ? '直播中' : i.dur ? hm(i.t + i.dur) : '已結束'}`;
       a.textContent += span;
     }
-    const body = el('div'), stats = [i.likes != null && `${like} ${i.likes}`, i.comments != null && `留言 ${i.comments}`].filter(Boolean);
+    const body = el('div'), stats = [i.live && i.watching != null && `${i.watching} 人正在看`, i.views != null && `觀看 ${num(i.views)}`, i.likes != null && `${like} ${i.likes}`, i.comments != null && `留言 ${i.comments}`].filter(Boolean);
     if (ty_live(type) && !i.approx) {
       const f = data.fans?.[acc.id + ':yt'], gain = liveGain(f, i.t, i.live ? f?.last : i.t + (i.dur || 0));
       if (gain != null) stats.push(`${i.live ? '開播到現在' : '直播期間'}訂閱 ${fanAbout(f) ? '約 ' : ''}${gain < 0 ? '−' : '+'}${Math.abs(gain)}`);
