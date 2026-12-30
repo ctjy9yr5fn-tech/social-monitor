@@ -53,8 +53,17 @@ export function mergeStory(db, key, result, now) {
   feed.lastOk = now;
 }
 
+// 粉絲數只在變動時存一筆 [時間, 數量]
+export function mergeFans(db, key, n, now) {
+  if (!Number.isInteger(n)) return;
+  const f = (db.fans ??= {})[key] ??= { last: now, pts: [] };
+  if (f.pts.at(-1)?.[1] !== n) f.pts.push([now, n]);
+  f.last = now;
+}
+
 export function prune(db, now) {
   db.items = db.items.filter(i => i.t > now - KEEP).sort((a, b) => b.t - a.t);
+  for (const f of Object.values(db.fans ?? {})) f.pts = f.pts.filter((p, i) => p[0] > now - KEEP || !(f.pts[i + 1]?.[0] <= now - KEEP));
   for (const f of Object.values(db.feeds)) {
     if (f.gaps) f.gaps = f.gaps.filter(g => g[1] > now - KEEP);
     if (f.spans) f.spans = f.spans.filter(s => s[1] > now - KEEP);

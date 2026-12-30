@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as P from '../src/parse.js';
-import { mergeFeed, mergeStory, reach } from '../src/store.js';
-import { cell, TYPES, dayOf, dayStart } from '../site/status.js';
+import { mergeFeed, mergeStory, mergeFans, reach } from '../src/store.js';
+import { cell, growth, liveGain, TYPES, dayOf, dayStart } from '../site/status.js';
 
 const H = 36e5, D = 24 * H;
 const day = 20800, start = dayStart(day), noon = start + 12 * H;
@@ -143,4 +143,19 @@ test('Threads 愛心與留言數', () => {
   const j = [{ thread_items: [{ post: { code: 'p', taken_at: 1, like_count: 9, user: { username: 'me' }, text_post_app_info: { is_reply: false, direct_reply_count: 3 } } }] }];
   const [p] = P.threadsItems(j, 'me', 'th_post');
   assert.deepEqual([p.likes, p.comments], [9, 3]);
+});
+
+test('粉絲數解析與 7 天增長', () => {
+  assert.equal(P.ytSubs({ header: { a: '1.83 thousand subscribers, 611 videos' } }), 1830);
+  assert.equal(P.ytSubs({ header: { a: '190 subscribers, 130 videos' } }), 190);
+  assert.equal(P.ytSubs({}), null);
+  assert.equal(P.threadsFans([{ x: { user: { username: 'me', follower_count: 94 } } }], 'me'), 94);
+  const d = {};
+  for (let k = 0; k <= 10; k++) mergeFans(d, 'a:ig', 100 + k * 2, start + k * D);
+  mergeFans(d, 'a:ig', null, start + 11 * D);
+  assert.deepEqual(growth(d.fans['a:ig'], day + 9), { now: 120, diff: 14, days: 7 });
+  assert.equal(growth(d.fans['a:ig'], day - 2), null);
+  assert.equal(growth(d.fans['a:ig'], day + 1).diff, 4);
+  assert.equal(liveGain(d.fans['a:ig'], start + H, start + D), 2);
+  assert.equal(liveGain(d.fans['a:ig'], start - H, start + D), null);
 });

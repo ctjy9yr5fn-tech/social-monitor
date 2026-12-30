@@ -57,3 +57,18 @@ export function cell(data, account, type, day) {
   if (lastOk < from) return { state: 'unknown', items, why: '這天還沒檢查' };
   return { state: 'wait', items };
 }
+
+export const fanAt = (f, t) => f?.pts.findLast(p => p[0] <= t)?.[1] ?? null;
+// 所選日期往前 7 天的增減；紀錄不滿 7 天就從第一筆算起
+export function growth(f, day) {
+  const end = f && Math.min(dayStart(day + 1), f.last);
+  const now = f ? fanAt(f, end) : null;
+  if (now == null) return null;
+  const from = Math.max(end - 7 * DAY, f.pts[0][0]);
+  return { now, diff: now - fanAt(f, from), days: (end - from) / DAY };
+}
+// 直播期間的訂閱增減：開播前最後一次檢查，比對結束後的下一次檢查
+export function liveGain(f, start, end) {
+  const a = fanAt(f, start), b = f && fanAt(f, Math.min(f.last, end + 35 * 6e4));
+  return a == null || b == null || f.last < start ? null : b - a;
+}

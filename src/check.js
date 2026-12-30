@@ -1,7 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import * as P from './parse.js';
-import { mergeFeed, mergeStory, prune } from './store.js';
+import { mergeFeed, mergeStory, mergeFans, prune } from './store.js';
 
 const root = new URL('../', import.meta.url);
 const DATA = new URL('site/data.json', root);
@@ -72,6 +72,7 @@ async function youtube(acc, known) {
   });
 
   return {
+    fans: P.ytSubs([videos, shorts, posts, streams].find(d => d.data)?.data),
     yt_video: await tab(videos, 'videos', c => P.ytVideos(c, now).map(refine)),
     yt_short: await tab(shorts, 'shorts', async c => {
       const out = [];
@@ -124,10 +125,11 @@ const threads = (browser, user, type) => feed(() => retry(() => withPage(browser
   await page.waitForFunction(() => [...document.querySelectorAll('script[type="application/json"]')].some(x => x.textContent.includes('thread_items')), null, { timeout: 12000 })
     .catch(() => { throw new Error('Threads 沒有回傳內容'); });
   await page.waitForLoadState('domcontentloaded');
-  const inline = await page.$$eval('script[type="application/json"]', s => s.map(x => x.textContent).filter(t => t.includes('thread_items')));
-  const items = P.threadsItems(inline.map(t => JSON.parse(t)), user, type);
+  const inline = await page.$$eval('script[type="application/json"]', s => s.map(x => x.textContent).filter(t => t.includes('thread_items') || t.includes('follower_count')));
+  const jsons = inline.map(t => JSON.parse(t));
+  const items = P.threadsItems(jsons, user, type);
   if (!items.length) throw new Error('Threads 沒有回傳內容');
-  return { items };
+  return { items, fans: P.threadsFans(jsons, user) };
 })));
 
 const accounts = JSON.parse(await readFile(new URL('accounts.json', root), 'utf8'));
@@ -149,7 +151,11 @@ try {
     })(),
   ]);
   accounts.forEach((a, i) => {
-    for (const [name, result] of Object.entries({ ...yt[i], ...meta[i] })) {
+    const { fans: subs, ...tabs } = yt[i];
+    const fans = { yt: subs, ig: meta[i].ig.fans, th: meta[i].th_post.fans ?? meta[i].th_reply.fans };
+    for (const [p, n] of Object.entries(fans)) mergeFans(db, `${a.id}:${p}`, n, now);
+    console.log(`${a.name} 粉絲：YT ${fans.yt ?? '✗'} IG ${fans.ig ?? '✗'} Threads ${fans.th ?? '✗'}`);
+    for (const [name, result] of Object.entries({ ...tabs, ...meta[i] })) {
       mergeFeed(db, `${a.id}:${name}`, a.id, result, now);
       if (name === 'ig') mergeStory(db, `${a.id}:ig_story`, result, now);
       console.log(`${a.name} ${name}: ${result.error ? '✗ ' + result.error : result.items.length + ' 筆'}`);
@@ -175,6 +181,7 @@ console.log(`影片互動數：更新 ${due.length - failed}，失敗 ${failed}`
 
 prune(db, now);
 const feeds = Object.fromEntries(Object.entries(db.feeds).filter(([k]) => accounts.some(a => k.startsWith(a.id + ':'))));
+const fans = Object.fromEntries(Object.entries(db.fans ?? {}).filter(([k]) => accounts.some(a => k.startsWith(a.id + ':'))));
 const items = db.items.filter(i => accounts.some(a => a.id === i.a));
-await writeFile(DATA, JSON.stringify({ updatedAt: now, accounts, feeds, items }, null, 1) + '\n');
+await writeFile(DATA, JSON.stringify({ updatedAt: now, accounts, feeds, fans, items }, null, 1) + '\n');
 if (Object.values(feeds).every(f => f.error)) { console.error('全部來源都失敗'); process.exitCode = 1; }

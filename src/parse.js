@@ -83,6 +83,22 @@ export function count(text) {
   return Math.round(Number(m[1].replace(/,/g, '')) * ({ K: 1e3, M: 1e6, B: 1e9 }[m[2]?.toUpperCase()] || 1));
 }
 
+// 頻道頁首：「1.83 thousand subscribers」。滿 1000 後 YouTube 只給三位有效數字
+export function ytSubs(data) {
+  const m = /([\d.,]+)\s*(thousand|million|K|M)?\s+subscribers?\b/i.exec(JSON.stringify(data?.header ?? ''));
+  if (!m) return null;
+  return Math.round(Number(m[1].replace(/,/g, '')) * ({ t: 1e3, k: 1e3, m: 1e6 }[m[2]?.[0].toLowerCase()] || 1));
+}
+export function threadsFans(jsons, username) {
+  const walk = o => {
+    if (!o || typeof o !== 'object') return null;
+    if (o.username === username && Number.isInteger(o.follower_count)) return o.follower_count;
+    for (const v of Object.values(o)) { const n = walk(v); if (n != null) return n; }
+    return null;
+  };
+  return walk(jsons);
+}
+
 // 影片頁：讚數直接有；留言數要用 token 再查一次
 export function ytVideoPage(data) {
   const button = [...find(data, 'likeButtonViewModel')].flatMap(b => [...find(b, 'title')]).find(t => typeof t === 'string');
@@ -153,7 +169,7 @@ export function igEmbed(html, username) {
     comments: p.edge_media_to_comment?.count ?? null,
   }));
   // 帳號總貼文數不超過看得到的數量，代表已經看到全部
-  return { items, story: typeof ctx.has_public_story === 'boolean' ? ctx.has_public_story : null, complete: ctx.posts_count > 0 && ctx.posts_count <= items.length };
+  return { items, fans: ctx.followers_count ?? null, story: typeof ctx.has_public_story === 'boolean' ? ctx.has_public_story : null, complete: ctx.posts_count > 0 && ctx.posts_count <= items.length };
 }
 
 export function threadsItems(jsons, username, type) {
