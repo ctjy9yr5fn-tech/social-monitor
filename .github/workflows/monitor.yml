@@ -4,7 +4,7 @@ on:
     - cron: '17 */2 * * *' # 每 2 小時一次；台北 00:17 那次會結算前一天
   workflow_dispatch:
   push:
-    paths: ['accounts.json', 'src/**', 'site/index.html', 'site/status.js', 'package.json', '.github/workflows/monitor.yml']
+    paths: ['accounts.json', 'src/**', 'site/index.html', 'site/status.js', 'package*.json', '.github/workflows/monitor.yml']
 concurrency:
   group: monitor-${{ github.ref }}
 jobs:
