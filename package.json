@@ -1,0 +1,11 @@
+{
+  "name": "social-monitor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node src/check.js",
+    "serve": "node src/serve.js",
+    "test": "node --test"
+  },
+  "dependencies": { "playwright": "^1.56.0" }
+}

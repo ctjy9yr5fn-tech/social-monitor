@@ -1,0 +1,143 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import { chromium } from 'playwright';
+import * as P from './parse.js';
+import { mergeFeed, prune } from './store.js';
+
+const root = new URL('../', import.meta.url);
+const DATA = new URL('site/data.json', root);
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const SHORTS_BACKFILL = 14 * 864e5;
+const now = Date.now();
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function retry(fn, times = 3) {
+  for (let i = 1; ; i++) {
+    try { return await fn(); } catch (e) {
+      if (i >= times) throw e;
+      await sleep(3000 * i);
+    }
+  }
+}
+
+// 下載並解析放在一起重試：YouTube 偶爾會回 200 但內容殘缺
+const get = (url, parse) => retry(async () => {
+  const r = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'en-US,en' }, signal: AbortSignal.timeout(30000) });
+  if (!r.ok) throw new Error(`YouTube 回應 ${r.status}`);
+  return parse(P.ytData(await r.text()));
+});
+
+// 每個 feed 各自成敗，一個失敗不影響其他
+async function feed(fn) {
+  try { return await fn(); } catch (e) { return { error: String(e.message).split('\n')[0].slice(0, 120) }; }
+}
+
+async function youtube(acc, known) {
+  let exact = new Map();
+  const load = slug => feed(async () => ({ data: await get(`${acc.youtube}/${slug}?hl=en&gl=US`, d => (P.ytTab(d, slug), d)) }));
+  const [videos, shorts, posts] = await Promise.all(['videos', 'shorts', 'posts'].map(load));
+
+  // RSS 有精確時間但常常掛掉，所以只當加分項
+  const channelId = [videos, shorts, posts].map(d => d.data?.metadata?.channelMetadataRenderer?.externalId).find(Boolean);
+  if (channelId) {
+    try {
+      const r = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`, { signal: AbortSignal.timeout(15000) });
+      if (r.ok) exact = P.ytRss(await r.text());
+    } catch {}
+  }
+  const refine = it => (exact.has(it.id) ? { ...it, t: exact.get(it.id), approx: false } : it);
+  const tab = (d, slug, fn) => feed(async () => {
+    if (d.error) throw new Error(d.error);
+    const content = P.ytTab(d.data, slug);
+    if (!content) return { items: [], complete: true };
+    const items = await fn(content);
+    return { items, complete: !items.length };
+  });
+
+  return {
+    yt_video: await tab(videos, 'videos', c => P.ytVideos(c, now).map(refine)),
+    yt_short: await tab(shorts, 'shorts', async c => {
+      const out = [];
+      for (const s of P.ytShorts(c)) {
+        let it = known.get(s.id) ? { ...s, t: known.get(s.id).t, approx: known.get(s.id).approx } : s;
+        it = refine(it);
+        if (!it.t) {
+          const time = await get(s.url + '?hl=en&gl=US', d => {
+            const r = P.ytShortTime(d, now);
+            if (!r) throw new Error('Shorts 發布時間讀不到');
+            return r;
+          });
+          it = { ...s, ...time };
+        }
+        out.push(it);
+        if (it.t < now - SHORTS_BACKFILL) break;
+      }
+      return out;
+    }),
+    yt_post: await tab(posts, 'posts', c => P.ytPosts(c, now)),
+  };
+}
+
+async function withPage(browser, fn) {
+  const ctx = await browser.newContext({ locale: 'zh-TW', timezoneId: 'Asia/Taipei', viewport: { width: 1280, height: 1800 } });
+  // 只需要文字資料，不下載圖片影片
+  await ctx.route('**/*', r => (['image', 'media', 'font'].includes(r.request().resourceType()) ? r.abort() : r.continue()));
+  try { return await fn(await ctx.newPage()); } finally { await ctx.close(); }
+}
+
+const instagram = (browser, user) => feed(() => retry(() => withPage(browser, async page => {
+  const r = await page.goto(`https://www.instagram.com/${user}/embed/`, { waitUntil: 'domcontentloaded', timeout: 40000 });
+  if (!r.ok()) throw new Error(`Instagram 回應 ${r.status()}`);
+  const items = P.igEmbed(await page.content(), user);
+  if (!items.length) throw new Error('Instagram 沒有回傳貼文');
+  return { items };
+})));
+
+const threads = (browser, user, type) => feed(() => retry(() => withPage(browser, async page => {
+  const jsons = [];
+  const pending = [];
+  page.on('response', r => {
+    if (/graphql/.test(r.url())) pending.push(r.json().then(j => jsons.push(j), () => {}));
+  });
+  const r = await page.goto(`https://www.threads.com/@${user}${type === 'th_reply' ? '/replies' : ''}`, { waitUntil: 'domcontentloaded', timeout: 40000 });
+  if (!r.ok()) throw new Error(`Threads 回應 ${r.status()}`);
+  await page.waitForTimeout(4000);
+  await page.mouse.wheel(0, 6000);
+  await page.waitForTimeout(2500);
+  await Promise.all(pending);
+  const inline = await page.$$eval('script[type="application/json"]', s => s.map(x => x.textContent).filter(t => t.includes('thread_items')));
+  const items = P.threadsItems([...inline.map(t => JSON.parse(t)), ...jsons], user, type);
+  if (!items.length) throw new Error('Threads 沒有回傳內容');
+  return { items };
+})));
+
+const accounts = JSON.parse(await readFile(new URL('accounts.json', root), 'utf8'));
+let db = { items: [], feeds: {} };
+try { db = JSON.parse(await readFile(DATA, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+const known = new Map(db.items.map(i => [i.id, i]));
+
+const browser = await chromium.launch();
+try {
+  const [yt, meta] = await Promise.all([
+    Promise.all(accounts.map(a => youtube(a, known))),
+    (async () => { // IG / Threads 依帳號逐一跑，避免太密集被擋
+      const out = [];
+      for (const a of accounts) {
+        const [ig, post, reply] = await Promise.all([instagram(browser, a.instagram), threads(browser, a.threads, 'th_post'), threads(browser, a.threads, 'th_reply')]);
+        out.push({ ig, th_post: post, th_reply: reply });
+      }
+      return out;
+    })(),
+  ]);
+  accounts.forEach((a, i) => {
+    for (const [name, result] of Object.entries({ ...yt[i], ...meta[i] })) {
+      mergeFeed(db, `${a.id}:${name}`, a.id, result, now);
+      console.log(`${a.name} ${name}: ${result.error ? '✗ ' + result.error : result.items.length + ' 筆'}`);
+    }
+  });
+} finally { await browser.close(); }
+
+prune(db, now);
+const feeds = Object.fromEntries(Object.entries(db.feeds).filter(([k]) => accounts.some(a => k.startsWith(a.id + ':'))));
+const items = db.items.filter(i => accounts.some(a => a.id === i.a));
+await writeFile(DATA, JSON.stringify({ updatedAt: now, accounts, feeds, items }, null, 1) + '\n');
+if (Object.values(feeds).every(f => f.error)) { console.error('全部來源都失敗'); process.exitCode = 1; }

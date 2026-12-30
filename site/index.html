@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>頻道更新監控</title>
+<meta name="claude:search" content="每日社群更新監控看板。列出每個帳號在 YouTube 長影片、短影片、貼文，Instagram 貼文、短影片，Threads 發文與海巡回覆是否有新內容，可切換日期並點開看當天的內容連結。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#161616,#f2f2f2);--sub:light-dark(#5c5c5c,#adadad);--line:light-dark(#dcdcdc,#383838);
+--yes:light-dark(#0b7a43,#1c8f55);--no:light-dark(#fbe0dd,#54201c);--noink:light-dark(#a3170c,#ffb9b1);--wait:light-dark(#fff0c7,#4a3a0c);--waitink:light-dark(#6f4e00,#ffdc85);--unk:light-dark(#efefef,#262626)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans TC",system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:28px 16px 56px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0;font-weight:900}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:end;margin-bottom:22px}
+.top p{margin:8px 0 0;color:var(--sub)}
+nav{display:flex;gap:6px;align-items:center}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+nav button{min-width:44px;height:44px;border:1px solid var(--line);border-radius:6px;padding:0 12px}
+nav button:disabled{opacity:.35;cursor:default}
+nav strong{min-width:116px;text-align:center}
+button:focus-visible,a:focus-visible{outline:3px solid #2b7de9;outline-offset:2px}
+#warn{background:var(--wait);color:var(--waitink);padding:10px 14px;border-radius:6px;margin:0 0 18px}
+.row{display:grid;grid-template-columns:92px repeat(7,minmax(0,1fr));gap:6px;margin-bottom:6px}
+.row h2{font-size:20px;margin:0;align-self:center}
+.head{position:sticky;top:0;background:var(--bg);z-index:1;padding:6px 0;margin:0}
+.head span{color:#fff;font-weight:700;text-align:center;padding:7px 2px;border-radius:6px;font-size:14px;line-height:1.3}
+.head small{display:block;font-weight:400;font-size:13px}
+.YouTube{background:#d92d27}.Instagram{background:#a8329b}.Threads{background:light-dark(#1c1c1c,#4a4a4a)}
+.cell{min-height:92px;border-radius:6px;padding:10px 6px 8px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;width:100%}
+.cell b{font-size:15px;font-weight:700;margin:auto 0}.cell .lab{display:none}
+.yes{background:var(--yes);color:#fff}.yes b{font-size:30px;line-height:1;font-weight:900}
+.no{background:var(--no);color:var(--noink)}.wait{background:var(--wait);color:var(--waitink)}.unknown{background:var(--unk);color:var(--sub)}
+.cell[aria-expanded=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.week{display:flex;gap:4px;margin-top:8px}
+.week i{width:7px;height:7px;border-radius:50%;border:1.5px solid currentColor;opacity:.9}.week i.on{background:currentColor}.week i.q{border-style:dotted;opacity:.5}
+.detail{grid-column:1/-1;border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin:4px 0 10px}
+.detail h3{margin:0 0 6px;font-size:16px}.detail p{margin:0;color:var(--sub)}
+.detail ul{list-style:none;margin:0;padding:0}.detail li{display:flex;gap:14px;border-top:1px solid var(--line)}
+.detail time{flex:none;width:62px;color:var(--sub);padding:9px 0;font-variant-numeric:tabular-nums}
+.detail a{color:inherit;padding:9px 0;flex:1;overflow-wrap:anywhere}
+footer{color:var(--sub);font-size:14px;margin-top:22px;max-width:70ch}footer p{margin:0 0 6px}
+@media(max-width:760px){
+.head{display:none}.row{grid-template-columns:repeat(6,minmax(0,1fr));margin-bottom:22px}.row h2{grid-column:1/-1;font-size:22px}
+.cell{grid-column:span 2;min-height:104px;padding-top:0;overflow:hidden}.cell.two{grid-column:span 3}
+.cell .lab{display:block;align-self:stretch;margin:0 -6px;color:#fff;font-size:13px;padding:4px 2px}
+.top{align-items:start}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><div><h1 id="title">頻道更新監控</h1><p id="sub">讀取資料中…</p></div>
+<nav aria-label="切換日期"><button id="prev" aria-label="前一天">←</button><strong id="date"></strong><button id="next" aria-label="後一天">→</button><button id="today">今天</button></nav></div>
+<p id="warn" hidden></p>
+<div id="board"></div>
+<footer>
+<p>點格子可看當天內容。數字後的「+」代表至少這麼多，實際可能更多；時間前的「約」代表平台只提供大略時間。</p>
+<p>格子下方圓點是截至所選日期的 7 天：實心有更新、空心沒更新、虛線無法判斷。日期以台北時間計算。</p>
+</footer>
+</main>
+<script type="module">
+import { TYPES, cell, dayOf, dayStart } from './status.js';
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const fmt = (t, o) => new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hourCycle: 'h23', ...o }).format(t);
+const LABEL = { no: '沒更新', wait: '還沒更新', unknown: '無法判斷' };
+let data, day, open = null;
+
+function detail(acc, type, c) {
+  const box = el('div', 'detail');
+  box.append(el('h3', '', `${acc.name}・${type.group} ${type.name}`));
+  if (!c.items.length) { box.append(el('p', '', c.why || (c.state === 'no' ? '這天沒有新內容。' : '今天到目前為止沒有新內容。'))); return box; }
+  const ul = el('ul');
+  for (const i of [...c.items].sort((a, b) => b.t - a.t)) {
+    const li = el('li'), a = el('a', '', i.title || '（無標題）');
+    if (/^https:\/\//.test(i.url)) a.href = i.url;
+    a.target = '_blank'; a.rel = 'noopener';
+    li.append(el('time', '', i.approx ? '約當天' : fmt(i.t, { hour: '2-digit', minute: '2-digit' })), a);
+    ul.append(li);
+  }
+  box.append(ul);
+  return box;
+}
+
+function draw() {
+  const today = dayOf(Date.now()), t = dayStart(day);
+  $('date').textContent = fmt(t, { month: 'numeric', day: 'numeric', weekday: 'short' });
+  $('next').disabled = $('today').disabled = day >= today;
+  $('prev').disabled = day <= today - 60;
+  const board = $('board'), head = el('div', 'row head');
+  board.replaceChildren(head);
+  head.append(el('div'));
+  for (const ty of TYPES) { const s = el('span', ty.group, ty.group); s.append(el('small', '', ty.name)); head.append(s); }
+  let yes = 0, unknown = 0;
+  for (const acc of data.accounts) {
+    const row = el('div', 'row');
+    row.append(el('h2', '', acc.name));
+    let shown = null;
+    for (const ty of TYPES) {
+      const c = cell(data, acc.id, ty, day), key = acc.id + ':' + ty.id;
+      if (c.state === 'yes') yes++; if (c.state === 'unknown') unknown++;
+      const b = el('button', `cell ${c.state}${ty.group === 'YouTube' ? '' : ' two'}`);
+      const text = c.state === 'yes' ? c.items.length + (c.partial ? '+' : '') : LABEL[c.state];
+      b.id = key;
+      b.setAttribute('aria-expanded', open === key);
+      b.setAttribute('aria-label', `${acc.name} ${ty.group} ${ty.name}：${c.state === 'yes' ? `有更新 ${text} 則` : text}`);
+      const week = el('span', 'week');
+      for (let d = day - 6; d <= day; d++) { const s = cell(data, acc.id, ty, d).state; week.append(el('i', s === 'yes' ? 'on' : s === 'unknown' ? 'q' : '')); }
+      b.append(el('span', 'lab ' + ty.group, ty.group + ' ' + ty.name), el('b', '', text), week);
+      b.onclick = () => { open = open === key ? null : key; draw(); $(key).focus(); };
+      row.append(b);
+      if (open === key) shown = detail(acc, ty, c);
+    }
+    if (shown) row.append(shown);
+    board.append(row);
+  }
+  const total = data.accounts.length * TYPES.length;
+  $('title').textContent = `${total} 項中 ${yes} 項${day === today ? '今天' : ''}有更新`;
+  $('sub').textContent = `頻道更新監控・${total - yes - unknown} 項沒更新・${unknown} 項無法判斷・最後檢查 ${fmt(data.updatedAt, { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}`;
+}
+
+for (const [id, f] of [['prev', () => day--], ['next', () => day++], ['today', () => day = dayOf(Date.now())]]) $(id).onclick = () => { if (data) { f(); draw(); } };
+async function load() {
+  const r = await fetch('data.json', { cache: 'no-cache' });
+  if (!r.ok) throw new Error(r.status);
+  data = await r.json();
+  day ??= dayOf(Date.now());
+  const hours = Math.floor((Date.now() - data.updatedAt) / 36e5);
+  $('warn').hidden = hours < 5;
+  $('warn').textContent = `資料已經 ${hours} 小時沒有更新，自動檢查可能停了。`;
+  draw();
+}
+load().catch(() => { $('sub').textContent = '讀不到資料，請先執行一次檢查。'; });
+setInterval(() => load().catch(() => {}), 10 * 60e3);
+</script>
+</body>
+</html>
