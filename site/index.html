@@ -68,7 +68,7 @@ main.wrap{margin-top:-46px;padding-bottom:28px}
 .fan{display:grid;grid-template-columns:150px repeat(3,minmax(0,1fr));align-items:center;padding:8px 10px;border-top:2px dotted var(--slot);text-align:center}
 .fan h4{margin:0;font-size:16px;font-weight:900;text-align:left;padding-left:4px}
 .fan.top{border:0;padding:8px 10px 4px;font-size:13px;font-weight:700}.fan.top span{color:light-dark(var(--c),color-mix(in srgb,var(--c) 60%,#fff))}
-.fan b{display:block;font-size:20px;line-height:1.2}.fan small{color:var(--sub);font-size:13px}.fan .down{color:var(--miss)}
+.fan b{display:block;font-size:20px;line-height:1.2}.fan small{color:var(--sub);font-size:13px}.fan .same{font-size:16px;color:var(--sub)}.fan .down{color:var(--miss)}
 footer{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:13px;margin:12px 4px 0}
 footer p{flex:1 1 100%;margin:0 0 4px;font-size:15px;color:var(--ink)}
 footer span{display:flex;align-items:center;gap:6px}footer .cell{height:auto}footer .cell i{width:20px;height:20px;font-size:11px;box-shadow:none}
@@ -220,13 +220,15 @@ function drawFans() {
       const g = growth(data.fans?.[`${acc.id}:${p}`], day), c = el('div');
       if (g) days.push(g.days);
       const about = p === 'yt' && g?.now >= 1000 ? '約 ' : '';
-      c.append(el('b', 'num' + (g?.diff < 0 ? ' down' : ''), g ? (g.diff > 0 ? '+' : g.diff < 0 ? '−' : '') + Math.abs(g.diff).toLocaleString() : '–'), el('small', '', g ? `${about}${g.now.toLocaleString()}` : '沒有紀錄'));
+      c.append(el('b', 'num' + (g?.diff < 0 ? ' down' : g?.diff ? '' : ' same'), !g ? '–' : g.diff ? (g.diff > 0 ? '+' : '−') + Math.abs(g.diff).toLocaleString() : '持平'), el('small', '', g ? `共 ${about}${g.now.toLocaleString()} 人` : '沒有紀錄'));
       row.append(c);
     }
     rows.push(row);
   }
   const least = Math.min(...days), bar = el('header');
-  bar.append(el('h3', '', '7 天粉絲增長'), el('p', '', !days.length ? '這天還沒開始記錄。' : least < 6.9 ? least < 1 / 24 ? '剛開始記錄，滿 7 天後就是完整的 7 天增減。下方小字是目前總數。' : `累積不到 7 天，目前是 ${least < 1 ? Math.floor(least * 24) + ' 小時' : Math.floor(least) + ' 天'}內的增減。下方小字是總數。` : '下方小字是目前總數。'));
+  const note = !days.length ? '這天還沒開始記錄' : least < 1 / 24 ? '剛開始記錄' : least < 6.9 ? `目前累積 ${least < 1 ? Math.floor(least * 24) + ' 小時' : Math.floor(least) + ' 天'}` : '';
+  bar.append(el('h3', '', '7 天粉絲增長'));
+  if (note) bar.append(el('p', '', note));
   $('fans').replaceChildren(bar, top, ...rows);
 }
 
