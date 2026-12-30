@@ -118,8 +118,9 @@ function detail(acc, type, c) {
   box.append(el('h3', '', `${acc.name}・${type.group} ${type.name}`));
   if (!c.items.length) { box.append(el('p', '', c.why || (c.state === 'no' ? '這天沒有新內容。' : '今天到目前為止沒有新內容。'))); return box; }
   const ul = el('ul');
+  const like = type.group === 'Threads' ? '愛心' : '讚';
   const sum = k => c.items.some(i => i[k] != null) ? c.items.reduce((n, i) => n + (i[k] ?? 0), 0) : null;
-  const totals = [sum('likes') != null && `讚 ${sum('likes')}`, sum('comments') != null && `留言 ${sum('comments')}`].filter(Boolean);
+  const totals = [sum('likes') != null && `${like} ${sum('likes')}`, sum('comments') != null && `留言 ${sum('comments')}`].filter(Boolean);
   if (totals.length && c.items.length > 1) box.firstChild.textContent += `　合計 ${totals.join('　')}`;
   const hm = t => fmt(t, { hour: '2-digit', minute: '2-digit' });
   if (c.check) {
@@ -139,7 +140,7 @@ function detail(acc, type, c) {
       when = i.approx ? '時間約略' : `${i.rough ? '約 ' : ''}${hm(i.t)}–${now ? '直播中' : i.dur ? hm(i.t + i.dur) : '已結束'}`;
       a.textContent += span;
     }
-    const body = el('div'), stats = [i.likes != null && `讚 ${i.likes}`, i.comments != null && `留言 ${i.comments}`].filter(Boolean);
+    const body = el('div'), stats = [i.likes != null && `${like} ${i.likes}`, i.comments != null && `留言 ${i.comments}`].filter(Boolean);
     body.append(a);
     if (stats.length) body.append(el('small', '', stats.join('　')));
     li.append(el('time', '', when), body);

@@ -138,3 +138,9 @@ test('讚數與留言數', () => {
   mergeFeed(d, 'a:ig', 'a', { items: [{ ...it('1', noon), likes: 5, comments: 2 }] }, noon + H);
   assert.deepEqual([d.items[0].likes, d.items[0].comments], [5, 2]);
 });
+
+test('Threads 愛心與留言數', () => {
+  const j = [{ thread_items: [{ post: { code: 'p', taken_at: 1, like_count: 9, user: { username: 'me' }, text_post_app_info: { is_reply: false, direct_reply_count: 3 } } }] }];
+  const [p] = P.threadsItems(j, 'me', 'th_post');
+  assert.deepEqual([p.likes, p.comments], [9, 3]);
+});

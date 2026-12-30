@@ -169,6 +169,8 @@ export function threadsItems(jsons, username, type) {
         id: post.code, type, t: post.taken_at * 1000,
         url: `https://www.threads.com/@${username}/post/${post.code}`,
         title: clean((type === 'th_reply' ? `回覆 @${target}：` : '') + (post.caption?.text || '（無文字）')),
+        likes: post.like_and_view_counts_disabled ? null : post.like_count ?? null,
+        comments: info.direct_reply_count ?? null,
       });
     }
   }
