@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798626670351,
+ "updatedAt": 1798627847734,
  "accounts": [
   {
    "id": "david",
@@ -80,24 +80,55 @@
    "instagram": "trader___mikearthur",
    "threads": "trader___mikearthur",
    "team": "冰凍戰隊"
+  },
+  {
+   "id": "ppmo",
+   "name": "毛總",
+   "youtube": "https://www.youtube.com/@ppmo_pumpummo",
+   "instagram": "ppmo_crypto",
+   "threads": "ppmo_crypto",
+   "team": "龐龐毛"
+  },
+  {
+   "id": "awei",
+   "name": "阿偉",
+   "youtube": "https://www.youtube.com/@ppmo-awei",
+   "instagram": "ppmoawei_crypto",
+   "threads": "ppmoawei_crypto",
+   "team": "龐龐毛"
+  },
+  {
+   "id": "chris",
+   "name": "吉哥",
+   "youtube": "https://www.youtube.com/@chris-01111",
+   "instagram": "ppmo_chris111",
+   "threads": "ppmo_chris111",
+   "team": "龐龐毛"
+  },
+  {
+   "id": "snorlax",
+   "name": "卡十三",
+   "youtube": "https://www.youtube.com/@%E5%8A%A0%E5%AF%86%E5%8D%A1%E6%AF%94%E7%8D%B8-Snorlax",
+   "instagram": "snorlax.9967",
+   "threads": "snorlax.7793",
+   "team": "龐龐毛"
   }
  ],
  "feeds": {
   "david:yt_video": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "david:yt_short": {
-   "lastOk": 1798625739802,
+   "lastOk": 1798627847734,
    "coverFrom": 1763928000000,
    "gaps": [],
-   "lastTry": 1798626670351,
-   "error": "fetch failed"
+   "lastTry": 1798627847734
   },
   "david:yt_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 0,
    "gaps": [
     [
@@ -105,52 +136,52 @@
      1798620606572
     ]
    ],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "david:ig": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798524677000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "david:th_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798547479000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "david:th_reply": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798554273000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "fx:yt_video": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "fx:yt_short": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1797364800000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "fx:yt_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798570899662,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "fx:ig": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798616798000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "fx:th_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798564036000,
    "gaps": [
     [
@@ -158,82 +189,82 @@
      1798611352000
     ]
    ],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "fx:th_reply": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798600811000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mojin:yt_video": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mojin:yt_short": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1797105600000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mojin:yt_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1781760699662,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mojin:ig": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1796384158000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mojin:th_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1796384166000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mojin:th_reply": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798532199000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "chien:yt_video": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1792128699662,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "chien:yt_short": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1797364800000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "chien:yt_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1786944699662,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "chien:ig": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798356677000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "chien:th_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1795251800000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "chien:th_reply": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798589551000,
    "gaps": [
     [
@@ -241,40 +272,40 @@
      1798621941000
     ]
    ],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "sheep:yt_video": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "sheep:yt_short": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1797364800000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "sheep:yt_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "sheep:ig": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1777726042000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "sheep:th_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798533607000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "sheep:th_reply": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798598328000,
    "gaps": [
     [
@@ -282,191 +313,379 @@
      1798614607000
     ]
    ],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "tong:yt_video": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1781773814267,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "tong:yt_short": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1793390400000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "tong:yt_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1792141814267,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "tong:ig": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798516804000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "tong:th_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798545616000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "tong:th_reply": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798611354000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "wuyo:yt_video": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1796505014267,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "wuyo:yt_short": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1797364800000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "wuyo:yt_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1797887414267,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "wuyo:ig": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798462893000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "wuyo:th_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798538453000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "wuyo:th_reply": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798437852000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "meng:yt_video": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1779181814267,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "meng:yt_short": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1797278400000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "meng:yt_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1797973814267,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "meng:ig": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798442102000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "meng:th_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798533684000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "meng:th_reply": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1770261336000,
-   "gaps": [],
-   "lastTry": 1798626670351
+   "gaps": [
+    [
+     1798626670351,
+     1798627234000
+    ]
+   ],
+   "lastTry": 1798627847734
   },
   "fly:yt_video": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1789549814267,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "fly:yt_short": {
-   "lastOk": 1798625739802,
+   "lastOk": 1798627847734,
    "coverFrom": 1784577600000,
    "gaps": [],
-   "lastTry": 1798626670351,
-   "error": "fetch failed"
+   "lastTry": 1798627847734
   },
   "fly:yt_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1786957814267,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "fly:ig": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "fly:th_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798439604000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "fly:th_reply": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798600230000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mike:yt_video": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1779181814267,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mike:yt_short": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1797364800000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mike:yt_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1797628214267,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mike:ig": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1771934320000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mike:th_post": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1798364815000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
   },
   "mike:th_reply": {
-   "lastOk": 1798626670351,
+   "lastOk": 1798627847734,
    "coverFrom": 1780047915000,
    "gaps": [],
-   "lastTry": 1798626670351
+   "lastTry": 1798627847734
+  },
+  "ppmo:yt_video": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1786963847734,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "ppmo:yt_short": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1791144000000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "ppmo:yt_post": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1751323847734,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "ppmo:ig": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798250405000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "ppmo:th_post": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798538411000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "ppmo:th_reply": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798620920000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "awei:yt_video": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1792147847734,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "awei:yt_short": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1797364800000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "awei:yt_post": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1781779847734,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "awei:ig": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798467424000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "awei:th_post": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798114299000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "awei:th_reply": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798548172000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "chris:yt_video": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1789555847734,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "chris:yt_short": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1797364800000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "chris:yt_post": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1751323847734,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "chris:ig": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798464481000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "chris:th_post": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798565791000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "chris:th_reply": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798621703000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "snorlax:yt_video": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1789555847734,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "snorlax:yt_short": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1773777600000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "snorlax:yt_post": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1751323847734,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "snorlax:ig": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798468587000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "snorlax:th_post": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1798541101000,
+   "gaps": [],
+   "lastTry": 1798627847734
+  },
+  "snorlax:th_reply": {
+   "lastOk": 1798627847734,
+   "coverFrom": 1784874151000,
+   "gaps": [],
+   "lastTry": 1798627847734
   }
  },
  "items": [
+  {
+   "a": "meng",
+   "id": "DhkdrT_GGKB",
+   "type": "th_reply",
+   "t": 1798627361000,
+   "url": "https://www.threads.com/@cryptotradinglive/post/DhkdrT_GGKB",
+   "title": "回覆 @still_cloudflora：來了互追❤️我是交易員～可以一起交流學習https://youtube.com/channel/UCdoL1bWPuguuFgiGD9Lj"
+  },
+  {
+   "a": "meng",
+   "id": "Dhkdka2GAc4",
+   "type": "th_reply",
+   "t": 1798627304000,
+   "url": "https://www.threads.com/@cryptotradinglive/post/Dhkdka2GAc4",
+   "title": "回覆 @cindy10092517：互追！跨年打算在家取暖 跟盤面一起跨🤩"
+  },
+  {
+   "a": "meng",
+   "id": "DhkdgPdmCo1",
+   "type": "th_reply",
+   "t": 1798627270000,
+   "url": "https://www.threads.com/@cryptotradinglive/post/DhkdgPdmCo1",
+   "title": "回覆 @ajhsu0820：母災何時才要來🥹但我們可以一起討論！"
+  },
+  {
+   "a": "meng",
+   "id": "Dhkdb4emNmb",
+   "type": "th_reply",
+   "t": 1798627234000,
+   "url": "https://www.threads.com/@cryptotradinglive/post/Dhkdb4emNmb",
+   "title": "回覆 @tong.trader：學習"
+  },
+  {
+   "a": "fx",
+   "id": "Dhkcb3IkVhG",
+   "type": "th_post",
+   "t": 1798626713000,
+   "url": "https://www.threads.com/@dmc_.fxx/post/Dhkcb3IkVhG",
+   "title": "你出門會先摸口袋：手機、錢包、鑰匙 那你下單前，有先檢查嗎？ 很多人賠錢，不是看不懂圖 是還沒想清楚就按下去了 這 5 題，有 1 題答不出來就先不做 先收藏，下單前拿出來看 📌"
+  },
   {
    "a": "meng",
    "id": "B5QXXpCkNeo",
@@ -708,6 +927,94 @@
    "title": "回覆 @jiandalai：追追"
   },
   {
+   "a": "chris",
+   "id": "DhkTI1WGIpH",
+   "type": "th_reply",
+   "t": 1798621835000,
+   "url": "https://www.threads.com/@ppmo_chris111/post/DhkTI1WGIpH",
+   "title": "回覆 @crypto_.yi：整理得很細，每一段都寫出理由，看得出來很用心"
+  },
+  {
+   "a": "chris",
+   "id": "DhkTFEzGKR_",
+   "type": "th_reply",
+   "t": 1798621805000,
+   "url": "https://www.threads.com/@ppmo_chris111/post/DhkTFEzGKR_",
+   "title": "回覆 @weiy.07：趕上的那一刻一定超開心，這份好心情會傳染"
+  },
+  {
+   "a": "chris",
+   "id": "DhkS93aGMou",
+   "type": "th_reply",
+   "t": 1798621746000,
+   "url": "https://www.threads.com/@ppmo_chris111/post/DhkS93aGMou",
+   "title": "回覆 @yun30426：上到頭痛還繼續學，這份認真真的很棒"
+  },
+  {
+   "a": "chris",
+   "id": "DhkS4r_mDGm",
+   "type": "th_reply",
+   "t": 1798621703000,
+   "url": "https://www.threads.com/@ppmo_chris111/post/DhkS4r_mDGm",
+   "title": "回覆 @snorlax.7793：用夜市排隊來比喻成交量，好生動，整組圖看起來很舒服"
+  },
+  {
+   "a": "ppmo",
+   "id": "DhkSNq4mULV",
+   "type": "th_reply",
+   "t": 1798621351000,
+   "url": "https://www.threads.com/@ppmo_crypto/post/DhkSNq4mULV",
+   "title": "回覆 @pan__1229：哈哈，那今年的蛋糕有吃到嗎？"
+  },
+  {
+   "a": "awei",
+   "id": "DhkR_yCq2e9",
+   "type": "ig_reel",
+   "t": 1798621254000,
+   "url": "https://www.instagram.com/p/DhkR_yCq2e9/",
+   "title": "合約槓桿怎麼選？不是先挑倍數，是先決定這筆最多虧多少。逐倉爆倉距離表和三步算倉位，收藏起來開單前算一次。 逐倉估算，反向走多少會爆倉： → 5 倍：約 20% → 10 倍：約 1"
+  },
+  {
+   "a": "awei",
+   "id": "TXb-Rzk3vUo",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/TXb-Rzk3vUo",
+   "title": "【合約新手】槓桿怎麼選？先算停損再選倍數 #Shorts",
+   "t": 1798621220000
+  },
+  {
+   "a": "ppmo",
+   "id": "DhkR9B3Gd7t",
+   "type": "th_reply",
+   "t": 1798621214000,
+   "url": "https://www.threads.com/@ppmo_crypto/post/DhkR9B3Gd7t",
+   "title": "回覆 @thruangelaseye：會猶豫，常常是因為賠了才開始想停在哪。下單前先寫好，到了照做，會比臨場決定輕鬆。"
+  },
+  {
+   "a": "ppmo",
+   "id": "DhkRtaVmXi9",
+   "type": "th_post",
+   "t": 1798621087000,
+   "url": "https://www.threads.com/@ppmo_crypto/post/DhkRtaVmXi9",
+   "title": "比特幣 15 年，四次大跌你會在哪次下車？ 十五年前，一顆比特幣只要 11 美元。 後來它四次衝上高點，四次都摔掉六成以上。 2013 年高點後，跌掉 87% 2017 年高點後，"
+  },
+  {
+   "a": "ppmo",
+   "id": "DhkRnHfmbKK",
+   "type": "th_reply",
+   "t": 1798621035000,
+   "url": "https://www.threads.com/@ppmo_crypto/post/DhkRnHfmbKK",
+   "title": "回覆 @youtubercrypto：差別在錢的去向，以前募到就買幣，這次先拿去顧優先股。如果接下來幾週的申報還是這樣，才比較能說是轉向。"
+  },
+  {
+   "a": "ppmo",
+   "id": "DhkRZE5mW5o",
+   "type": "th_reply",
+   "t": 1798620920000,
+   "url": "https://www.threads.com/@ppmo_crypto/post/DhkRZE5mW5o",
+   "title": "回覆 @zhuke_18：光看主選單就有點不敢戴耳機玩了。走廊那個人影會動嗎？"
+  },
+  {
    "a": "mojin",
    "id": "DhkQ_0Uow2I",
    "type": "th_post",
@@ -844,6 +1151,22 @@
    "title": "你想在家上班，成為全職交易員嗎？那你一定要看完 給你 3 秒，先選再看答案。 留言「K棒」，我把必學K棒懶人包傳給你 👇 不構成投資建議 #比特幣 #加密貨幣 #交易 #K線 #"
   },
   {
+   "a": "awei",
+   "id": "DhkJQ3nD6V1",
+   "type": "th_reply",
+   "t": 1798616661000,
+   "url": "https://www.threads.com/@ppmoawei_crypto/post/DhkJQ3nD6V1",
+   "title": "回覆 @trader_dream_2023：這篇把逆風盤的循環寫得太真實了，不停損被摜破、停損又走反向、停手又錯過行情，每一條都是交易員真的經歷過的。最認同你最後那句，紀律很難只用"
+  },
+  {
+   "a": "awei",
+   "id": "DhkJI6Cj_MZ",
+   "type": "th_reply",
+   "t": 1798616595000,
+   "url": "https://www.threads.com/@ppmoawei_crypto/post/DhkJI6Cj_MZ",
+   "title": "回覆 @0917and0113：這種交易回顧寫法真的很少人做得到，盤前先定上中下關價、進場停損出場全寫清楚，最後還做行為自我檢修，把紀律變成可以檢查的清單。尤其你寫賣飛了就別再去想"
+  },
+  {
    "a": "fx",
    "id": "DhkHqRgkXk-",
    "type": "th_post",
@@ -876,6 +1199,22 @@
    "title": "回覆 @goose_return：11 月營收年增 120% 還特別提醒是專案驗收認列、不等於經常性業務翻倍，這個拆解很關鍵。服務毛利占比從 7.2% 升到 10.2% 才是真正值"
   },
   {
+   "a": "chris",
+   "id": "DhkEQNEimH-",
+   "type": "th_post",
+   "t": 1798614031000,
+   "url": "https://www.threads.com/@ppmo_chris111/post/DhkEQNEimH-",
+   "title": "MACD 交叉的時候，高手為什麼反而不進場？ 因為你看到交叉，價格早就跑一段了。 很多人把交叉當成進場的按鈕，一亮就按。 高手只把它當成提醒，先停下來看三件事。 第一，是不是盤整。"
+  },
+  {
+   "a": "chris",
+   "id": "YORrMs3e_7Q",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/YORrMs3e_7Q",
+   "title": "MACD 交叉，高手為什麼反而不進場？",
+   "t": 1798614024000
+  },
+  {
    "a": "wuyo",
    "id": "DhkEOBoAujc",
    "type": "ig_post",
@@ -898,6 +1237,14 @@
    "t": 1798614011000,
    "url": "https://www.threads.com/@dmctrader_david/post/DhkEMuGkba5",
    "title": "想在家上班，當全職交易員？ 先算一題。 連賠 7 次，本金還剩多少？ 每次賠 10%，剩不到一半 每次賠 1%，還有 93% 留得下來的人，差在每次賠多少 你一筆單最多賠幾 %？"
+  },
+  {
+   "a": "chris",
+   "id": "DhkESUZsQRj",
+   "type": "ig_reel",
+   "t": 1798614005000,
+   "url": "https://www.instagram.com/p/DhkESUZsQRj/",
+   "title": "MACD 交叉的時候，高手反而不進場。為什麼？ 因為你看到交叉，價格早就跑一段了。 高手會先看三件事： ① 是不是盤整？兩條線一直纏在一起，交叉大部分是假的，不要做 ② 位置對不對"
   },
   {
    "a": "wuyo",
@@ -988,6 +1335,70 @@
    "title": "回覆 @crystal_52013：「無聊本身就是產品」這個角度很有意思！把 sUSDS 3.80% 跟 Aave USDC 3.55% 的 25bp 利差擺在一起，還先提醒供給暴"
   },
   {
+   "a": "snorlax",
+   "id": "Dhj5kbsH4vm",
+   "type": "th_post",
+   "t": 1798608430000,
+   "url": "https://www.threads.com/@snorlax.7793/post/Dhj5kbsH4vm",
+   "title": "價格一直漲，看了很想追？ 先看圖最下面那排柱子，也就是成交量。 價格漲，量也變多，比較有力。 價格漲，量卻越來越少，先不要追。 不是說它馬上會跌，是跟的人變少了。 你下單之前，會看"
+  },
+  {
+   "a": "snorlax",
+   "id": "Dhj5QUGo74U",
+   "type": "ig_post",
+   "t": 1798608265000,
+   "url": "https://www.instagram.com/p/Dhj5QUGo74U/",
+   "title": "一直漲，看了很想追？先看一眼下面的成交量 👇 成交量，就是 K 線圖最下面那排柱子。柱子高，代表很多人在買賣；柱子短，代表很少人在買賣。就像逛夜市，看攤位前面有沒有人在排隊。 1"
+  },
+  {
+   "a": "snorlax",
+   "id": "UgkxGFh4piJpm7mAdTMpSt0g3NTiPASfW9fF",
+   "type": "yt_post",
+   "t": 1798608047734,
+   "url": "https://www.youtube.com/post/UgkxGFh4piJpm7mAdTMpSt0g3NTiPASfW9fF",
+   "title": "一直漲，看了很想追？先看一眼 K 線圖最下面的成交量 👇 價格漲，量也變多：跟的人變多，比較有力。 價格漲，量卻變少：這叫量價背離，不代表馬上會跌，但先不要追。 突破的時候量沒變"
+  },
+  {
+   "a": "snorlax",
+   "id": "SRhKTGO9lbk",
+   "type": "yt_video",
+   "t": 1798607987000,
+   "url": "https://www.youtube.com/watch?v=SRhKTGO9lbk",
+   "title": "睡一覺就被掃出場？先看現在換誰接班｜ICT 2022 模型第 4 課"
+  },
+  {
+   "a": "snorlax",
+   "id": "SyH_L9pX-EI",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/SyH_L9pX-EI",
+   "title": "跌破缺口!!你要走還是要等",
+   "t": 1798606741000
+  },
+  {
+   "a": "snorlax",
+   "id": "Dhj1w-ijHju",
+   "type": "th_post",
+   "t": 1798606495000,
+   "url": "https://www.threads.com/@snorlax.7793/post/Dhj1w-ijHju",
+   "title": "缺口跌破，要走還是要等？ 反彈到缺口又掉下來 → 不要再硬撐 很快收回缺口上面 → 重新找機會 直接往下跌 → 不要等反彈 不用猜是哪一種，先設好停損，照計畫走就好。 （教學示意，"
+  },
+  {
+   "a": "snorlax",
+   "id": "Dhj1iZcPWbW",
+   "type": "ig_reel",
+   "t": 1798606338000,
+   "url": "https://www.instagram.com/p/Dhj1iZcPWbW/",
+   "title": "價格跌破缺口，要走還是要等？ 先看收盤，再看它接下來怎麼走 👇 ⚠️ 只有影線穿過去、收盤還在缺口裡面，不算跌破 ⚠️ 收盤收在缺口下面，才算跌破 跌破之後，有 3 種可能： 1"
+  },
+  {
+   "a": "ppmo",
+   "id": "DhjzgRqmPKC",
+   "type": "ig_post",
+   "t": 1798605250000,
+   "url": "https://www.instagram.com/p/DhjzgRqmPKC/",
+   "title": "放量突破，你追進去，為什麼還是被套？ 量有放大，不代表市場真的接受這個價格。 要看的是，這些量帶來多少距離。 1. 量有沒有換成距離 2. K 棒的實體收在哪裡 3. 回測有沒有縮"
+  },
+  {
    "a": "david",
    "id": "Dhjzeejj7ay",
    "type": "th_reply",
@@ -1002,6 +1413,22 @@
    "t": 1798605216000,
    "url": "https://www.threads.com/@dmctrader_david/post/DhjzcDkjyEX",
    "title": "回覆 @syuan_nurse：謝謝你把上千筆回報做成一查就有的頁面，430 間院所都收進去了，這份心力真的很了不起🙏"
+  },
+  {
+   "a": "ppmo",
+   "id": "DhjzHMaAg6W",
+   "type": "th_post",
+   "t": 1798605045000,
+   "url": "https://www.threads.com/@ppmo_crypto/post/DhjzHMaAg6W",
+   "title": "連虧之後最危險的一句話：「總該輪到我贏了吧。」 行情不知道你前面輸了幾筆。 這時候加大倉位，不是有把握，是不甘心。"
+  },
+  {
+   "a": "ppmo",
+   "id": "Ugkx8IANw6XVLCkeAhgTwAXu2_Fm1Ov_GGC6",
+   "type": "yt_post",
+   "t": 1798604447734,
+   "url": "https://www.youtube.com/post/Ugkx8IANw6XVLCkeAhgTwAXu2_Fm1Ov_GGC6",
+   "title": "成交量有放大，不代表突破是真的。 要看這些量，有沒有把價格推出去。 你有追過放量突破被套嗎？留言告訴我。 （教學分享，非投資建議）"
   },
   {
    "a": "sheep",
@@ -1060,12 +1487,28 @@
    "title": "你打開圖，第一個看的是哪個週期？ 很多人是先看 5 分鐘，一突破就衝，剛好買在最高點。 把順序倒回來：日線只看方向，1 小時只等價格回到支撐，5 分鐘最後才看，拿來找進場。 順序反"
   },
   {
+   "a": "chris",
+   "id": "DhjvpNoCtVe",
+   "type": "th_post",
+   "t": 1798603226000,
+   "url": "https://www.threads.com/@ppmo_chris111/post/DhjvpNoCtVe",
+   "title": "同一根 K 線，為什麼有時候會漲，有時候會跌？ 很多人看到長長的下影線，就覺得要漲了。 因為跌下去又被買回來，看起來很強。 這句話只對一半。 它出現在低點，代表下面有人在接。 它出"
+  },
+  {
    "a": "tong",
    "id": "Dhjvn9RDlzg",
    "type": "th_post",
    "t": 1798603216000,
    "url": "https://www.threads.com/@tong.trader/post/Dhjvn9RDlzg",
    "title": "你畫支撐是看低點，還是看成交量？ 我會看成交量 很多人在那個價位買過，價格回來才有人在意"
+  },
+  {
+   "a": "chris",
+   "id": "yj-RefgTqw8",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/yj-RefgTqw8",
+   "title": "這一根 K 線收盤，漲還是跌？你猜對幾題",
+   "t": 1798603214000
   },
   {
    "a": "tong",
@@ -1082,6 +1525,14 @@
    "t": 1798603204000,
    "url": "https://www.threads.com/@zizp_qwq/post/DhjvmfLDuYZ",
    "title": "止損快碰到的時候，你有沒有偷偷把它移開？ 我知道那個感覺。 「再給它一點空間，等一下就回來了。」 但是止損，是你還沒緊張的時候決定的。 快碰到的時候，你已經在緊張了。 不要讓緊張的"
+  },
+  {
+   "a": "chris",
+   "id": "DhjvrD6M-6d",
+   "type": "ig_reel",
+   "t": 1798603204000,
+   "url": "https://www.instagram.com/p/DhjvrD6M-6d/",
+   "title": "這一根收盤，你猜漲還是跌？ 先猜，再看答案。 第一題：長長的下影線，出現在低點。 它跌下去，又被買回來，下面有人在接。 第二題：一模一樣的 K 線，出現在高點。 猜漲的，剛好追在最"
   },
   {
    "a": "fly",
@@ -1228,6 +1679,54 @@
    "title": "回覆 @slin__09090：同一檔標的拆成不同區間對照，數字扎實，出處也有附上！"
   },
   {
+   "a": "awei",
+   "id": "Dhjh8aYhIaF",
+   "type": "ig_reel",
+   "t": 1798596060000,
+   "url": "https://www.instagram.com/p/Dhjh8aYhIaF/",
+   "title": "跌破支撐又收回來，空單要怎麼處理？假跌破的看法和停損位置一次整理，收藏起來下次遇到對一次。 ① 跌破支撐 → 很多人跟著追空 ② 下一根收回支撐上面 → 空單的理由沒了，先撤 ③ "
+  },
+  {
+   "a": "ppmo",
+   "id": "kt04WyfbRtQ",
+   "type": "yt_video",
+   "t": 1798596030000,
+   "url": "https://www.youtube.com/watch?v=kt04WyfbRtQ",
+   "title": "123法則怎麼用？3 進場、止損放哪裡，一次看懂（動畫教學）"
+  },
+  {
+   "a": "ppmo",
+   "id": "eQiA_oF0zGs",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/eQiA_oF0zGs",
+   "title": "斐波不要每個位置都掛單，你少等了一步",
+   "t": 1798596025000
+  },
+  {
+   "a": "ppmo",
+   "id": "DhmGrgYgfL1",
+   "type": "ig_reel",
+   "t": 1798596003000,
+   "url": "https://www.instagram.com/p/DhmGrgYgfL1/",
+   "title": "斐波不要每個位置都掛單，你少等了一步 斐波那契，你是不是 0.5、0.618、0.786 每個都掛單？ 結果連續被止損三次。 問題不是斐波沒有用，是你少等了一步。 1. 先抓對方向"
+  },
+  {
+   "a": "awei",
+   "id": "4dce5qj44NA",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/4dce5qj44NA",
+   "title": "【假跌破】跌破支撐又收回來，空單要不要留？ #Shorts",
+   "t": 1798596003000
+  },
+  {
+   "a": "awei",
+   "id": "UgkxgYLjMkItDeGWsX_NQ_IDA5b1K3jrcNM9",
+   "type": "yt_post",
+   "t": 1798593647734,
+   "url": "https://www.youtube.com/post/UgkxgYLjMkItDeGWsX_NQ_IDA5b1K3jrcNM9",
+   "title": "突破頸線，就一定漲嗎？ 我把比特幣最近一年的 1 小時 K，照同一套規則掃了一遍： 找到 22 個頭肩底，14 個收盤站上頸線。 其中能進場的 12 次，停損放右肩下面，只有 2 "
+  },
+  {
    "a": "david",
    "id": "Dhjbg-4RU0e",
    "type": "ig_reel",
@@ -1290,6 +1789,14 @@
    "t": 1798592499662,
    "url": "https://www.youtube.com/post/Ugkxj1c_4C_HqBuMMQdWxCSpfaAvdF14hYxs",
    "title": "RSI 超過 70 就做空？難怪你一直空在半路 70 不是「要跌了」 是「最近漲得很快」 就像車子開到 120，不代表下一秒會停 你站在前面擋，受傷的是你 3 種用法我都畫出來了，"
+  },
+  {
+   "a": "awei",
+   "id": "kij1L0AvEh4",
+   "type": "yt_video",
+   "t": 1798592429000,
+   "url": "https://www.youtube.com/watch?v=kij1L0AvEh4",
+   "title": "頭肩底怎麼看？突破頸線才算數"
   },
   {
    "a": "chien",
@@ -1388,6 +1895,30 @@
    "t": 1798588818000
   },
   {
+   "a": "chris",
+   "id": "Dhi3sX8E9FS",
+   "type": "ig_post",
+   "t": 1798573892000,
+   "url": "https://www.instagram.com/p/Dhi3sX8E9FS/",
+   "title": "你是在交易，還是在賭？ 看你虧錢之後，下一單下多大就知道。 虧越多，下越大，那是賭。 虧了，還是一樣大，那才是交易。 這 5 個徵兆，你中了幾個？ ① 沒有機會，也硬找理由進場 ②"
+  },
+  {
+   "a": "chris",
+   "id": "Dhi22EEEier",
+   "type": "th_post",
+   "t": 1798573447000,
+   "url": "https://www.threads.com/@ppmo_chris111/post/Dhi22EEEier",
+   "title": "你是在交易，還是在賭？ 不用看你賺多少，看你虧錢之後，下一單下多大就知道。 虧越多，下越大，那是賭。 虧了，還是一樣大，那才是交易。 還有這幾個徵兆，你自己對一下。 沒有機會，也硬"
+  },
+  {
+   "a": "chris",
+   "id": "Ugkx4fwuJX2CWbKPAEscxj5q3e4w11RB9ecm",
+   "type": "yt_post",
+   "t": 1798572047734,
+   "url": "https://www.youtube.com/post/Ugkx4fwuJX2CWbKPAEscxj5q3e4w11RB9ecm",
+   "title": "你是在交易，還是在賭？ 看你虧錢之後，下一單下多大就知道。虧越多，下越大，那是賭。虧了，還是一樣大，那才是交易。 左滑看這 5 個徵兆，你中了幾個？ 想學更多技術分析，留言 +1 "
+  },
+  {
    "a": "fx",
    "id": "UgkxGZTLt_SU8pPmqjG-iheJOT_F8m5xbq42",
    "type": "yt_post",
@@ -1412,12 +1943,36 @@
    "title": "均線擺了一堆，還是不知道怎麼看？ 把它想成主人遛狗 主人是均線，走得慢又穩 狗是價格，一直跑來跑去 先看主人往哪走，再看狗跑多遠 這樣就看懂一大半了 4 種看法我都畫出來了，先收藏"
   },
   {
+   "a": "chris",
+   "id": "Dhiq6t_tJN1",
+   "type": "ig_post",
+   "t": 1798567196000,
+   "url": "https://www.instagram.com/p/Dhiq6t_tJN1/",
+   "title": "K 線怎麼看？一根 K 線，只記 4 個價格。 ① 開盤：這段時間一開始的價格 ② 收盤：這段時間結束的價格 ③ 最高：中間衝到最高的地方 ④ 最低：中間跌到最低的地方 粗的那段，"
+  },
+  {
+   "a": "chris",
+   "id": "DhioPaZmPYa",
+   "type": "th_post",
+   "t": 1798565791000,
+   "url": "https://www.threads.com/@ppmo_chris111/post/DhioPaZmPYa",
+   "title": "很多人一打開圖表就頭痛，紅紅綠綠一堆，不知道在看什麼。 其實一根 K 線，只要記 4 個價格。 開盤，是這段時間一開始的價格。 收盤，是這段時間結束的價格。 最高，是中間衝到最高的"
+  },
+  {
    "a": "wuyo",
    "id": "DhinUlGGfN6",
    "type": "th_reply",
    "t": 1798565309000,
    "url": "https://www.threads.com/@wuyo.__/post/DhinUlGGfN6",
    "title": "回覆 @tofuoverdose：好我先接好 但我願意分一些運氣給其他留言的那幾位"
+  },
+  {
+   "a": "chris",
+   "id": "UgkxjFc5Oi94BdeS89zTZdBRr3YudKl-6YHS",
+   "type": "yt_post",
+   "t": 1798564847734,
+   "url": "https://www.youtube.com/post/UgkxjFc5Oi94BdeS89zTZdBRr3YudKl-6YHS",
+   "title": "K 線怎麼看？一根 K 線，只記 4 個價格：開盤、收盤、最高、最低。 收盤比開盤高，就是漲。 收盤比開盤低，就是跌。 小測驗：圖下面三根，哪一根是跌下去，又被買回來？A、B 還是"
   },
   {
    "a": "wuyo",
@@ -1460,12 +2015,28 @@
    "title": "均線擺了一堆，還是不知道怎麼看？ 把它想成主人遛狗 主人是均線，走得慢又穩 狗是價格，一直跑來跑去 先看主人往哪走，再看狗跑多遠 這樣就看懂一大半了 4 種看法我都畫出來了，先收藏"
   },
   {
+   "a": "chris",
+   "id": "60zQmw1uVZg",
+   "type": "yt_video",
+   "t": 1798563585000,
+   "url": "https://www.youtube.com/watch?v=60zQmw1uVZg",
+   "title": "MACD 一交叉就進場？為什麼你總是慢一步"
+  },
+  {
    "a": "fly",
    "id": "Dhiei84Bx7W",
    "type": "ig_reel",
    "t": 1798560772000,
    "url": "https://www.instagram.com/p/Dhiei84Bx7W/",
    "title": "2026 的片段。 有熬過的夜，也有看過的夕陽。 2027 繼續。 #2026回顧 #交易日常 #trader #yearinreview #2027"
+  },
+  {
+   "a": "awei",
+   "id": "DhiTI4SDsgL",
+   "type": "th_reply",
+   "t": 1798554729000,
+   "url": "https://www.threads.com/@ppmoawei_crypto/post/DhiTI4SDsgL",
+   "title": "回覆 @dmc_.fxx：這個切入點很實在，很多人只想著進場和停損，卻忘了浮盈沒落袋之前都只是數字，止盈位置沒先想好，一回吐就容易從賺錢變凹單。你這支用先選答案再看解析的方式也很抓"
   },
   {
    "a": "david",
@@ -1516,6 +2087,14 @@
    "title": "買股票跟日內交易，到底差在哪裡？🧐 先看一件事：做多、做空，看錯了都會虧。 4900 買進，跌到 4700，虧 200。 5200 賣出，漲到 5400，一樣虧 200。 （數字"
   },
   {
+   "a": "ppmo",
+   "id": "DhiInIGkoVA",
+   "type": "th_post",
+   "t": 1798549208000,
+   "url": "https://www.threads.com/@ppmo_crypto/post/DhiInIGkoVA",
+   "title": "連輸 10 筆，帳戶會剩多少？ 每筆賠 2%，大約少 18%。 每筆賠 5%，大約少 40%，要再賺 67% 才能回本。 所以先決定一筆最多賠多少，再想能賺多少。"
+  },
+  {
    "a": "wuyo",
    "id": "UY8sHAR_S-o",
    "type": "yt_short",
@@ -1540,6 +2119,14 @@
    "title": "01｜股票跌一半，可以買嗎？ 股票跌很多可以買嗎？先別急，跌一半不等於便宜。 從 100 塊跌到 50 塊，你覺得便宜就買了，結果它又跌到 40 塊。問題不是運氣差，是下手前沒看一"
   },
   {
+   "a": "awei",
+   "id": "DhiGoUAiY8X",
+   "type": "th_reply",
+   "t": 1798548172000,
+   "url": "https://www.threads.com/@ppmoawei_crypto/post/DhiGoUAiY8X",
+   "title": "回覆 @xunzong97292：這篇講得很準，很多人以為風險只在虧損時，其實浮盈最容易讓人膨脹，原本有計畫的單一加倉就變成情緒單。你點出「看對之後死在加倉」真的很真實。想請教，你"
+  },
+  {
    "a": "david",
    "id": "DhiFTJclqS_",
    "type": "th_post",
@@ -1556,12 +2143,44 @@
    "title": "Bit浪浪勝率只有39%，為什麼能從956美元賺到507萬？拆解他的合約交易策略！"
   },
   {
+   "a": "awei",
+   "id": "DhiBz2hMHiD",
+   "type": "ig_reel",
+   "t": 1798545657000,
+   "url": "https://www.instagram.com/p/DhiBz2hMHiD/",
+   "title": "停損要放哪裡？錘子線、吞噬、突破回測、區間下緣，4種做多進場的停損位置一次整理，收藏起來開單前對一次。 1️⃣ 錘子線進場 → 放在下影線低點下面 2️⃣ 吞噬進場 → 放在吞噬那"
+  },
+  {
+   "a": "snorlax",
+   "id": "DhiB0hBEnZ8",
+   "type": "th_post",
+   "t": 1798545647000,
+   "url": "https://www.threads.com/@snorlax.7793/post/DhiB0hBEnZ8",
+   "title": "方向看對了還是賠，常常是因為進場太急。 衝過昨天高點、收盤又掉回來，先別一開盤就空。 等它彈回上影線裡面，再等小時線轉弱。 沒彈回來？就放過這一次。"
+  },
+  {
    "a": "tong",
    "id": "DhiBwt_krdU",
    "type": "th_post",
    "t": 1798545616000,
    "url": "https://www.threads.com/@tong.trader/post/DhiBwt_krdU",
    "title": "看到這根大黑 K，趕快追空？ 結果剛進場，它就彈上去 因為中間跑太快了 賣得太急，買的來不及接，留下一段「空的」 價格常常會回頭補一段 1️⃣ 先不要追，跌完才進場位置最差 2️⃣"
+  },
+  {
+   "a": "awei",
+   "id": "gEgbMozEK9s",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/gEgbMozEK9s",
+   "title": "【裸K交易】停損放哪？4種進場一次看 #Shorts",
+   "t": 1798545613000
+  },
+  {
+   "a": "snorlax",
+   "id": "DhiBwd8RnWW",
+   "type": "ig_reel",
+   "t": 1798545605000,
+   "url": "https://www.instagram.com/p/DhiBwd8RnWW/",
+   "title": "方向明明看對了，為什麼還是被掃出場？ 問題常常不是方向，是進場太急 👇 1️⃣ 看高低點 把昨天日線的最高點和最低點畫出來。今天衝過高點、收盤卻掉回來，明天可以先偏空看 2️⃣ "
   },
   {
    "a": "tong",
@@ -1578,6 +2197,30 @@
    "t": 1798544414267,
    "url": "https://www.youtube.com/post/UgkxU3-VtXa0Z867TrXqOOzA6x2_o4iOhq-u",
    "title": "家人們~2026 快結束了🎆 這一年你在交易上學到最貴的一課是什麼？ 被插針掃停損、追突破追在最高點、一進場就賠錢、還是不守停損…… 剛入門的家人也可以留：你今年學會的第一件事是"
+  },
+  {
+   "a": "snorlax",
+   "id": "Dhh5EHTDB-_",
+   "type": "th_post",
+   "t": 1798541101000,
+   "url": "https://www.threads.com/@snorlax.7793/post/Dhh5EHTDB-_",
+   "title": "大跌的時候去追空，結果馬上被拉回去？ 打開成交量分布，先找最長的那一條，它叫做 POC。 那是成交最多的價格，價格離開以後，常常會回來找它。 所以大跌先不要急著追。 等它跌破低點又"
+  },
+  {
+   "a": "snorlax",
+   "id": "Dhh5BrPhouy",
+   "type": "ig_reel",
+   "t": 1798541074000,
+   "url": "https://www.instagram.com/p/Dhh5BrPhouy/",
+   "title": "價格突然大跌，你趕快去做空，結果它又漲回來？ 先別急著追，打開「成交量分布」看一下 👇 📊 橫條越長，這個價格成交越多 最長的那一條叫做 POC，價格離開以後，常常會回來找它 "
+  },
+  {
+   "a": "snorlax",
+   "id": "bjRbA_wloOc",
+   "type": "yt_video",
+   "t": 1798540228000,
+   "url": "https://www.youtube.com/watch?v=bjRbA_wloOc",
+   "title": "今天該做多還是做空？先看貴或便宜｜ICT 2022 模型第 2 課"
   },
   {
    "a": "mojin",
@@ -1626,6 +2269,14 @@
    "t": 1798538421000,
    "url": "https://www.youtube.com/watch?v=moV6NEaeBfg",
    "title": "看盤軟體都有，卻很少人打開它？止損放多遠，ATR 告訴你"
+  },
+  {
+   "a": "ppmo",
+   "id": "Dhh0BMbDmHF",
+   "type": "th_post",
+   "t": 1798538411000,
+   "url": "https://www.threads.com/@ppmo_crypto/post/Dhh0BMbDmHF",
+   "title": "停損老是被掃，不一定是有人針對你。 很多人停損就放在前低下面一點點，那個位置大家都看得到。 先看結構在哪裡壞掉，停損放在那裡，再回頭算倉位。"
   },
   {
    "a": "mojin",
@@ -1682,6 +2333,22 @@
    "url": "https://www.youtube.com/shorts/mt9QhmgwwPQ",
    "title": "Don't Let Your Emotions Ruin Your Trades! 5 Investor Archetypes Revealed #Mindset #Trading",
    "t": 1798534899662
+  },
+  {
+   "a": "awei",
+   "id": "DhhtQKgzc53",
+   "type": "ig_reel",
+   "t": 1798534881000,
+   "url": "https://www.instagram.com/p/DhhtQKgzc53/",
+   "title": "虧損後要賺多少才回本？一張表看完，收藏起來開單前看一眼。 回本需要的報酬： 1️⃣ 虧 10% → 要賺約 11% 2️⃣ 虧 20% → 要賺 25% 3️⃣ 虧 50% → 要"
+  },
+  {
+   "a": "awei",
+   "id": "jxBnI-mD3rQ",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/jxBnI-mD3rQ",
+   "title": "【資金管理】合約虧50%要賺多少才回本？ #Shorts",
+   "t": 1798534818000
   },
   {
    "a": "sheep",
@@ -1844,6 +2511,14 @@
    "t": 1798527607000
   },
   {
+   "a": "ppmo",
+   "id": "Dhjh6fpgwPZ",
+   "type": "ig_reel",
+   "t": 1798527245000,
+   "url": "https://www.instagram.com/p/Dhjh6fpgwPZ/",
+   "title": "比特幣 15 年，四次大跌你會在哪次下車？ 十五年前，一顆比特幣只要 11 美元。 後來它四次衝上高點，四次都摔掉六成以上。 2013 年高點後，跌掉 87% 2017 年高點後，"
+  },
+  {
    "a": "meng",
    "id": "Hy3tj7UMuZA",
    "type": "yt_short",
@@ -1882,6 +2557,22 @@
    "url": "https://www.youtube.com/shorts/G-xxgvdP07M",
    "title": "Buying the dip and losing money every time? Both charts are falling, but only one is a buy",
    "t": 1798522292000
+  },
+  {
+   "a": "chris",
+   "id": "DhhQRskNGlm",
+   "type": "ig_reel",
+   "t": 1798519735000,
+   "url": "https://www.instagram.com/p/DhhQRskNGlm/",
+   "title": "MACD 怎麼看？一交叉就進場，難怪你一直被洗。 不是你運氣差，是你沒學會看 MACD。你看到交叉的時候，價格早就跑一段了。 想要完整教材，底下留言「MACD」，我傳給你。 看到交"
+  },
+  {
+   "a": "chris",
+   "id": "edGYd-60DCA",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/edGYd-60DCA",
+   "title": "MACD 怎麼看？一交叉就進場，難怪你一直被洗",
+   "t": 1798519691000
   },
   {
    "a": "wuyo",
@@ -1932,6 +2623,14 @@
    "title": "比特幣暴跌是因為美國古巴開戰？我對了時間才發現不對 #比特幣 #古巴 #比特幣暴跌 #財經新聞 #加密貨幣"
   },
   {
+   "a": "chris",
+   "id": "iYDtsdjFjyI",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/iYDtsdjFjyI",
+   "title": "M 頭一空就被掃？不是主力針對你",
+   "t": 1798516805000
+  },
+  {
    "a": "tong",
    "id": "DhhK4cYzp3k",
    "type": "ig_reel",
@@ -1956,12 +2655,52 @@
    "title": "Why Did I Get Liquidated When I Got the Direction Right? Calculate This Distance Before Us"
   },
   {
+   "a": "awei",
+   "id": "DhhCi0fj7_J",
+   "type": "th_post",
+   "t": 1798512474000,
+   "url": "https://www.threads.com/@ppmoawei_crypto/post/DhhCi0fj7_J",
+   "title": "合約虧 50%，要賺 100% 才回本，這筆帳你算過嗎？ 10,000 虧到剩 5,000，不是再賺 50% 就回來，是要從 5,000 賺回 5,000，整整 +100%。 虧 "
+  },
+  {
    "a": "david",
    "id": "W-Z5SOn6iko",
    "type": "yt_video",
    "t": 1798509636000,
    "url": "https://www.youtube.com/watch?v=W-Z5SOn6iko",
    "title": "不懂規劃，就賺不到錢？高手都在提前佈局｜交易計畫教學"
+  },
+  {
+   "a": "awei",
+   "id": "Dhg9HGoFTaN",
+   "type": "ig_reel",
+   "t": 1798509635000,
+   "url": "https://www.instagram.com/p/Dhg9HGoFTaN/",
+   "title": "長上影線能不能做空？看它出現在壓力區還是區間中間，收藏起來下次先看位置。 1️⃣ 出現在前高壓力區 → 賣方進場，值得注意 → 要做空，等下一根收跌確認 → 停損放在影線高點上面 "
+  },
+  {
+   "a": "awei",
+   "id": "YTE3aLIBrbQ",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/YTE3aLIBrbQ",
+   "title": "【裸K交易】長上影線要做空嗎？先看它在哪 #Shorts",
+   "t": 1798509628000
+  },
+  {
+   "a": "ppmo",
+   "id": "Skiz3poNa1Y",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/Skiz3poNa1Y",
+   "title": "21 看情緒，55 看平衡，100 看終結。三條均線，看懂市場的多空變化。要領取均線指標參數的，留言「+1」。圖表為教學示意行情，非投資建議。#Shorts #均線 #EMA #技",
+   "t": 1798509617000
+  },
+  {
+   "a": "ppmo",
+   "id": "E01PPinem_w",
+   "type": "yt_video",
+   "t": 1798509604000,
+   "url": "https://www.youtube.com/watch?v=E01PPinem_w",
+   "title": "V型反轉怎麼做單？用斐波那契抓回撤，進場跟止損一次講清楚"
   },
   {
    "a": "fx",
@@ -1986,6 +2725,14 @@
    "url": "https://www.youtube.com/shorts/YXQx7-KcuWo",
    "title": "成交量會說話：主力的 4 張底牌｜吸籌、洗盤、拉抬、出貨",
    "t": 1798506018000
+  },
+  {
+   "a": "awei",
+   "id": "EjRPKJCTcYM",
+   "type": "yt_video",
+   "t": 1798506010000,
+   "url": "https://www.youtube.com/watch?v=EjRPKJCTcYM",
+   "title": "Fair Value Gap 是什麼？SMC 缺口怎麼用"
   },
   {
    "a": "david",
@@ -2039,12 +2786,52 @@
    "title": "RSI 超過 70 就賣？難怪你賣完它還一直漲｜RSI 完整教學 6 個重點＋兩年實測"
   },
   {
+   "a": "snorlax",
+   "id": "Dhf0-riR-mM",
+   "type": "ig_reel",
+   "t": 1798471805000,
+   "url": "https://www.instagram.com/p/Dhf0-riR-mM/",
+   "title": "勝率 40% 的策略，做 200 筆，最多會連虧幾次？ 大部分的人猜 3 次，答案是 9 次左右 👇 📊 這不代表策略壞掉 每一筆有 6 成的機會虧，做的次數夠多，就會碰到一長"
+  },
+  {
+   "a": "snorlax",
+   "id": "DhfuxN3t7RP",
+   "type": "ig_reel",
+   "t": 1798468587000,
+   "url": "https://www.instagram.com/p/DhfuxN3t7RP/",
+   "title": "大 K 線後面，出現一根小 K 線？別忽略它，下一段行情可能就從這裡開始 👇 📌 什麼是內包 K 線（Inside Bar） 前面大的叫母 K 線，後面小的，高點和低點都沒有超"
+  },
+  {
    "a": "sheep",
    "id": "qtJXrRq_3Q8",
    "type": "yt_video",
    "t": 1798468124000,
    "url": "https://www.youtube.com/watch?v=qtJXrRq_3Q8",
    "title": "方向看對了，為什麼還是賠錢？同一根K棒，差4倍的原因 #止損 #K棒教學 #交易新手 #裸K #風險控管 #以太幣 #加密貨幣"
+  },
+  {
+   "a": "snorlax",
+   "id": "ca_f1FThcgU",
+   "type": "yt_video",
+   "t": 1798468090000,
+   "url": "https://www.youtube.com/watch?v=ca_f1FThcgU",
+   "title": "跌破就放空？先看這 3 步｜ICT 2022 模型第 1 課"
+  },
+  {
+   "a": "awei",
+   "id": "DhfsiBnKxLt",
+   "type": "ig_reel",
+   "t": 1798467424000,
+   "url": "https://www.instagram.com/p/DhfsiBnKxLt/",
+   "title": "美國打古巴，比特幣跌破 48,000，現在該追嗎？ 目前知道的： 1️⃣ 美軍打擊哈瓦那港口 → 川普說目標是無人機和飛彈計畫 2️⃣ 古巴批評違法 → 俄羅斯、伊朗也譴責 3️⃣"
+  },
+  {
+   "a": "awei",
+   "id": "-KOHeDI20ck",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/-KOHeDI20ck",
+   "title": "比特幣跌破48,000！美國打古巴是唯一原因嗎？ #Shorts",
+   "t": 1798467333000
   },
   {
    "a": "mojin",
@@ -2063,6 +2850,22 @@
    "t": 1798464612000
   },
   {
+   "a": "awei",
+   "id": "DhfnKEKDkEt",
+   "type": "th_post",
+   "t": 1798464561000,
+   "url": "https://www.threads.com/@ppmoawei_crypto/post/DhfnKEKDkEt",
+   "title": "合約停損放哪？我不看你能承受多少錢，我看進場理由在哪裡失效。 放太近：正常波動就把你掃出場，方向對也賺不到 放太遠：錯一次，虧掉好幾次賺的 ｜我的放法 1. 先講清楚為什麼進場：位"
+  },
+  {
+   "a": "chris",
+   "id": "Dhfm4VktsvC",
+   "type": "ig_reel",
+   "t": 1798464481000,
+   "url": "https://www.instagram.com/p/Dhfm4VktsvC/",
+   "title": "M 頭一空就被掃？不是主力針對你，是你空在一個還沒發生的形態上。 想要完整教材，底下留言「M頂」，我傳給你。 看到兩個高點先不要空，市場只看一條線：中間那個低點，頸線。 ① 頸線守"
+  },
+  {
    "a": "wuyo",
    "id": "Dhfj8AWhPVc",
    "type": "ig_reel",
@@ -2077,6 +2880,14 @@
    "url": "https://www.youtube.com/shorts/Zya91Q8-A3A",
    "title": "90%的人看到跌破又收回就買！交易員怎麼等？｜1分鐘學會再等一根K線",
    "t": 1798462806000
+  },
+  {
+   "a": "chris",
+   "id": "qO2oWWUumnc",
+   "type": "yt_video",
+   "t": 1798461868000,
+   "url": "https://www.youtube.com/watch?v=qO2oWWUumnc",
+   "title": "費波那契回檔進場 我必勝的關鍵!"
   },
   {
    "a": "chien",
@@ -2167,6 +2978,14 @@
    "title": "How Much Should You Risk Per Trade? Calculate Your Position Size in One Second | Beginner'"
   },
   {
+   "a": "awei",
+   "id": "sDxsSxZy9_U",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/sDxsSxZy9_U",
+   "title": "【裸K交易】支撐跌破還會彈回去嗎？看回測 #Shorts",
+   "t": 1798448434000
+  },
+  {
    "a": "mike",
    "id": "DhfCgR9DhVQ",
    "type": "th_post",
@@ -2239,12 +3058,28 @@
    "t": 1798438619000
   },
   {
+   "a": "ppmo",
+   "id": "c_YgPW2Plro",
+   "type": "yt_video",
+   "t": 1798438335000,
+   "url": "https://www.youtube.com/watch?v=c_YgPW2Plro",
+   "title": "斐波那契回撤怎麼抓？V型反轉進場、止損、出場五步驟（動畫教學）"
+  },
+  {
    "a": "wuyo",
    "id": "Dhe0N3EDid1",
    "type": "th_reply",
    "t": 1798437852000,
    "url": "https://www.threads.com/@wuyo.__/post/Dhe0N3EDid1",
    "title": "回覆 @dmc_.fxx：三個特徵講得好清楚 讚啦"
+  },
+  {
+   "a": "ppmo",
+   "id": "Dheytw5ix6I",
+   "type": "ig_reel",
+   "t": 1798437097000,
+   "url": "https://www.instagram.com/p/Dheytw5ix6I/",
+   "title": "你真的會使用均線嗎？ 留言「888」領取教材。 很多人只知道黃金交叉做多、死亡交叉做空。 但均線真正的用途，是幫你看懂市場的多空變化。 只要記住三句話： EMA21 看情緒 EMA"
   },
   {
    "a": "mojin",
@@ -2295,6 +3130,14 @@
    "title": "大家都在講的 FVG，急漲完到底在哪裡等？看這 3 個條件"
   },
   {
+   "a": "chris",
+   "id": "bfPQf4NGLrA",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/bfPQf4NGLrA",
+   "title": "回檔到哪裡才能接？費波那契三個位置 我翻倉的秘密",
+   "t": 1798429522000
+  },
+  {
    "a": "mojin",
    "id": "Dhej1yHo41F",
    "type": "th_post",
@@ -2319,6 +3162,30 @@
    "title": "勝率低一直虧？試試高 RR 模型｜新手系列 EP13"
   },
   {
+   "a": "awei",
+   "id": "Dheg5EAj1MY",
+   "type": "th_post",
+   "t": 1798427722000,
+   "url": "https://www.threads.com/@ppmoawei_crypto/post/Dheg5EAj1MY",
+   "title": "FVG 缺口，我查了比特幣 90 天、299 個缺口。 88% 價格會回來，但回來後守住的只有 61%。 比隨便一段價格帶的 68% 還低。 ｜這代表什麼 缺口本身不是進場理由 回"
+  },
+  {
+   "a": "awei",
+   "id": "tFR2-Vv82qg",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/tFR2-Vv82qg",
+   "title": "【裸K交易】同樣是回檔，第三次就不要接了！ #Shorts",
+   "t": 1798423204000
+  },
+  {
+   "a": "ppmo",
+   "id": "bJTx44Ax7a8",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/bJTx44Ax7a8",
+   "title": "比特幣15 年，四次大跌：87%、84%、78%、68%。你會在哪一次下車？要領取教材，私訊我並留言「PPMO」。歷史行情不代表未來，非投資建議。 #btc #高頻交易 #trad",
+   "t": 1798423201000
+  },
+  {
    "a": "sheep",
    "id": "ezGepWgUR_4",
    "type": "yt_short",
@@ -2341,6 +3208,14 @@
    "url": "https://www.youtube.com/shorts/m3E0qFBJQDg",
    "title": "交易 7 層段位，你在第幾層？從猜漲跌到看籌碼",
    "t": 1798419612000
+  },
+  {
+   "a": "awei",
+   "id": "4uCiB9O2Edg",
+   "type": "yt_video",
+   "t": 1798419611000,
+   "url": "https://www.youtube.com/watch?v=4uCiB9O2Edg",
+   "title": "【POC教學】成交量分布圖怎麼看？價格為什麼被吸回去｜比特幣POC實例、籌碼密集區、進場位置"
   },
   {
    "a": "david",
@@ -2477,6 +3352,14 @@
    "t": 1798377607000
   },
   {
+   "a": "chris",
+   "id": "N8IyDmTNYvI",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/N8IyDmTNYvI",
+   "title": "一根日 K，明天只有三種劇本：做空、做多，或是等②",
+   "t": 1798377332000
+  },
+  {
    "a": "mike",
    "id": "AAonNJJLBCE",
    "type": "yt_video",
@@ -2549,6 +3432,14 @@
    "title": "看到長下引線就做多？先看這三件事 99 進場前先檢查： ① 位置：有沒有打到支撐壓力 ②收盤：要收在上半部 ③下一根：站上高點再說 最後那一根，你會做多嗎？留言告訴我想免費學完整課"
   },
   {
+   "a": "awei",
+   "id": "n2J2E_NvORE",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/n2J2E_NvORE",
+   "title": "【裸K交易】吞噬形態就追多？先看三件事 #Shorts",
+   "t": 1798362025000
+  },
+  {
    "a": "tong",
    "id": "RDBspQo2oPs",
    "type": "yt_video",
@@ -2605,6 +3496,22 @@
    "t": 1798356310000
   },
   {
+   "a": "awei",
+   "id": "-WMd_EKvSiE",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/-WMd_EKvSiE",
+   "title": "【裸K交易】比特幣回檔了，三個幣哪個是龍頭？ #Shorts",
+   "t": 1798347628000
+  },
+  {
+   "a": "ppmo",
+   "id": "zMrCUvceWik",
+   "type": "yt_video",
+   "t": 1798344863000,
+   "url": "https://www.youtube.com/watch?v=zMrCUvceWik",
+   "title": "均線教學｜EMA21、55、100 怎麼看？三條均線看懂多空"
+  },
+  {
    "a": "mojin",
    "id": "UBnLeuVY7Qc",
    "type": "yt_video",
@@ -2621,12 +3528,44 @@
    "title": "Why Do Your Lines Get Pierced? 4 Ways to Draw SNR"
   },
   {
+   "a": "awei",
+   "id": "drjaYZ0pk6o",
+   "type": "yt_video",
+   "t": 1798343721000,
+   "url": "https://www.youtube.com/watch?v=drjaYZ0pk6o",
+   "title": "【突破交易】龍頭幣主升段怎麼抓？突破回踩不追高｜裸K SMC 進場點"
+  },
+  {
    "a": "david",
    "id": "c0x6Cx_cyrA",
    "type": "yt_video",
    "t": 1798338600000,
    "url": "https://www.youtube.com/watch?v=c0x6Cx_cyrA",
    "title": "成交量怎麼看？看懂資金足跡，別再只看價格｜成交量教學"
+  },
+  {
+   "a": "chris",
+   "id": "2EteanS-A2w",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/2EteanS-A2w",
+   "title": "只要三根 K 線：日線看方向、一小時找機會、五分鐘進場",
+   "t": 1798336837000
+  },
+  {
+   "a": "ppmo",
+   "id": "Au9yAHIU2Dk",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/Au9yAHIU2Dk",
+   "title": "六個圖表形態，每題 3 秒，猜看漲、看跌，還是兩邊都有可能。認得形態不代表馬上進場，要等確認、控制風險。想領取完整形態教材，留言「PPMO」。圖表為教學示意行情，非投資建議。#sh",
+   "t": 1798336828000
+  },
+  {
+   "a": "ppmo",
+   "id": "Dhbzj5pAC0B",
+   "type": "ig_reel",
+   "t": 1798336804000,
+   "url": "https://www.instagram.com/p/Dhbzj5pAC0B/",
+   "title": "看漲還是看跌？六個圖表，每題 3 秒 看漲、看跌，還是兩邊都有可能？ 六個圖表，每題你只有 3 秒。 先自己猜，再看答案： 1. 下降三角：偏看跌 2. 三重頂：看跌 3. 對稱三"
   },
   {
    "a": "tong",
@@ -2800,6 +3739,24 @@
    "approx": true
   },
   {
+   "a": "awei",
+   "id": "n9MutQiolrc",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/n9MutQiolrc",
+   "title": "【裸K交易】大漲之後深回檔：大分歧，還是見頂衰退？ #Shorts",
+   "t": 1798315200000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "8gOdGGos1Mg",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/8gOdGGos1Mg",
+   "title": "【裸K交易】回到 0.786 為什麼不要預期走太遠？ #Shorts",
+   "t": 1798315200000,
+   "approx": true
+  },
+  {
    "a": "chien",
    "id": "UgkxEalONpEdkyP_zTvuNS6cRVJqiAQeXghX",
    "type": "yt_post",
@@ -2807,6 +3764,14 @@
    "approx": true,
    "url": "https://www.youtube.com/post/UgkxEalONpEdkyP_zTvuNS6cRVJqiAQeXghX",
    "title": "巴菲特的學球理論，快速滾出第一桶金！"
+  },
+  {
+   "a": "snorlax",
+   "id": "LLZt5ukUZ2M",
+   "type": "yt_video",
+   "t": 1798300832000,
+   "url": "https://www.youtube.com/watch?v=LLZt5ukUZ2M",
+   "title": "ICT交易核心概念5-進場前先找空白區"
   },
   {
    "a": "sheep",
@@ -2825,6 +3790,14 @@
    "t": 1798284389000
   },
   {
+   "a": "chris",
+   "id": "NcbARwBqe6k",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/NcbARwBqe6k",
+   "title": "EMA 兩條線怎麼看？新手一定要知道的四個規則",
+   "t": 1798266621000
+  },
+  {
    "a": "fly",
    "id": "2sPPoUq7bME",
    "type": "yt_video",
@@ -2833,12 +3806,94 @@
    "title": "Charts Full of Lines but Still Can't Enter a Trade? Watch How Price Reacts to the Lines Fi"
   },
   {
+   "a": "chris",
+   "id": "5uZxcBFtYWo",
+   "type": "yt_video",
+   "t": 1798251333000,
+   "url": "https://www.youtube.com/watch?v=5uZxcBFtYWo",
+   "title": "抄底總是太早？第一次突破先別買，等第二次"
+  },
+  {
+   "a": "ppmo",
+   "id": "lgR06M-mpU0",
+   "type": "yt_video",
+   "t": 1798250434000,
+   "url": "https://www.youtube.com/watch?v=lgR06M-mpU0",
+   "title": "追多被騙，做空被軋？假突破怎麼分、怎麼避開、怎麼利用"
+  },
+  {
+   "a": "chris",
+   "id": "Yn9LwPhd9ZM",
+   "type": "yt_video",
+   "t": 1798250421000,
+   "url": "https://www.youtube.com/watch?v=Yn9LwPhd9ZM",
+   "title": "123法則 全網最簡單教學 粗暴好用 學會100萬輕鬆賺"
+  },
+  {
+   "a": "ppmo",
+   "id": "oxxZLni3iQI",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/oxxZLni3iQI",
+   "title": "金叉、死叉只是提醒，不是進場訊號。先看方向，再等回踩，進場之前先想好止損。圖表為教學示意行情，非投資建議。 #trading #高頻交易 #要賺就賺波段暴利",
+   "t": 1798250416000
+  },
+  {
+   "a": "ppmo",
+   "id": "DhZOxp3AHcL",
+   "type": "ig_reel",
+   "t": 1798250405000,
+   "url": "https://www.instagram.com/p/DhZOxp3AHcL/",
+   "title": "你看到金叉、死叉，會馬上進場，還是等回踩？留言告訴我。 留言「888」領取教材。 （教學分享，非投資建議）"
+  },
+  {
    "a": "mike",
    "id": "tS64FbXNOXs",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/tS64FbXNOXs",
    "title": "Red Means Up in Taiwan Stocks, Green Means Up in Crypto? Master Candlesticks in Lesson 1 #",
    "t": 1798243237000
+  },
+  {
+   "a": "awei",
+   "id": "SBnvrFeY4qo",
+   "type": "yt_video",
+   "t": 1798239047734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=SBnvrFeY4qo",
+   "title": "【突破交易】假突破怎麼分辨？收線站穩才算｜箱體突破、回測確認"
+  },
+  {
+   "a": "awei",
+   "id": "vrBVVa4PLZ0",
+   "type": "yt_video",
+   "t": 1798239047734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=vrBVVa4PLZ0",
+   "title": "斐波那契到位置就進場？錯！兩套進場策略一次講完"
+  },
+  {
+   "a": "snorlax",
+   "id": "O1AOyzBPuhM",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/O1AOyzBPuhM",
+   "title": "這五個指標你認識嗎!?",
+   "t": 1798235930000
+  },
+  {
+   "a": "snorlax",
+   "id": "08XCcQmY67k",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/08XCcQmY67k",
+   "title": "碰到0.618就馬上進場嗎?!",
+   "t": 1798235857000
+  },
+  {
+   "a": "snorlax",
+   "id": "09axROvbgqM",
+   "type": "yt_video",
+   "t": 1798234337000,
+   "url": "https://www.youtube.com/watch?v=09axROvbgqM",
+   "title": "ICT交易核心概念4-放空前先等反彈"
   },
   {
    "a": "wuyo",
@@ -2985,6 +4040,24 @@
    "approx": true
   },
   {
+   "a": "awei",
+   "id": "l-HaYaYv3GU",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/l-HaYaYv3GU",
+   "title": "【裸K交易】衝過前高你敢追嗎？先看這根怎麼收 #Shorts",
+   "t": 1798228800000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "fej-rZESll4",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/fej-rZESll4",
+   "title": "新手一定要認識的 10 根 K 線，一分鐘看完",
+   "t": 1798228800000,
+   "approx": true
+  },
+  {
    "a": "mike",
    "id": "DhYeE_ekjm_",
    "type": "th_reply",
@@ -3052,6 +4125,14 @@
    "t": 1798203635000
   },
   {
+   "a": "ppmo",
+   "id": "4WyIFLlm7dg",
+   "type": "yt_video",
+   "t": 1798203223000,
+   "url": "https://www.youtube.com/watch?v=4WyIFLlm7dg",
+   "title": "均線不是只看金叉死叉！一小時 EMA 實盤教學，EMA21 跟 EMA55 怎麼看"
+  },
+  {
    "a": "mike",
    "id": "aVERU7JALis",
    "type": "yt_short",
@@ -3114,6 +4195,58 @@
    "t": 1798192815000,
    "url": "https://www.youtube.com/watch?v=pPz82dl9dtY",
    "title": "[Retail Trader's Savior] How to Turn Losses Around and Precisely Capture Breakouts Using T"
+  },
+  {
+   "a": "snorlax",
+   "id": "onjlMInghdk",
+   "type": "yt_video",
+   "t": 1798190431000,
+   "url": "https://www.youtube.com/watch?v=onjlMInghdk",
+   "title": "ICT交易核心概念3-一條線判別合適買入還是賣出"
+  },
+  {
+   "a": "ppmo",
+   "id": "bFHgCuwmzpk",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/bFHgCuwmzpk",
+   "title": "反彈不一定是轉強。照順序看三件事：先看缺口，再看跌破，最後等反彈。圖表為教學示意，非投資建議，交易有風險，請自行判斷。#Shorts #技術分析 #FVG #BOS #K線",
+   "t": 1798185637000
+  },
+  {
+   "a": "awei",
+   "id": "yS-TmEEvkIs",
+   "type": "yt_video",
+   "t": 1798152647734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=yS-TmEEvkIs",
+   "title": "新手必看的斐波那契技巧，看完記得點讚收藏"
+  },
+  {
+   "a": "chris",
+   "id": "zx9EzTzZ-ew",
+   "type": "yt_video",
+   "t": 1798152647734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=zx9EzTzZ-ew",
+   "title": "5分鐘學會SMC爆賺300%用法 -SMC三步驟你必須學會!"
+  },
+  {
+   "a": "chris",
+   "id": "ZVau2bQLTEs",
+   "type": "yt_video",
+   "t": 1798152647734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=ZVau2bQLTEs",
+   "title": "假突破?發現真相 就能翻倉！"
+  },
+  {
+   "a": "chris",
+   "id": "O0zQJ063oMc",
+   "type": "yt_video",
+   "t": 1798152647734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=O0zQJ063oMc",
+   "title": "突破何時可以追單? 這是我翻倉賺百萬的秘密"
   },
   {
    "a": "tong",
@@ -3179,6 +4312,14 @@
    "title": "阿蛇祝大家聖誕快樂🎄 今年你最想跟聖誕老公公要什麼？ A. 停損全部還我 B. 明年抱單抱得住 留 A 或 B👇"
   },
   {
+   "a": "snorlax",
+   "id": "2vJFP7Dkkk4",
+   "type": "yt_video",
+   "t": 1798146040000,
+   "url": "https://www.youtube.com/watch?v=2vJFP7Dkkk4",
+   "title": "ICT交易核心概念2-學會找到主力支撐壓力"
+  },
+  {
    "a": "david",
    "id": "3OBlV2x5b28",
    "type": "yt_short",
@@ -3233,6 +4374,93 @@
    "approx": true
   },
   {
+   "a": "ppmo",
+   "id": "ccZiobMkRCI",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/ccZiobMkRCI",
+   "title": "插針收回進場必須關注的條件 #btc #trading #要賺就賺波段暴利 #crypto",
+   "t": 1798142400000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "s9XAZ7W-oao",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/s9XAZ7W-oao",
+   "title": "【裸K交易】大跌一根你敢接嗎？進場前打四個勾 #Shorts",
+   "t": 1798142400000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "ei4ZieYTxms",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/ei4ZieYTxms",
+   "title": "停損剛被打掉就噴上去？SMC 三步避開",
+   "t": 1798142400000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "9k3b5xH-U_k",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/9k3b5xH-U_k",
+   "title": "真正有用的指標只有這 5 個：EMA、RSI、成交量、VWAP、ATR",
+   "t": 1798142400000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "u1dma4QgHkA",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/u1dma4QgHkA",
+   "title": "只要三根 K 線：日線、1 小時、5 分鐘",
+   "t": 1798142400000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "n-LFqGcxC70",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/n-LFqGcxC70",
+   "title": "吊人線長得像錘子線，差在哪？5 種 K 線教學",
+   "t": 1798142400000,
+   "approx": true
+  },
+  {
+   "a": "snorlax",
+   "id": "p6MibKexpOI",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/p6MibKexpOI",
+   "title": "看對方向，為什麼還是賠？",
+   "t": 1798142400000,
+   "approx": true
+  },
+  {
+   "a": "snorlax",
+   "id": "xNJQnZd72Ds",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/xNJQnZd72Ds",
+   "title": "跌破缺口!!你要走還是要等",
+   "t": 1798136261000
+  },
+  {
+   "a": "ppmo",
+   "id": "NgY90cSGCYk",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/NgY90cSGCYk",
+   "title": "插針收回不等於可以買。照順序看四件事：掃停損、等突破、找缺口、等回檔。圖表為教學示意，非投資建議，交易有風險，請自行判斷。#Shorts #技術分析 #掃停損 #K線 #FVG",
+   "t": 1798134917000
+  },
+  {
+   "a": "ppmo",
+   "id": "HqONyogdELM",
+   "type": "yt_video",
+   "t": 1798134707000,
+   "url": "https://www.youtube.com/watch?v=HqONyogdELM",
+   "title": "市場的真突破還是假突破你怎麼都搞不懂？進場前先看過這三關"
+  },
+  {
    "a": "david",
    "id": "OOOccpbo-CE",
    "type": "yt_video",
@@ -3277,12 +4505,56 @@
    "t": 1798117230000
   },
   {
+   "a": "awei",
+   "id": "DhVLFHWinQT",
+   "type": "th_post",
+   "t": 1798114299000,
+   "url": "https://www.threads.com/@ppmoawei_crypto/post/DhVLFHWinQT",
+   "title": "在箱體中間開單，很容易兩邊都被掃。 往上追被壓力打下來，往下空又被支撐拉回去 😵 ① 為什麼中間不做 → 停損得放在邊緣外面 → 賠的比能賺的還多 ② 只在邊緣動手 → 下緣找多"
+  },
+  {
    "a": "chien",
    "id": "Lhcd1OyLihQ",
    "type": "yt_video",
    "t": 1798108781000,
    "url": "https://www.youtube.com/watch?v=Lhcd1OyLihQ",
    "title": "RSI指標策略 順勢進場 RSI 站上 50 就做多？難怪你一直停損｜先看日線再進場！"
+  },
+  {
+   "a": "ppmo",
+   "id": "ozP_WvePUiU",
+   "type": "yt_video",
+   "t": 1798066247734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=ozP_WvePUiU",
+   "title": "完整教學：牛旗熊旗完整教學：怎麼分、怎麼畫、何時進場、停損放哪"
+  },
+  {
+   "a": "awei",
+   "id": "EOLIxY065AM",
+   "type": "yt_video",
+   "t": 1798066247734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=EOLIxY065AM",
+   "title": "【突破交易】新手必學突破策略｜箱體邊緣進場、停損放哪"
+  },
+  {
+   "a": "chris",
+   "id": "xEgbG50kzRo",
+   "type": "yt_video",
+   "t": 1798066247734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=xEgbG50kzRo",
+   "title": "交易最實用復盤學會賺一百萬 ｜復盤同時是在幫你省錢，千萬不要覺得不重要！"
+  },
+  {
+   "a": "snorlax",
+   "id": "ALMxKe52crM",
+   "type": "yt_video",
+   "t": 1798066247734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=ALMxKe52crM",
+   "title": "價格一突破就追？你需要先看懂這 4 步!!"
   },
   {
    "a": "wuyo",
@@ -3411,6 +4683,132 @@
    "approx": true
   },
   {
+   "a": "ppmo",
+   "id": "tCChYt8LryM",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/tCChYt8LryM",
+   "title": "五個成交量指標都看懂了嗎？？ #trading #高頻交易 #btc #crypto",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "ppmo",
+   "id": "J5Pe-f6t0ss",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/J5Pe-f6t0ss",
+   "title": "五個指標一次看懂RSI、EMA、MACD、VWAP、布林通道",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "zlBcumZTT2w",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/zlBcumZTT2w",
+   "title": "【裸K交易】盯盤一整天沒行情？亞洲盤、歐洲盤、美洲盤怎麼抓 #Shorts",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "lunlBDOSg1w",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/lunlBDOSg1w",
+   "title": "【裸K交易】賠錢不一定是策略爛！12 招各怕什麼行情？ #Shorts",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "1zFW0irPOA0",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/1zFW0irPOA0",
+   "title": "【裸K交易】明明買在低點，為什麼一買就崩？高量區、低量區 #Shorts",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "GvGOn-AQUPM",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/GvGOn-AQUPM",
+   "title": "【裸K交易】停損剛被掃，價格就噴出去？4 個 SMC 觀念 #Shorts",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "PtPGxYgbq4A",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/PtPGxYgbq4A",
+   "title": "【裸K交易】看到量差翻紅就放空？比特幣反而漲了 #Shorts",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "YZag91azlfM",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/YZag91azlfM",
+   "title": "【裸K交易】拼圖沒拼完，不要下單 #Shorts",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "B3R-QsBy55M",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/B3R-QsBy55M",
+   "title": "【裸K交易】5 分鐘看漲，一追就跌？先看大週期 #Shorts",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "M9T7Kh928ZY",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/M9T7Kh928ZY",
+   "title": "【裸K交易】這裡可以進場嗎？進場前 4 個檢查 #Shorts",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "M0wJwb7g5V4",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/M0wJwb7g5V4",
+   "title": "【裸K交易】停損一直被掃？先看你的停損放在哪 #Shorts",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "s9DaQobiDk8",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/s9DaQobiDk8",
+   "title": "【裸K交易】同一根錘子線，為什麼有的不能碰？ #Shorts",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "gzX3Oosfueg",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/gzX3Oosfueg",
+   "title": "突破前高，為什麼高手反而做空？",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "0He6C1apzG8",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/0He6C1apzG8",
+   "title": "8 種 K 線一次看懂，哪一根是賣出訊號？",
+   "t": 1798056000000,
+   "approx": true
+  },
+  {
    "a": "sheep",
    "id": "N0yzKhTk3_M",
    "type": "yt_short",
@@ -3441,6 +4839,15 @@
    "t": 1798020010000,
    "url": "https://www.youtube.com/watch?v=7xtp_wl9kzg",
    "title": "[Crucial] The Fatal Key to Breakout Trading: Slow Build-up vs. Sudden Spikes"
+  },
+  {
+   "a": "chris",
+   "id": "8dx3-sUBBXw",
+   "type": "yt_video",
+   "t": 1797979847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=8dx3-sUBBXw",
+   "title": "站上 VWAP 就能做多？為什麼你一直被洗 什麼時候可以做多，什麼時候可以做空，停損停利怎麼放，還有哪些盤不要碰。這部影片看完馬上就能融會貫通!"
   },
   {
    "a": "wuyo",
@@ -3493,6 +4900,24 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/-UT1bf6y6pA",
    "title": "布林通道收縮＝大行情要來｜布林通道 #shorts",
+   "t": 1797969600000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "QTprATSi8R4",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/QTprATSi8R4",
+   "title": "6 個 K 線型態，看懂買方贏還是賣方贏",
+   "t": 1797969600000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "Aa27FEmoL8w",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/Aa27FEmoL8w",
+   "title": "5 個指標一次看懂：RSI、EMA、MACD、VWAP、布林",
    "t": 1797969600000,
    "approx": true
   },
@@ -3812,6 +5237,15 @@
    "approx": true
   },
   {
+   "a": "chris",
+   "id": "N3kkeFeS4iY",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/N3kkeFeS4iY",
+   "title": "0.618 進場，止損放哪？止盈怎麼抓？ #shorts",
+   "t": 1797710400000,
+   "approx": true
+  },
+  {
    "a": "fx",
    "id": "NzA4OQa4cHI",
    "type": "yt_video",
@@ -3819,6 +5253,15 @@
    "approx": true,
    "url": "https://www.youtube.com/watch?v=NzA4OQa4cHI",
    "title": "How to Trade Short-Term with Market Structure? Tired of Waiting 4 Hours and Messing Up 15-"
+  },
+  {
+   "a": "awei",
+   "id": "OjLu-M69zZM",
+   "type": "yt_video",
+   "t": 1797634247734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=OjLu-M69zZM",
+   "title": "【RSI教學】不敢追高？等 RSI 回 50 再進場｜順勢進場點"
   },
   {
    "a": "wuyo",
@@ -3893,6 +5336,15 @@
    "approx": true
   },
   {
+   "a": "awei",
+   "id": "_XnXIcNhsv4",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/_XnXIcNhsv4",
+   "title": "【裸K交易】怕追高又怕錯過？等回踩再上車 #Shorts",
+   "t": 1797624000000,
+   "approx": true
+  },
+  {
    "a": "david",
    "id": "rzQ9fQEulTo",
    "type": "yt_video",
@@ -3918,6 +5370,15 @@
    "approx": true,
    "url": "https://www.youtube.com/watch?v=zIZp8KxVn04",
    "title": "【裸K教學】20EMA到底好用在哪？動態的支撐阻力這樣用！別再只看靜態指標了！｜價格行為學"
+  },
+  {
+   "a": "awei",
+   "id": "wOSADjbyfA8",
+   "type": "yt_video",
+   "t": 1797547847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=wOSADjbyfA8",
+   "title": "【RSI教學】RSI 背離就反手？小心被洗｜背離進場條件"
   },
   {
    "a": "wuyo",
@@ -3983,6 +5444,33 @@
    "approx": true
   },
   {
+   "a": "awei",
+   "id": "WB182FE88Qc",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/WB182FE88Qc",
+   "title": "【裸K交易】看到背離就放空？背離可以繼續背離 #Shorts",
+   "t": 1797537600000,
+   "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "mJjrkkGm6mI",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/mJjrkkGm6mI",
+   "title": "【裸K交易】結構反轉就空！直播中的 BTC 空單打到 TP2 #Shorts",
+   "t": 1797537600000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "nXEbmQCVJPo",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/nXEbmQCVJPo",
+   "title": "斐波那契最常犯的 3 個錯，你中了幾個？ #shorts",
+   "t": 1797537600000,
+   "approx": true
+  },
+  {
    "a": "sheep",
    "id": "cimqIUD5SWE",
    "type": "yt_video",
@@ -3990,6 +5478,24 @@
    "approx": true,
    "url": "https://www.youtube.com/watch?v=cimqIUD5SWE",
    "title": "RSI 順勢交易策略 走單邊行情你卻不敢進場？每次進場都會怕反轉！你少看了這一個重點"
+  },
+  {
+   "a": "awei",
+   "id": "sH0JvOXQV4Y",
+   "type": "yt_video",
+   "t": 1797461447734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=sH0JvOXQV4Y",
+   "title": "【RSI教學】RSI 超賣就能抄底？先看位置｜支撐確認"
+  },
+  {
+   "a": "chris",
+   "id": "vLta65wT71U",
+   "type": "yt_video",
+   "t": 1797461447734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=vLta65wT71U",
+   "title": "一突破就追，一進場就回踩？用 0.618 抓回踩，不再追高"
   },
   {
    "a": "tong",
@@ -4082,6 +5588,24 @@
    "approx": true
   },
   {
+   "a": "awei",
+   "id": "RdmAc-Gj8jU",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/RdmAc-Gj8jU",
+   "title": "【裸K交易】同樣超買，為什麼一個賺、一個停損？ #Shorts",
+   "t": 1797451200000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "8TMMWJ0PS9c",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/8TMMWJ0PS9c",
+   "title": "在 0.5 進場，剛好被洗掉？0.618 才是黃金回踩位 #shorts",
+   "t": 1797451200000,
+   "approx": true
+  },
+  {
    "a": "david",
    "id": "xQOPr8kWSnM",
    "type": "yt_video",
@@ -4163,6 +5687,24 @@
    "approx": true
   },
   {
+   "a": "awei",
+   "id": "TqBOF6Kmqvg",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/TqBOF6Kmqvg",
+   "title": "【裸K交易】RSI 跑到 75 就要跌？它不是在預測 #Shorts",
+   "t": 1797364800000,
+   "approx": true
+  },
+  {
+   "a": "chris",
+   "id": "FoVW344V78c",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/FoVW344V78c",
+   "title": "進場很準，出場一塌糊塗？我出場看這三個地方 #shorts",
+   "t": 1797364800000,
+   "approx": true
+  },
+  {
    "a": "meng",
    "id": "tZX2Z5k8NNs",
    "type": "yt_short",
@@ -4170,6 +5712,33 @@
    "title": "新手必看！K 棒的開盤、收盤、實體一次搞懂 📊",
    "t": 1797278400000,
    "approx": true
+  },
+  {
+   "a": "awei",
+   "id": "lgAOANY3HB0",
+   "type": "yt_video",
+   "t": 1797115847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=lgAOANY3HB0",
+   "title": "【RSI教學】RSI 超買就做空？小心被軋爆｜壓力位置判斷"
+  },
+  {
+   "a": "awei",
+   "id": "uPjTmaX7ZVk",
+   "type": "yt_video",
+   "t": 1797115847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=uPjTmaX7ZVk",
+   "title": "【指標教學】RSI、MACD 一直騙你？是順序錯了｜裸K SMC 優先"
+  },
+  {
+   "a": "chris",
+   "id": "afv6KIxg2ok",
+   "type": "yt_video",
+   "t": 1797115847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=afv6KIxg2ok",
+   "title": "不是型態看錯，是進場點錯！M頂W底進場教學"
   },
   {
    "a": "tong",
@@ -4519,6 +6088,24 @@
    "t": 1797086066000,
    "url": "https://www.instagram.com/p/Dg2hyRmMIKC/",
    "title": "比特幣到底會不會被破解? 會的話是不是要做空了 留言說出你的想法"
+  },
+  {
+   "a": "awei",
+   "id": "UgkxlxqogPPd5EwU8yW0o4R_FMngvsGTDFlr",
+   "type": "yt_post",
+   "t": 1796511047734,
+   "approx": true,
+   "url": "https://www.youtube.com/post/UgkxlxqogPPd5EwU8yW0o4R_FMngvsGTDFlr",
+   "title": "凌晨3.注意‼️ Fomc又來了 這次是否會加息呢？ 歡迎下方留言一起討論"
+  },
+  {
+   "a": "chris",
+   "id": "G7guumCNfrY",
+   "type": "yt_video",
+   "t": 1796511047734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=G7guumCNfrY",
+   "title": "一突破就追，結果馬上被打止損？教你判斷假突破"
   },
   {
    "a": "tong",
@@ -4937,6 +6524,339 @@
    "t": 1795251800000,
    "url": "https://www.threads.com/@dmc.chien/post/Df_3TgzI6od",
    "title": "以太幣1500！你們覺得到底了嗎？ 留言告訴我！"
+  },
+  {
+   "a": "ppmo",
+   "id": "MwPqSJ74cE4",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=MwPqSJ74cE4",
+   "title": "多重共振之失效範例額外補充"
+  },
+  {
+   "a": "ppmo",
+   "id": "cOMn0dO65Dc",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=cOMn0dO65Dc",
+   "title": "【比特幣實戰教學6】市場趨勢行情操盤必看影片！EMA系列精華：一根 K 線抓準翻倍機會，看完保證你再也不想看任何指標！"
+  },
+  {
+   "a": "ppmo",
+   "id": "EbMK2GKbWtk",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=EbMK2GKbWtk",
+   "title": "【比特幣實戰教學5】實盤獲利分享及實戰思路"
+  },
+  {
+   "a": "ppmo",
+   "id": "7OiqBYvDW8s",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=7OiqBYvDW8s",
+   "title": "【比特幣實戰教學4】高勝率多重共振打法實盤解析及實戰獲利分享"
+  },
+  {
+   "a": "ppmo",
+   "id": "B9zTbEswSH0",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=B9zTbEswSH0",
+   "title": "【比特幣實戰教學3】成為交易員你必須學會的裸K+斐波納契回徹！省錢省時省力"
+  },
+  {
+   "a": "ppmo",
+   "id": "I5lmjGUWBCs",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=I5lmjGUWBCs",
+   "title": "【比特幣實戰教學2】成為交易員你必須學會的是復盤！省錢省時省力"
+  },
+  {
+   "a": "ppmo",
+   "id": "N4NADMMd1vM",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=N4NADMMd1vM",
+   "title": "【比特幣實戰教學】運用裸K看穿莊家洗盤陷阱！掌握高勝率進場技巧，學會這套交易邏輯，讓你不再盲目追漲殺跌！"
+  },
+  {
+   "a": "awei",
+   "id": "VUF6k2BBj58",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=VUF6k2BBj58",
+   "title": "【交易心態】成功不是賺最多？穩定系統才是交易核心｜止損必然、磨練技術、交易的本質"
+  },
+  {
+   "a": "awei",
+   "id": "8Bj39wDKkd0",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=8Bj39wDKkd0",
+   "title": "【裸K教學】影線背後代表什麼？支撐壓力一定要畫成區間｜假突破判斷、影線掛單、外部內部流動性"
+  },
+  {
+   "a": "awei",
+   "id": "7BqyFyjGL24",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=7BqyFyjGL24",
+   "title": "【裸K教學】區間交易重點：找影線、問三個問題｜最容易犯的三個錯誤（中間不下單、別追假突破、止損要合理）"
+  },
+  {
+   "a": "awei",
+   "id": "SJvQ1D3hni4",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=SJvQ1D3hni4",
+   "title": "【裸K教學】支撐壓力區間怎麼畫才對？｜影線受阻定義、1H找位後15分微調、打到邊緣先等確認"
+  },
+  {
+   "a": "awei",
+   "id": "axOkfjywjys",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=axOkfjywjys",
+   "title": "【裸K教學】怎麼找到正確的區間？不開指標、不畫一堆線｜一小時找拐點、多次受阻才算、區間中間不做單"
+  },
+  {
+   "a": "awei",
+   "id": "4aC2lWsshvk",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=4aC2lWsshvk",
+   "title": "【BTC走勢分析】連四天十點半先捅一根再下殺？抓盤面規律做空，下殺先平一半保本"
+  },
+  {
+   "a": "awei",
+   "id": "lomoHdZFvJY",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=lomoHdZFvJY",
+   "title": "【裸K形態教學】箱體交易怎麼做｜上下邊緣才是進場點，不猜突破方向"
+  },
+  {
+   "a": "awei",
+   "id": "Wx16le5TjJQ",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=Wx16le5TjJQ",
+   "title": "【裸K交易】消息面前怎麼做單？不跟數據拼｜怕就平倉、不怕就放著、摸底單不能重倉"
+  },
+  {
+   "a": "awei",
+   "id": "vS2ylIwsMvo",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=vS2ylIwsMvo",
+   "title": "【布林通道教學】多單進場邏輯怎麼想?關鍵位搭配布林通道、邊緣抓反彈、四個看多理由"
+  },
+  {
+   "a": "awei",
+   "id": "94Y3EZZsChw",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=94Y3EZZsChw",
+   "title": "【裸K交易】價格卡在盤整中間怎麼辦?等回測中軸、強弱看日開、容易掃損的日子單子別拿太遠"
+  },
+  {
+   "a": "awei",
+   "id": "aSLmbqf60LU",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=aSLmbqf60LU",
+   "title": "【裸K形態學】擴散形態怎麼抓?第四個點拉回中軸、跌破 POC 開單,吃第四到第五段"
+  },
+  {
+   "a": "awei",
+   "id": "0TzttOqXMIU",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=0TzttOqXMIU",
+   "title": "【裸K交易】什麼叫站穩?實體大於影線才算|回踩中軸加 POC 加 0.618 三個理由開多、不追單才是盈利最大化"
+  },
+  {
+   "a": "awei",
+   "id": "kuGIOxtRpwI",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=kuGIOxtRpwI",
+   "title": "【裸K交易】開盤前後的假動作與掃損|雙邊假突破怎麼看、為什麼九點到十點不輕易開單"
+  },
+  {
+   "a": "chris",
+   "id": "ag_I3I3R27Y",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=ag_I3I3R27Y",
+   "title": "趨勢線畫錯，難怪一直虧錢！教你找到真正有效的趨勢方向"
+  },
+  {
+   "a": "chris",
+   "id": "BKD0blbtVAY",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=BKD0blbtVAY",
+   "title": "別再傻傻追空了！真正會做空的人，都在等這個位置! 學會後不再錯過行情而拍大腿"
+  },
+  {
+   "a": "chris",
+   "id": "Z-aCb4WA_co",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=Z-aCb4WA_co",
+   "title": "【斐波那契回撤教學】別再一碰回踩位置就進場！等這個訊號，找到更好的進場點"
+  },
+  {
+   "a": "chris",
+   "id": "mv13byeJTPo",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=mv13byeJTPo",
+   "title": "【斐波那契回撤教學】 行情漲一大段還能進場嗎？教你找到真正的回踩位置"
+  },
+  {
+   "a": "chris",
+   "id": "6neE4dguczQ",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=6neE4dguczQ",
+   "title": "明明出現吞沒，為什麼進場後還是被洗？問題出在這裡！"
+  },
+  {
+   "a": "chris",
+   "id": "4pJDDaxYnjg",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=4pJDDaxYnjg",
+   "title": "上漲突破卻站不穩？教你判斷行情何時開始反轉"
+  },
+  {
+   "a": "snorlax",
+   "id": "-6S5ub5lWxw",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=-6S5ub5lWxw",
+   "title": "BTC持續衝殺!!這位置失守恐跌至4萬?!"
+  },
+  {
+   "a": "snorlax",
+   "id": "Lmze7qhTRt8",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=Lmze7qhTRt8",
+   "title": "BTC衝高誘殺回!!英偉達總裁成行情爆點?!"
+  },
+  {
+   "a": "snorlax",
+   "id": "oBml3vxGT1Y",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=oBml3vxGT1Y",
+   "title": "BTC5.5萬是鐵底!!假日偷偷下殺收回?!"
+  },
+  {
+   "a": "snorlax",
+   "id": "vTaczZBdS4A",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=vTaczZBdS4A",
+   "title": "123法則精華-後半"
+  },
+  {
+   "a": "snorlax",
+   "id": "n95aPIOyAFg",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=n95aPIOyAFg",
+   "title": "123三法則精華-前半"
+  },
+  {
+   "a": "snorlax",
+   "id": "RRwzLfEK0_8",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=RRwzLfEK0_8",
+   "title": "BTC跌回6萬2!!市場恐慌底部訊號已現?!"
+  },
+  {
+   "a": "snorlax",
+   "id": "sZKv2nEjGJk",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=sZKv2nEjGJk",
+   "title": "BTC持續崩跌!!利空消息頻出成癥結?!"
+  },
+  {
+   "a": "snorlax",
+   "id": "GCJBnAReYGI",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=GCJBnAReYGI",
+   "title": "BTC不動了!!正在為下波大行情蓄勢?!"
+  },
+  {
+   "a": "snorlax",
+   "id": "h589Lb3kTJw",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=h589Lb3kTJw",
+   "title": "BTC瀑布暴跌又收回!!英偉達CEO行情雷點?!"
+  },
+  {
+   "a": "snorlax",
+   "id": "lZtWy9QnGQY",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=lZtWy9QnGQY",
+   "title": "BTC突現暴漲!!今日延續行情成關鍵?!"
+  },
+  {
+   "a": "snorlax",
+   "id": "pC4Hmqm91tA",
+   "type": "yt_video",
+   "t": 1794739847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=pC4Hmqm91tA",
+   "title": "風波不斷下跌延續!!美中期選舉成起爆?!"
   },
   {
    "a": "tong",
@@ -5596,6 +7516,222 @@
    "approx": true
   },
   {
+   "a": "ppmo",
+   "id": "P_kx8PqNQI0",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=P_kx8PqNQI0",
+   "title": "10/2阻力受阻嘗試做空"
+  },
+  {
+   "a": "awei",
+   "id": "Cfm05dkBc90",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=Cfm05dkBc90",
+   "title": "【交易心態】盤整才是市場常態!沒突破止損就拿著、真的錯了就認損"
+  },
+  {
+   "a": "awei",
+   "id": "WNJa9jqSmy8",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=WNJa9jqSmy8",
+   "title": "【倉位控制】槓桿幾倍不重要!止損反推開幾顆、本金怎麼分倉、大行情沿路拉保本"
+  },
+  {
+   "a": "awei",
+   "id": "XohLlPURWVY",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=XohLlPURWVY",
+   "title": "【裸K交易】箱體怎麼交易?區間刷單、突破單怎麼開、斐波 1.13 反轉區"
+  },
+  {
+   "a": "awei",
+   "id": "edZpobAajHw",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=edZpobAajHw",
+   "title": "【布林通道教學】能不能開單?中軌就是一條均線|偏多偏空一次判斷"
+  },
+  {
+   "a": "awei",
+   "id": "UgkxYP6Ag8bxiC9NjwNL94aA_7tnUP5F-ibt",
+   "type": "yt_post",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/post/UgkxYP6Ag8bxiC9NjwNL94aA_7tnUP5F-ibt",
+   "title": "注意了 上升三角形的上緣也走出一個上升三角形！ 晚上9.直播繼續衝擊行情"
+  },
+  {
+   "a": "awei",
+   "id": "UgkxiTDvKsL4_RwCmJ-i5kyzXsOqCTqNFVRE",
+   "type": "yt_post",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/post/UgkxiTDvKsL4_RwCmJ-i5kyzXsOqCTqNFVRE",
+   "title": "晚上8.直播 一起來看消息面對於行情的發展！ 晚上消息會多還是空？ 打在下方聊天室🔥🔥"
+  },
+  {
+   "a": "chris",
+   "id": "UiE3hiepfLQ",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=UiE3hiepfLQ",
+   "title": "盤整很久終於突破，現在該追嗎？教你找真正的進場點!"
+  },
+  {
+   "a": "chris",
+   "id": "_mMUc1f5aZE",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=_mMUc1f5aZE",
+   "title": "明明突破了，為什麼還是被洗？真正的趨勢要等這一步"
+  },
+  {
+   "a": "chris",
+   "id": "u76cprCZRBk",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=u76cprCZRBk",
+   "title": "這種行情怎麼操作？吉哥短線實盤拆解給你看"
+  },
+  {
+   "a": "chris",
+   "id": "OIrk_XlfOrI",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=OIrk_XlfOrI",
+   "title": "盤整行情一直被洗？別在區間中間進場！"
+  },
+  {
+   "a": "chris",
+   "id": "TdLZLvxei0s",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=TdLZLvxei0s",
+   "title": "短線如何交易：賺錢了為什麼又吐回去？"
+  },
+  {
+   "a": "chris",
+   "id": "KIHaMo0HuSo",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=KIHaMo0HuSo",
+   "title": "明明突破了，為什麼一進場就被套？你可能太早進場了！"
+  },
+  {
+   "a": "chris",
+   "id": "mtxND-84YO8",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=mtxND-84YO8",
+   "title": "今天到底會漲還是跌？看懂「日開」抓住日內行情！"
+  },
+  {
+   "a": "chris",
+   "id": "yKoGXG8I3d4",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=yKoGXG8I3d4",
+   "title": "為什麼你總是抓錯方向？看懂「日開盤」判斷今天多空!"
+  },
+  {
+   "a": "chris",
+   "id": "EB8t0mZMQMY",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=EB8t0mZMQMY",
+   "title": "不要再看到阻力就做空！這個訊號出現，行情可能要反轉"
+  },
+  {
+   "a": "snorlax",
+   "id": "U8qbmzKaEhs",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=U8qbmzKaEhs",
+   "title": "幣安資產被盜!!BTC恐因此葬送多頭?!"
+  },
+  {
+   "a": "snorlax",
+   "id": "NW9dSTi-XLE",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=NW9dSTi-XLE",
+   "title": "FOMC即將來襲!!半夜恐有大變盤?!"
+  },
+  {
+   "a": "snorlax",
+   "id": "yC0w-o2ajUc",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=yC0w-o2ajUc",
+   "title": "比特幣再度試探8萬?!恐一路暴跌!!"
+  },
+  {
+   "a": "snorlax",
+   "id": "ZAYerNHTIl8",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=ZAYerNHTIl8",
+   "title": "比特幣險象環生?!這跡象恐迎暴跌!!"
+  },
+  {
+   "a": "snorlax",
+   "id": "mbducx4mbt4",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=mbducx4mbt4",
+   "title": "比特幣又出現跡象?!下一步上看10萬!!"
+  },
+  {
+   "a": "snorlax",
+   "id": "MBF4NXh8xkw",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=MBF4NXh8xkw",
+   "title": "比特幣發現驚人秘密?!主力不打算演了!!"
+  },
+  {
+   "a": "snorlax",
+   "id": "FI91g_qVvS0",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=FI91g_qVvS0",
+   "title": "比特幣精準入場?!空頭的絕地反擊!!"
+  },
+  {
+   "a": "snorlax",
+   "id": "cFoaG9iLEUg",
+   "type": "yt_video",
+   "t": 1792147847734,
+   "approx": true,
+   "url": "https://www.youtube.com/watch?v=cFoaG9iLEUg",
+   "title": "比特幣區間收窄?!暴雨前的寧靜!!"
+  },
+  {
    "a": "tong",
    "id": "FboPv6fjYyM",
    "type": "yt_video",
@@ -5855,6 +7991,15 @@
    "approx": true,
    "url": "https://www.youtube.com/watch?v=0SJH1Euo9IU",
    "title": "「日內實戰交易技巧07」正確抓到止損位置！止損設錯，方向看對也會賠錢！日內交易者一定要懂的止損邏輯！"
+  },
+  {
+   "a": "ppmo",
+   "id": "95lwdan0xcc",
+   "type": "yt_short",
+   "url": "https://www.youtube.com/shorts/95lwdan0xcc",
+   "title": "順勢而為才是王道！教你如何忍住手賤，耐心等待回撤最佳進場點！",
+   "t": 1791144000000,
+   "approx": true
   }
  ]
 }
