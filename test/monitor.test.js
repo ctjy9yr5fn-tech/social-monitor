@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { toHans } from '../site/zh.js';
 import * as P from '../src/parse.js';
 import { mergeFeed, mergeStory, mergeFans, reach } from '../src/store.js';
-import { cell, growth, liveGain, recent, TYPES, dayOf, dayStart } from '../site/status.js';
+import { cell, growth, liveGain, recent, series, TYPES, dayOf, dayStart } from '../site/status.js';
 
 const H = 36e5, D = 24 * H;
 const day = 20800, start = dayStart(day), noon = start + 12 * H;
@@ -205,4 +205,24 @@ test('全新帳號：沒有內容不算讀取失敗', () => {
   assert.deepEqual([r.items.length, r.complete, r.fans], [0, true, 1]);
   assert.equal(P.ytSubs({ header: {}, x: { tabRenderer: {} } }), 0);
   assert.equal(P.ytSubs({ header: {}, x: [{ tabRenderer: {} }, { tabRenderer: {} }] }), null);
+});
+
+test('曲線：每日加總、前期比較、缺資料不比較', () => {
+  const v = TYPES.find(t => t.id === 'yt_video');
+  const mk = (d, views, extra = {}) => ({ a: 'a', type: 'yt_video', t: start + d * D + H, views, likes: 1, statsAt: 1, ...extra });
+  const d = { feeds: { 'a:yt_video': { coverFrom: 0, gaps: [] } }, items: [mk(0, 10), mk(0, 5), mk(-1, 20), mk(-7, 7)] };
+  const s = series(d, 'a', v, 'views', day, 7);
+  assert.deepEqual([s.points.at(-1).v, s.points.at(-1).n, s.points[0].v, s.total, s.prev, s.pending], [15, 2, 0, 35, 7, 0]);
+  d.items.push(mk(-2, 3, { likes: null, statsAt: undefined }));
+  assert.equal(series(d, 'a', v, 'likes', day, 7).pending, 1);
+  assert.equal(series(d, 'a', v, 'likes', day, 7).points.at(-3).v, null);
+  d.feeds['a:yt_video'].coverFrom = start - 3 * D;
+  assert.equal(series(d, 'a', v, 'views', day, 7).prev, null);
+  assert.equal(series(d, 'a', v, 'views', day, 7).points[0].v, null);
+});
+test('補查到更早內容時，涵蓋範圍往前延伸', () => {
+  const d = db();
+  run(d, [it('2', start)], noon);
+  run(d, [it('2', start), it('1', start - 9 * D)], noon + H);
+  assert.equal(d.feeds['a:th_post'].coverFrom, start - 9 * D);
 });

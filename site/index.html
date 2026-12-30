@@ -85,6 +85,33 @@ dialog[open]{display:flex;flex-direction:column}
 .pi small{display:block;font-size:13px;color:var(--sub)}.pi small b{display:inline-block;background:var(--c);color:var(--k);border-radius:4px;padding:0 6px;margin-right:6px}
 .pi a{color:inherit;overflow-wrap:anywhere;text-underline-offset:3px}
 .pn{color:var(--sub);font-size:14px;margin:12px 0 0}
+.views{display:flex;gap:20px;flex:1 1 100%}
+.views button{min-height:44px;font-size:17px;font-weight:700;opacity:.75;border-bottom:4px solid transparent}
+.views [aria-pressed=true]{opacity:1;border-color:var(--on)}
+#pick,#curves{display:none}
+body.curve #pick{display:flex;flex-wrap:wrap;gap:8px 28px;flex:1 1 100%}
+body.curve :is(#score,#sub,#week,#board,#fans,footer){display:none}
+body.curve #curves{display:grid;gap:14px}
+body.curve header .wrap{gap:8px 36px}
+#pick nav{display:flex;flex-wrap:wrap;gap:6px}
+#pick button{min-height:44px;padding:0 14px;border:2px solid var(--on);border-radius:22px;font-weight:700;font-size:15px}
+#pick [aria-pressed=true]{background:var(--on);color:var(--sun)}
+.cg{--l:light-dark(var(--c),color-mix(in srgb,var(--c) 68%,#fff));border:2px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
+.cg header{background:var(--c);color:var(--k);padding:8px 14px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.cg h3{margin:0;font-size:18px;font-weight:900}.cg header span{font-size:14px}
+.cc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.cm{padding:12px 14px 8px;border-left:2px dotted var(--slot)}.cm:first-child{border:0}
+.ct{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;min-height:62px}
+.ct span{display:block;font-size:14px;color:var(--sub)}.ct b{font-size:26px;line-height:1.1}
+.ct p{margin:0;font-size:14px;font-weight:700;text-align:right}.ct small{display:block;font-weight:400;font-size:13px;color:var(--sub)}
+.ct .up{color:light-dark(#0b7a43,#5fd096)}.ct .down{color:var(--miss)}.ct .wait{font-weight:400;font-size:13px;color:var(--sub);max-width:130px}
+.cx{position:relative;height:104px}.cx svg{display:block;touch-action:pan-y}
+.cx text{font-size:13px;fill:var(--sub)}.cx .axis{stroke:var(--slot)}.cx .grid{stroke:var(--slot);opacity:.35}
+.cx .line{fill:none;stroke:var(--l);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.cx .area{fill:var(--l);opacity:.12}.cx .dot{fill:var(--l);stroke:var(--card);stroke-width:1.5}
+.cx .rule{stroke:var(--ink);stroke-width:1}
+.tip{position:absolute;top:-8px;background:var(--ink);color:var(--card);font-size:13px;font-weight:700;padding:3px 8px;border-radius:6px;white-space:nowrap;pointer-events:none}
+.cg details{border-top:2px dotted var(--slot);padding:0 14px}.cg summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:14px;font-weight:700}.cg summary::before{content:"＋";margin-right:6px}.cg [open] summary::before{content:"－"}
+.cg table{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:12px;font-variant-numeric:tabular-nums}.cg th,.cg td{text-align:right;padding:5px 4px;border-top:1px solid color-mix(in srgb,var(--slot) 40%,transparent)}.cg :is(th,td):first-child{text-align:left}
+.cn{margin:0;padding:12px 14px;font-size:14px}#curves>.cn{background:var(--card);border:2px solid var(--line);border-radius:16px}
 #fans{border:2px solid var(--line);border-radius:16px;background:var(--card);margin-top:16px;overflow:hidden}
 #fans header nav{display:flex;gap:6px}#fans header button{min-height:44px;padding:0 14px;border:2px solid var(--on);border-radius:22px;font-weight:700;font-size:15px}
 #fans header [aria-pressed=true]{background:var(--on);color:var(--sun)}
@@ -97,6 +124,7 @@ footer{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:13px;
 footer p{flex:1 1 100%;margin:0 0 4px;font-size:15px;color:var(--ink)}
 footer span{display:flex;align-items:center;gap:6px}footer .cell{height:auto}footer .cell i{width:20px;height:20px;font-size:11px;box-shadow:none}
 @media(max-width:640px){
+.cc{grid-template-columns:1fr}.cm{border-left:0;border-top:2px dotted var(--slot)}.ct{min-height:0}.ct .wait{max-width:190px}
 .teams button{padding:0 11px;font-size:15px}
 .pt div{flex-wrap:wrap}.pt h2{flex:1}.pt .range{order:1;flex:1 1 100%}.pt .range button{flex:1}
 .pi{grid-template-columns:minmax(0,1fr) repeat(3,44px);gap:0 4px}.pi a{font-size:15px}.pi>.num{font-size:13px}#plist{padding:0 12px 12px}
@@ -109,11 +137,14 @@ header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 
 <body>
 <header><div class="wrap">
 <nav class="teams" id="teams" aria-label="選擇隊伍"></nav>
+<nav class="views" id="views" aria-label="選擇頁面"></nav>
 <div><h1>頻道例行公事</h1><div id="score" class="num">–</div><p id="sub">讀取資料中…</p></div>
+<div id="pick"></div>
 <nav class="week" id="week" aria-label="選擇日期"></nav>
 </div></header>
 <main class="wrap">
 <p id="warn" hidden></p>
+<section id="curves"></section>
 <div id="board"></div>
 <footer>
 <p><strong>怎麼看內容：</strong>點任何一顆有數字的章，下方會展開當天發布的時間、標題、觀看數、讚數和留言數；再點標題，打開原本的影片或貼文。點<strong>名字</strong>可以看那個人近 7、14 或 30 天的所有內容和數據。</p>
@@ -129,6 +160,7 @@ header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 
 <dialog id="person" aria-labelledby="pname"></dialog>
 <script type="module">
 import { simplify, zhHans } from './zh.js';
+import { drawCurves } from './curves.js';
 import { TYPES, cell, dayOf, dayStart, growth, liveGain, recent, LIST_DAYS } from './status.js';
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -145,7 +177,7 @@ const tally = d => {
   for (const a of members) for (const ty of types) n[cell(data, a.id, ty, d).state]++;
   return n;
 };
-let data, day, team, members = [], types = TYPES, open = null, span = 7;
+let data, day, team, members = [], types = TYPES, open = null, span = 7, view = 'board', who = null, curveDays = 7;
 
 const fanAbout = f => f?.pts.at(-1)[1] >= 1000; // 滿 1000 訂閱後 YouTube 只給概數
 const ty_live = type => type.id === 'yt_live';
@@ -220,17 +252,29 @@ function pickTeam() {
   const teams = [...new Set(data.accounts.map(a => a.team))];
   let want = '';
   try { want = decodeURIComponent(location.hash.slice(1)); } catch {}
+  const cut = want.indexOf('~');
+  view = cut >= 0 ? 'curve' : 'board';
+  if (cut >= 0) want = want.slice(0, cut);
   team = teams.includes(want) ? want : teams[0];
   members = data.accounts.filter(a => a.team === team);
   types = TYPES.filter(t => t.group !== 'Threads' || members.some(m => m.threads));
   simplify(team === '狗哥K大'); // 這一隊整頁用簡體字
   document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff', 狗哥K大: 'gou' }[team] || '';
+  document.body.classList.toggle('curve', view === 'curve');
+  if (!members.some(m => m.id === who)) who = members[0].id;
+  $('views').replaceChildren(...[['board', '每日打卡'], ['curve', '數據曲線']].map(([v, name]) => {
+    const b = el('button', '', name);
+    b.id = 'view-' + v;
+    b.setAttribute('aria-pressed', v === view);
+    b.onclick = () => { location.hash = encodeURIComponent(team) + (v === 'curve' ? '~' + encodeURIComponent('曲線') : ''); };
+    return b;
+  }));
   $('teams').hidden = new URLSearchParams(location.search).has('solo'); // 網址加 ?solo 只看這一隊
   $('teams').replaceChildren(...teams.map(name => {
     const b = el('button', '', name);
     b.id = 'team-' + name;
     b.setAttribute('aria-pressed', name === team);
-    b.onclick = () => { location.hash = encodeURIComponent(name); };
+    b.onclick = () => { location.hash = encodeURIComponent(name) + (view === 'curve' ? '~' + encodeURIComponent('曲線') : ''); };
     return b;
   }));
 }
@@ -238,7 +282,7 @@ addEventListener('hashchange', () => {
   if (!data) return;
   const focused = document.activeElement?.id;
   open = null; pickTeam(); draw();
-  if (focused?.startsWith('team-')) $(focused)?.focus();
+  if (/^(team|view)-/.test(focused || '')) $(focused)?.focus();
 });
 
 const SHORT_NAME = { yt_video: 'YT 長片', yt_short: 'YT 短片', yt_live: 'YT 直播', yt_post: 'YT 貼文', ig_post: 'IG 貼文', ig_reel: 'IG 短片', th_post: 'Threads' };
@@ -310,6 +354,27 @@ function drawPerson() {
 }
 $('person').onclick = e => { if (e.target === $('person')) $('person').close(); };
 
+function drawCurve() {
+  const pick = $('pick'), people = el('nav'), range = el('nav');
+  people.setAttribute('aria-label', '選擇成員');
+  range.setAttribute('aria-label', '選擇期間');
+  const pill = (box, id, name, on, go) => {
+    const b = el('button', '', name);
+    b.id = id;
+    b.setAttribute('aria-pressed', on);
+    b.onclick = () => { go(); drawCurve(); $(id).focus({ preventScroll: true }); };
+    box.append(b);
+  };
+  for (const m of members) pill(people, 'cw-' + m.id, m.name, m.id === who, () => { who = m.id; });
+  for (const n of [7, 14]) pill(range, 'cr-' + n, `${n} 天`, n === curveDays, () => { curveDays = n; });
+  pick.replaceChildren(people, range);
+  const x = scrollY;
+  drawCurves($('curves'), data, members.find(m => m.id === who), dayOf(Date.now()), curveDays);
+  scrollTo(0, x);
+}
+let width = innerWidth;
+addEventListener('resize', () => { if (data && view === 'curve' && innerWidth !== width) { width = innerWidth; drawCurve(); } });
+
 function drawFans() {
   const cols = [['yt', 'YouTube', 'YT 訂閱'], ['ig', 'Instagram', 'IG 粉絲'], ['th', 'Threads', 'Threads 粉絲'], ['tg', 'Telegram', 'Telegram 訂閱']]
     .filter(([p]) => p === 'th' ? members.some(m => m.threads) : p !== 'tg' || members.some(m => m.telegram));
@@ -345,6 +410,7 @@ function drawFans() {
 }
 
 function draw() {
+  if (view === 'curve') { drawCurve(); return; }
   const today = dayOf(Date.now()), total = members.length * types.length, sum = tally(day);
   drawWeek(today, total);
   drawFans();

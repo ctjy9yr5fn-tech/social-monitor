@@ -37,6 +37,8 @@ export function mergeFeed(db, key, account, result, now) {
   if (result.complete) { feed.coverFrom = 0; feed.gaps = []; }
   else if (feed.lastOk == null) feed.coverFrom = from;
   else if (from > feed.lastOk) feed.gaps.push([feed.lastOk, from]);
+  // 之後看到更早的內容（例如分批補查），涵蓋範圍往前延伸
+  if (from <= (feed.lastOk ?? from) && from < feed.coverFrom && !feed.gaps.some(g => g[1] > from)) feed.coverFrom = from;
   feed.lastOk = now;
 }
 

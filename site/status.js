@@ -83,3 +83,24 @@ export function liveGain(f, start, end) {
   const a = fanAt(f, start), b = f && fanAt(f, Math.min(f.last, end + 35 * 6e4));
   return a == null || b == null || f.last < start ? null : b - a;
 }
+
+// 每日數據：某天發布的內容，到目前累積的觀看／讚／留言。last 是最後一天，往前 span 天，並附前一期總和
+const NEEDS_CHECK = /^(yt_(video|short|live)|ig_reel)$/;
+export function series(data, account, type, metric, last, span) {
+  const feed = data.feeds[`${account}:${type.feed}`];
+  const items = data.items.filter(i => i.a === account && i.type === type.id);
+  let pending = 0;
+  const at = day => {
+    const list = items.filter(i => dayOf(i.t) === day), from = dayStart(day);
+    const covered = feed?.coverFrom != null && feed.coverFrom <= from && !(feed.gaps || []).some(([a, b]) => a < from + DAY && b > from);
+    const known = list.filter(i => i[metric] != null);
+    // 還沒逐支查過的才算「補查中」；查過仍沒有，是作者關閉或平台不公開
+    pending += list.filter(i => i[metric] == null && !i.statsAt && NEEDS_CHECK.test(type.id)).length;
+    const v = known.length ? known.reduce((n, i) => n + i[metric], 0) : !list.length && covered ? 0 : null;
+    return { day, v, n: list.length, covered };
+  };
+  const range = end => Array.from({ length: span }, (_, i) => at(end - span + 1 + i));
+  const points = range(last), before = range(last - span);
+  const sum = l => l.reduce((n, p) => n + (p.v ?? 0), 0);
+  return { points, total: sum(points), prev: [...points, ...before].every(p => p.covered) ? sum(before) : null, pending };
+}
