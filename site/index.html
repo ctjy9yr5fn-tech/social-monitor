@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DMC頻道例行公事</title>
+<title>頻道例行公事</title>
 <meta name="claude:search" content="每日社群更新打卡板。每個帳號一列，YouTube 長影片、短影片、貼文，Instagram 貼文、短影片，Threads 發文與海巡回覆有新內容就蓋一顆平台色的章。上方是黃色標題區與一週長條圖，可切換日期、點章看內容連結。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
 <style>
@@ -72,7 +72,7 @@ header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 
 <body>
 <header><div class="wrap">
 <nav class="teams" id="teams" aria-label="選擇隊伍"></nav>
-<div><h1>DMC頻道例行公事</h1><div id="score" class="num">–</div><p id="sub">讀取資料中…</p></div>
+<div><h1>頻道例行公事</h1><div id="score" class="num">–</div><p id="sub">讀取資料中…</p></div>
 <nav class="week" id="week" aria-label="選擇日期"></nav>
 </div></header>
 <main class="wrap">
@@ -152,7 +152,6 @@ function pickTeam() {
   team = teams.includes(want) ? want : teams[0];
   members = data.accounts.filter(a => a.team === team);
   document.body.classList.toggle('ice', team === '冰凍戰隊');
-  document.title = document.querySelector('h1').textContent = team === '冰凍戰隊' ? '冰凍頻道例行公事' : 'DMC頻道例行公事';
   $('teams').replaceChildren(...teams.map(name => {
     const b = el('button', '', name);
     b.id = 'team-' + name;
