@@ -93,19 +93,14 @@ const instagram = (browser, user) => feed(() => retry(() => withPage(browser, as
 }), 2));
 
 const threads = (browser, user, type) => feed(() => retry(() => withPage(browser, async page => {
-  const jsons = [];
-  const pending = [];
-  page.on('response', r => {
-    if (/graphql/.test(r.url())) pending.push(r.json().then(j => jsons.push(j), () => {}));
-  });
   const r = await page.goto(`https://www.threads.com/@${user}${type === 'th_reply' ? '/replies' : ''}`, { waitUntil: 'domcontentloaded', timeout: 40000 });
   if (!r.ok()) throw new Error(`Threads 回應 ${r.status()}`);
-  await page.waitForTimeout(4000);
-  await page.mouse.wheel(0, 6000);
-  await page.waitForTimeout(2500);
-  await Promise.all(pending);
+  // 內容就在網頁內嵌資料裡，出現就往下走，不用固定等待
+  await page.waitForFunction(() => [...document.querySelectorAll('script[type="application/json"]')].some(x => x.textContent.includes('thread_items')), null, { timeout: 12000 })
+    .catch(() => { throw new Error('Threads 沒有回傳內容'); });
+  await page.waitForLoadState('domcontentloaded');
   const inline = await page.$$eval('script[type="application/json"]', s => s.map(x => x.textContent).filter(t => t.includes('thread_items')));
-  const items = P.threadsItems([...inline.map(t => JSON.parse(t)), ...jsons], user, type);
+  const items = P.threadsItems(inline.map(t => JSON.parse(t)), user, type);
   if (!items.length) throw new Error('Threads 沒有回傳內容');
   return { items };
 })));
