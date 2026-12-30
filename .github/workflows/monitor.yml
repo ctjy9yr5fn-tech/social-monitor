@@ -1,7 +1,7 @@
 name: 檢查頻道更新
 on:
   schedule:
-    - cron: '7,37 * * * *' # 每 30 分鐘一次；台北 00:07 那次會結算前一天
+    - cron: '3,33 * * * *' # 每 30 分鐘一次；台北 00:03 那次會結算前一天
   workflow_dispatch:
   push:
     branches: [main]
