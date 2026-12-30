@@ -18,12 +18,17 @@ export function mergeFeed(db, key, account, result, now) {
   for (const it of result.items) {
     const old = known.get(it.id);
     if (old) {
-      if (old.approx && !it.approx) { old.t = it.t; delete old.approx; }
+      for (const k of ['likes', 'comments']) if (it[k] !== undefined) old[k] = it[k];
+      if (it.type === 'yt_live') {
+        if (it.live) { old.live = it.live; if (old.rough && !it.rough) { old.t = it.t; delete old.rough; } }
+        else if (old.dur == null) { old.dur = it.dur; delete old.live; }
+      } else if (old.approx && !it.approx) { old.t = it.t; delete old.approx; }
       times.push(old.t);
       continue;
     }
     const item = { a: account, ...it };
     if (!item.approx) delete item.approx;
+    if (!item.rough) delete item.rough;
     times.push(item.t);
     db.items.push(item);
   }
@@ -35,7 +40,23 @@ export function mergeFeed(db, key, account, result, now) {
   feed.lastOk = now;
 }
 
+// 限動只查得到「現在有沒有」，所以存成連續時段 [開始, 結束, 有無]
+const STORY_GAP = 90 * 6e4;
+export function mergeStory(db, key, result, now) {
+  const feed = db.feeds[key] ??= { lastOk: null, spans: [] };
+  feed.lastTry = now;
+  if (result.error || result.story == null) { feed.error = result.error || 'Instagram 沒有提供限動狀態'; return; }
+  delete feed.error;
+  const last = feed.spans.at(-1);
+  if (last && last[2] === result.story && now - last[1] <= STORY_GAP) last[1] = now;
+  else feed.spans.push([now, now, result.story]);
+  feed.lastOk = now;
+}
+
 export function prune(db, now) {
   db.items = db.items.filter(i => i.t > now - KEEP).sort((a, b) => b.t - a.t);
-  for (const f of Object.values(db.feeds)) f.gaps = f.gaps.filter(g => g[1] > now - KEEP);
+  for (const f of Object.values(db.feeds)) {
+    if (f.gaps) f.gaps = f.gaps.filter(g => g[1] > now - KEEP);
+    if (f.spans) f.spans = f.spans.filter(s => s[1] > now - KEEP);
+  }
 }

@@ -1,7 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import * as P from './parse.js';
-import { mergeFeed, prune } from './store.js';
+import { mergeFeed, mergeStory, prune } from './store.js';
 
 const root = new URL('../', import.meta.url);
 const DATA = new URL('site/data.json', root);
@@ -20,10 +20,28 @@ async function retry(fn, times = 3) {
 }
 
 // 下載並解析放在一起重試：YouTube 偶爾會回 200 但內容殘缺
-const get = (url, parse) => retry(async () => {
+// 同時最多 8 個請求，避免被 YouTube 當成攻擊
+let busy = 0;
+const queue = [];
+async function limit(fn) {
+  if (busy >= 8) await new Promise(r => queue.push(r)); else busy++;
+  try { return await fn(); } finally { const next = queue.shift(); if (next) next(); else busy--; }
+}
+const get = (url, parse) => retry(() => limit(async () => {
   const r = await fetch(url, { headers: { 'user-agent': UA, 'accept-language': 'en-US,en' }, signal: AbortSignal.timeout(30000) });
   if (!r.ok) throw new Error(`YouTube 回應 ${r.status}`);
   return parse(P.ytData(await r.text()));
+}));
+
+const commentCount = token => limit(async () => {
+  const r = await fetch('https://www.youtube.com/youtubei/v1/next?prettyPrint=false', {
+    method: 'POST',
+    headers: { 'user-agent': UA, 'content-type': 'application/json' },
+    body: JSON.stringify({ context: { client: { clientName: 'WEB', clientVersion: '2.20261222.00.00', hl: 'en', gl: 'US' } }, continuation: token }),
+    signal: AbortSignal.timeout(30000),
+  });
+  if (!r.ok) throw new Error(`YouTube 回應 ${r.status}`);
+  return P.ytCommentCount(await r.json());
 });
 
 // 每個 feed 各自成敗，一個失敗不影響其他
@@ -34,7 +52,7 @@ async function feed(fn) {
 async function youtube(acc, known) {
   let exact = new Map();
   const load = slug => feed(async () => ({ data: await get(`${acc.youtube}/${slug}?hl=en&gl=US`, d => (P.ytTab(d, slug), d)) }));
-  const [videos, shorts, posts] = await Promise.all(['videos', 'shorts', 'posts'].map(load));
+  const [videos, shorts, posts, streams] = await Promise.all(['videos', 'shorts', 'posts', 'streams'].map(load));
 
   // RSS 有精確時間但常常掛掉，所以只當加分項
   const channelId = [videos, shorts, posts].map(d => d.data?.metadata?.channelMetadataRenderer?.externalId).find(Boolean);
@@ -73,6 +91,13 @@ async function youtube(acc, known) {
       }
       return out;
     }),
+    yt_live: await tab(streams, 'streams', c => Promise.all(P.ytLives(c, now).map(async it => {
+      if (!it.live) return it;
+      const old = known.get(it.id);
+      if (old && !old.rough) return { ...it, t: old.t };
+      const start = await get(it.url + '&hl=en&gl=US', d => P.ytLiveStart(d, now)).catch(() => null);
+      return { ...it, ...(start || { t: old?.t ?? now, rough: true }) };
+    }))),
     yt_post: await tab(posts, 'posts', c => P.ytPosts(c, now)),
   };
 }
@@ -126,10 +151,27 @@ try {
   accounts.forEach((a, i) => {
     for (const [name, result] of Object.entries({ ...yt[i], ...meta[i] })) {
       mergeFeed(db, `${a.id}:${name}`, a.id, result, now);
+      if (name === 'ig') mergeStory(db, `${a.id}:ig_story`, result, now);
       console.log(`${a.name} ${name}: ${result.error ? '✗ ' + result.error : result.items.length + ' 筆'}`);
     }
   });
 } finally { await browser.close(); }
+
+// 影片讚數／留言數要逐支查：越新越常更新（最久 6 小時一次），超過 3 天就不再更新
+const due = db.items.filter(i => /^yt_(video|short|live)$/.test(i.type) && now - i.t < 3 * 864e5
+  && now - (i.statsAt ?? 0) > Math.min(6 * 36e5, Math.max(25 * 6e4, (now - i.t) / 6)))
+  .sort((a, b) => (a.statsAt ?? 0) - (b.statsAt ?? 0) || b.t - a.t).slice(0, 60);
+let failed = 0;
+await Promise.all(due.map(async i => {
+  try {
+    const url = `https://www.youtube.com/watch?v=${i.id}&hl=en&gl=US`;
+    const page = await get(url, P.ytVideoPage);
+    i.likes = page.likes;
+    i.comments = page.token ? await commentCount(page.token) : null;
+    i.statsAt = now;
+  } catch { failed++; } // 保留上次的數字，下次再試
+}));
+console.log(`影片互動數：更新 ${due.length - failed}，失敗 ${failed}`);
 
 prune(db, now);
 const feeds = Object.fromEntries(Object.entries(db.feeds).filter(([k]) => accounts.some(a => k.startsWith(a.id + ':'))));

@@ -1,6 +1,8 @@
 // 純解析函式：輸入網頁內容，輸出統一格式 { id, type, t, approx?, url, title }
 const UNIT = { second: 1e3, minute: 6e4, hour: 36e5, day: 864e5, week: 6048e5, month: 2592e6, year: 31536e6 };
 
+const SHORT = { sec: 'second', min: 'minute', hr: 'hour', h: 'hour', d: 'day', w: 'week', mo: 'month', y: 'year' };
+
 export function* find(o, key) {
   if (!o || typeof o !== 'object') return;
   for (const [k, v] of Object.entries(o)) {
@@ -11,9 +13,9 @@ export function* find(o, key) {
 
 // "5 hours ago" 是無條件捨去的，真正時間落在 5~6 小時前，取中間值
 export function relativeTime(text, now) {
-  const m = /(\d+)\s+(second|minute|hour|day|week|month|year)s?\s+ago/i.exec(text || '');
+  const m = /(\d+)\s*(second|minute|hour|day|week|month|year|sec|min|mo|hr|[hdwy])s?\s+ago/i.exec(text || '');
   if (!m) return null;
-  const unit = UNIT[m[2].toLowerCase()];
+  const unit = UNIT[m[2].toLowerCase()] ?? UNIT[SHORT[m[2].toLowerCase()]];
   return { t: Math.round(now - (Number(m[1]) + 0.5) * unit), approx: unit >= UNIT.day };
 }
 
@@ -47,6 +49,51 @@ export function ytVideos(content, now) {
   return out;
 }
 
+// 直播清單：「Streamed 5h ago」是結束時間，減掉影片長度就是開播時間
+export function ytLives(content, now) {
+  const out = [];
+  for (const v of find(content, 'lockupViewModel')) {
+    const meta = v.metadata?.lockupMetadataViewModel;
+    const base = { id: v.contentId, type: 'yt_live', url: `https://www.youtube.com/watch?v=${v.contentId}`, title: clean(meta?.title?.content) };
+    const badges = [...find(v.contentImage, 'thumbnailBadgeViewModel')];
+    if (badges.some(b => /_LIVE$/.test(b.badgeStyle))) { out.push({ ...base, live: now }); continue; }
+    const label = [...find(meta?.metadata, 'accessibilityLabel'), ...find(meta?.metadata, 'content')].find(s => relativeTime(s, now));
+    const clock = badges.map(b => b.text).find(t => /^\d+(:\d\d)+$/.test(t || ''));
+    if (!label) continue; // 預告
+    const { t: end, approx } = relativeTime(label, now);
+    const dur = clock ? clock.split(':').reduce((a, n) => a * 60 + Number(n), 0) * 1000 : 0;
+    out.push({ ...base, t: end - dur, dur, approx, rough: !/min|sec/i.test(label) });
+  }
+  return out;
+}
+
+// 直播中的影片頁：「Started streaming 53 minutes ago」
+export function ytLiveStart(data, now) {
+  for (const d of find(data, 'dateText')) {
+    const r = relativeTime(d.simpleText, now);
+    if (r) return { t: r.t, rough: !/min|sec/i.test(d.simpleText) };
+  }
+  return null;
+}
+
+// "1.2K" / "1,234" / "5 Comments" → 數字；看不懂就回 null，不當成 0
+export function count(text) {
+  const m = /^\s*([\d,.]+)\s*([KMB])?/i.exec(String(text ?? ''));
+  if (!m) return null;
+  return Math.round(Number(m[1].replace(/,/g, '')) * ({ K: 1e3, M: 1e6, B: 1e9 }[m[2]?.toUpperCase()] || 1));
+}
+
+// 影片頁：讚數直接有；留言數要用 token 再查一次
+export function ytVideoPage(data) {
+  const button = [...find(data, 'likeButtonViewModel')].flatMap(b => [...find(b, 'title')]).find(t => typeof t === 'string');
+  const section = [...find(data, 'itemSectionRenderer')].find(s => s.sectionIdentifier === 'comment-item-section');
+  return { likes: count(button), token: section ? [...find(section, 'token')][0] : undefined };
+}
+export function ytCommentCount(json) {
+  const text = [...find(json, 'commentsHeaderRenderer')][0]?.countText;
+  return text ? count(text.simpleText ?? text.runs?.map(r => r.text).join('')) : null;
+}
+
 // Shorts 清單沒有時間，時間要另外查
 export function ytShorts(content) {
   return [...find(content, 'shortsLockupViewModel')].map(v => {
@@ -68,12 +115,19 @@ export function ytShortTime(data, now) {
   return null;
 }
 
+function postStats(p) {
+  const button = [...find(p.actionButtons, 'replyButton')][0]?.buttonRenderer;
+  // 沒人留言時按鈕上沒有數字；沒有按鈕代表關閉留言
+  const text = button?.text?.simpleText ?? button?.text?.runs?.map(r => r.text).join('');
+  return { likes: p.voteCount ? count(p.voteCount.simpleText) : 0, comments: button ? (text ? count(text) : 0) : null };
+}
+
 export function ytPosts(content, now) {
   const out = [];
   for (const p of find(content, 'backstagePostRenderer')) {
     const time = relativeTime(p.publishedTimeText?.runs?.[0]?.text, now);
     if (!time) continue;
-    out.push({ id: p.postId, type: 'yt_post', ...time, url: `https://www.youtube.com/post/${p.postId}`, title: clean(p.contentText?.runs?.map(r => r.text).join('')) });
+    out.push({ id: p.postId, type: 'yt_post', ...time, url: `https://www.youtube.com/post/${p.postId}`, title: clean(p.contentText?.runs?.map(r => r.text).join('')), ...postStats(p) });
   }
   return out;
 }
@@ -95,9 +149,11 @@ export function igEmbed(html, username) {
     t: p.taken_at_timestamp * 1000,
     url: `https://www.instagram.com/p/${p.shortcode}/`,
     title: clean(p.edge_media_to_caption?.edges?.[0]?.node?.text),
+    likes: p.like_and_view_counts_disabled ? null : p.edge_liked_by?.count ?? null,
+    comments: p.edge_media_to_comment?.count ?? null,
   }));
   // 帳號總貼文數不超過看得到的數量，代表已經看到全部
-  return { items, complete: ctx.posts_count > 0 && ctx.posts_count <= items.length };
+  return { items, story: typeof ctx.has_public_story === 'boolean' ? ctx.has_public_story : null, complete: ctx.posts_count > 0 && ctx.posts_count <= items.length };
 }
 
 export function threadsItems(jsons, username, type) {

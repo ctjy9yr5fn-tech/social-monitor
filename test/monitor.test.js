@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as P from '../src/parse.js';
-import { mergeFeed, reach } from '../src/store.js';
+import { mergeFeed, mergeStory, reach } from '../src/store.js';
 import { cell, TYPES, dayOf, dayStart } from '../site/status.js';
 
 const H = 36e5, D = 24 * H;
@@ -85,4 +85,56 @@ test('IG 已看到全部貼文時視為完整', () => {
   mergeFeed(d, 'a:th_post', 'a', { items: [it('1', start + H)] }, noon);
   mergeFeed(d, 'a:th_post', 'a', { items: [it('1', start + H)], complete: true }, noon + H);
   assert.equal(cell(d, 'a', type, day).partial, false);
+});
+
+test('直播：結束時間減長度得到開播時間，結束後補上長度', () => {
+  const v = (id, badge, style, label) => ({ lockupViewModel: { contentId: id, contentImage: { thumbnailBadgeViewModel: { text: badge, badgeStyle: style } }, metadata: { lockupMetadataViewModel: { title: { content: 't' }, metadata: { x: [{ content: label }] } } } } });
+  const [live, done, soon] = [P.ytLives([v('a', 'LIVE', 'X_LIVE', '9 watching')], noon), P.ytLives([v('b', '2:00:00', 'D', 'Streamed 5h ago')], noon), P.ytLives([v('c', 'UPCOMING', 'D', 'Scheduled')], noon)];
+  assert.equal(live[0].live, noon);
+  assert.equal(done[0].t, noon - 7.5 * H);
+  assert.equal(soon.length, 0);
+  const d = db();
+  mergeFeed(d, 'a:yt_live', 'a', { items: [{ ...live[0], t: noon - H }] }, noon);
+  mergeFeed(d, 'a:yt_live', 'a', { items: [{ id: 'a', type: 'yt_live', t: noon - 2 * H, dur: 2 * H }] }, noon + 2 * H);
+  assert.equal(d.items[0].t, noon - H);
+  assert.equal(d.items[0].dur, 2 * H);
+  assert.equal(d.items[0].live, undefined);
+  assert.deepEqual(P.ytLiveStart({ dateText: { simpleText: 'Started streaming 53 minutes ago' } }, noon), { t: noon - 53.5 * 6e4, rough: false });
+});
+
+const story = TYPES.find(t => t.id === 'ig_story');
+function watch(from, to, on) {
+  const d = db();
+  for (let t = from; t <= to; t += H / 2) mergeStory(d, 'a:ig_story', { story: on(t) }, t);
+  return d;
+}
+test('限動：當天新出現算有發，延續的要到午夜才確定', () => {
+  const appear = watch(start - 5 * H, noon, t => t >= start + 3 * H);
+  assert.equal(cell(appear, 'a', story, day).state, 'yes');
+  const carry = watch(start - 5 * H, noon, () => true);
+  assert.equal(cell(carry, 'a', story, day).state, 'maybe');
+  const full = watch(start - 5 * H, start + D + H, () => true);
+  assert.equal(cell(full, 'a', story, day).state, 'yes');
+});
+test('限動：昨天的過期後沒有新的，算沒發', () => {
+  const d = watch(start - 5 * H, start + D + H, t => t < start + 10 * H);
+  assert.equal(cell(d, 'a', story, day).state, 'no');
+  assert.equal(cell(d, 'a', story, day - 1).state, 'yes');
+  assert.equal(cell(watch(start - H, noon, () => false), 'a', story, day).state, 'wait');
+});
+test('限動：讀不到不會算成沒發', () => {
+  const d = db();
+  mergeStory(d, 'a:ig_story', { error: 'x' }, noon);
+  assert.equal(cell(d, 'a', story, day).state, 'unknown');
+});
+
+test('讚數與留言數', () => {
+  assert.equal(P.count('1.2K'), 1200);
+  assert.equal(P.count('1,234 Comments'), 1234);
+  assert.equal(P.count('Like'), null);
+  assert.equal(P.ytCommentCount({ commentsHeaderRenderer: { countText: { runs: [{ text: '7' }, { text: ' Comments' }] } } }), 7);
+  const d = db();
+  mergeFeed(d, 'a:ig', 'a', { items: [{ ...it('1', noon), likes: 1, comments: 0 }] }, noon);
+  mergeFeed(d, 'a:ig', 'a', { items: [{ ...it('1', noon), likes: 5, comments: 2 }] }, noon + H);
+  assert.deepEqual([d.items[0].likes, d.items[0].comments], [5, 2]);
 });

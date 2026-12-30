@@ -2,9 +2,11 @@
 export const TYPES = [
   { id: 'yt_video', feed: 'yt_video', group: 'YouTube', name: '長影片' },
   { id: 'yt_short', feed: 'yt_short', group: 'YouTube', name: '短影片' },
+  { id: 'yt_live', feed: 'yt_live', group: 'YouTube', name: '直播' },
   { id: 'yt_post', feed: 'yt_post', group: 'YouTube', name: '貼文' },
   { id: 'ig_post', feed: 'ig', group: 'Instagram', name: '貼文' },
   { id: 'ig_reel', feed: 'ig', group: 'Instagram', name: '短影片' },
+  { id: 'ig_story', feed: 'ig_story', group: 'Instagram', name: '限動' },
   { id: 'th_post', feed: 'th_post', group: 'Threads', name: '發文' },
   { id: 'th_reply', feed: 'th_reply', group: 'Threads', name: '海巡回覆' },
 ];
@@ -13,8 +15,30 @@ const TPE = 8 * 36e5;
 export const dayOf = t => Math.floor((t + TPE) / DAY); // 台北日序號
 export const dayStart = d => d * DAY - TPE;
 
+// 限動存活 24 小時：某刻 T 看得到，代表 T 之前 24 小時內發過；看不到就代表那段時間沒有
+const SLOP = 10 * 6e4, NEAR = 90 * 6e4;
+function storyCell(f, day) {
+  const from = dayStart(day), to = from + DAY;
+  if (!f?.spans?.length) return { state: 'unknown', items: [], why: f?.error || '還沒檢查過' };
+  const yes = (t, note) => ({ state: 'yes', check: true, items: [{ t, note }] });
+  for (const [i, [a, b, on]] of f.spans.entries()) {
+    if (!on) continue;
+    const lo = Math.max(a - DAY, i ? f.spans[i - 1][1] : 0);
+    if (lo >= from - SLOP && a > from && a <= to + SLOP) return yes(a, '這時偵測到新限動');
+    if (a <= to + SLOP && b >= to - SLOP) return yes(null, '當天有發限動（時間無法判斷）');
+  }
+  if (f.spans.some(([a, b, on]) => !on && b >= to && a <= to + NEAR)) return { state: 'no', items: [] };
+  const last = f.spans.at(-1);
+  if (f.lastOk >= from && f.lastOk < to) {
+    if (last[2]) return { state: 'maybe', items: [], why: '目前看得到限動，但可能是昨天發的。限動會保留 24 小時，午夜後就能確定今天有沒有發。' };
+    if (!f.error) return { state: 'wait', items: [] };
+  }
+  return { state: 'unknown', items: [], why: f.error || '這段時間沒有監控紀錄' };
+}
+
 // state: yes 有更新 / no 沒更新 / wait 今天還沒更新 / unknown 無法判斷
 export function cell(data, account, type, day) {
+  if (type.id === 'ig_story') return storyCell(data.feeds[`${account}:ig_story`], day);
   const items = data.items.filter(i => i.a === account && i.type === type.id && dayOf(i.t) === day);
   const f = data.feeds[`${account}:${type.feed}`];
   const from = dayStart(day), to = from + DAY;
@@ -22,7 +46,10 @@ export function cell(data, account, type, day) {
   const seenFrom = f?.coverFrom != null && f.coverFrom <= from;
   const gap = (f?.gaps || []).some(([a, b]) => a < to && b > from);
   const partial = !seenFrom || gap;
-  if (items.length) return { state: 'yes', items, partial };
+  if (items.length) return { state: 'yes', items, partial, liveNow: items.some(i => i.live && i.live === f?.lastOk) };
+  // 跨夜直播算在開播那天，但今天這格要看得出還在播
+  const over = type.id === 'yt_live' && lastOk >= from && lastOk < to && data.items.find(i => i.a === account && i.type === type.id && i.live && i.live === f.lastOk);
+  if (over) return { state: 'maybe', items, mark: 'LIVE', why: `仍在直播中（前一天開播，算在開播那天）：${over.title}` };
   if (!f || f.lastOk == null) return { state: 'unknown', items, why: f?.error || '還沒檢查過' };
   if (partial) return { state: 'unknown', items, why: '這段時間沒有監控紀錄' };
   if (lastOk >= to) return { state: 'no', items };
