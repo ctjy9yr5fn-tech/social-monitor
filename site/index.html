@@ -16,6 +16,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans TC"
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
 button:focus-visible,a:focus-visible{outline:3px solid #1d6fe0;outline-offset:2px}
 .wrap{max-width:900px;margin:auto;padding:0 14px}
+body.fluff{--sun:#ffb1c4}
 body.ice{--sun:#122f6e;--on:#e6f5ff}
 .teams{display:flex;gap:6px;flex:1 1 100%}
 .teams button{min-height:44px;padding:0 18px;border:2px solid var(--on);border-radius:22px;font-weight:700}
@@ -151,7 +152,7 @@ function pickTeam() {
   try { want = decodeURIComponent(location.hash.slice(1)); } catch {}
   team = teams.includes(want) ? want : teams[0];
   members = data.accounts.filter(a => a.team === team);
-  document.body.classList.toggle('ice', team === '冰凍戰隊');
+  document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff' }[team] || '';
   $('teams').replaceChildren(...teams.map(name => {
     const b = el('button', '', name);
     b.id = 'team-' + name;
