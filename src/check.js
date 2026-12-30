@@ -14,7 +14,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function retry(fn, times = 3) {
   for (let i = 1; ; i++) {
     try { return await fn(); } catch (e) {
-      if (i >= times) throw e;
+      if (i >= times || (e.message === BLOCKED && refused >= 4)) throw e;
       await sleep(3000 * i);
     }
   }
@@ -114,6 +114,19 @@ async function telegram(name) {
   } catch { return null; }
 }
 
+// IG / Threads 被限流時（429 或直接拒絕），連續 4 次就整輪停手，下一輪換機器再試
+let refused = 0;
+const BLOCKED = '平台暫時限制讀取';
+async function open(page, url) {
+  if (refused >= 4) throw new Error(BLOCKED);
+  let status;
+  try { status = (await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 40000 })).status(); }
+  catch (e) { if (!/ERR_HTTP_RESPONSE_CODE_FAILURE/.test(e.message)) throw e; status = 429; }
+  if (status === 429) { refused++; throw new Error(BLOCKED); }
+  if (status >= 400) throw new Error(`平台回應 ${status}`);
+  refused = 0;
+}
+
 async function withPage(browser, fn) {
   const ctx = await browser.newContext({ locale: 'zh-TW', timezoneId: 'Asia/Taipei', viewport: { width: 1280, height: 1800 } });
   // 只需要文字資料，不下載圖片影片
@@ -122,16 +135,14 @@ async function withPage(browser, fn) {
 }
 
 const instagram = (browser, user) => feed(() => retry(() => withPage(browser, async page => {
-  const r = await page.goto(`https://www.instagram.com/${user}/embed/`, { waitUntil: 'domcontentloaded', timeout: 40000 });
-  if (!r.ok()) throw new Error(`Instagram 回應 ${r.status()}`);
+  await open(page, `https://www.instagram.com/${user}/embed/`);
   const result = P.igEmbed(await page.content(), user);
   if (!result.items.length && !result.complete) throw new Error('Instagram 沒有回傳貼文');
   return result;
 }), 2));
 
 const threads = (browser, user, type) => feed(() => retry(() => withPage(browser, async page => {
-  const r = await page.goto(`https://www.threads.com/@${user}${type === 'th_reply' ? '/replies' : ''}`, { waitUntil: 'domcontentloaded', timeout: 40000 });
-  if (!r.ok()) throw new Error(`Threads 回應 ${r.status()}`);
+  await open(page, `https://www.threads.com/@${user}${type === 'th_reply' ? '/replies' : ''}`);
   // 內容就在網頁內嵌資料裡，出現就往下走，不用固定等待
   await page.waitForFunction(() => [...document.querySelectorAll('script[type="application/json"]')].some(x => x.textContent.includes('thread_items')), null, { timeout: 12000 })
     .catch(() => { throw new Error('Threads 沒有回傳內容'); });
@@ -190,14 +201,13 @@ try {
   for (const i of reels) {
     try {
       await withPage(browser, async page => {
-        const r = await page.goto(`https://www.instagram.com/reel/${i.id}/embed/`, { waitUntil: 'domcontentloaded', timeout: 20000 });
-        if (r.status() === 429) { stop = '（被限流，提早停止）'; return; }
+        await open(page, `https://www.instagram.com/reel/${i.id}/embed/`);
         const stats = P.igReel(await page.content(), i.id);
         for (const [k, v] of Object.entries(stats)) if (v != null) i[k] = v;
         i.statsAt = now;
         ok++;
       });
-    } catch {} // 保留上次的數字，下次再試
+    } catch (e) { if (e.message === BLOCKED) stop = '（被限流，提早停止）'; } // 保留上次的數字，下次再試
     if (stop) break;
     await sleep(2000);
   }
