@@ -4,47 +4,79 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>頻道更新監控</title>
-<meta name="claude:search" content="每日社群更新監控看板。列出每個帳號在 YouTube 長影片、短影片、貼文，Instagram 貼文、短影片，Threads 發文與海巡回覆是否有新內容，可切換日期並點開看當天的內容連結。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<meta name="claude:search" content="每日社群更新打卡板。每個帳號一列，YouTube 長影片、短影片、貼文，Instagram 貼文、短影片，Threads 發文與海巡回覆有新內容就蓋一顆平台色的章。上方是黃色標題區與一週長條圖，可切換日期、點章看內容連結。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#161616,#f2f2f2);--sub:light-dark(#5c5c5c,#adadad);--line:light-dark(#dcdcdc,#383838);
---yes:light-dark(#0b7a43,#1c8f55);--no:light-dark(#fbe0dd,#54201c);--noink:light-dark(#a3170c,#ffb9b1);--wait:light-dark(#fff0c7,#4a3a0c);--waitink:light-dark(#6f4e00,#ffdc85);--unk:light-dark(#efefef,#262626)}
+:root{color-scheme:light dark;--sun:#ffcb2e;--ink:light-dark(#17150f,#f6f1e4);--bg:light-dark(#fff,#17150f);--card:light-dark(#fff,#24211a);--sub:light-dark(#615c50,#b5ae9d);--line:light-dark(#17150f,#5b5546);--slot:light-dark(#a39c8a,#7a7362);--miss:light-dark(#c3200f,#ff8b7d);
+--yt:#dc2a22;--ig:#a92f98;--th:light-dark(#17150f,#f6f1e4);--thk:light-dark(#fff,#17150f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans TC",system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
-main{max-width:760px;margin:auto;padding:16px 12px 32px}
-.top{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;margin-bottom:12px}
-h1{font-size:22px;line-height:1.2;margin:0;font-weight:900}.top p{margin:2px 0 0;color:var(--sub);font-size:13px}
-nav{display:flex;gap:4px;align-items:center}
+.num{font-family:"Archivo Black","Noto Sans TC",sans-serif;font-weight:900}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
-nav button{min-width:44px;height:44px;border:1px solid var(--line);border-radius:6px;padding:0 10px}
-nav button:disabled{opacity:.35;cursor:default}nav strong{min-width:104px;text-align:center;font-size:15px}
-button:focus-visible,a:focus-visible{outline:3px solid #2b7de9;outline-offset:2px}
-#warn{background:var(--wait);color:var(--waitink);padding:8px 12px;border-radius:6px;margin:0 0 12px;font-size:14px}
-.row{display:grid;grid-template-columns:44px repeat(7,minmax(0,1fr));gap:3px;margin-bottom:3px}
-.row h2{font-size:15px;margin:0;align-self:center}
-.head span{color:#fff;font-weight:700;text-align:center;padding:3px 0;border-radius:4px;font-size:13px}
-.names span{color:var(--sub);text-align:center;font-size:13px}
+button:focus-visible,a:focus-visible{outline:3px solid #1d6fe0;outline-offset:2px}
+.wrap{max-width:900px;margin:auto;padding:0 14px}
+header{background:var(--sun);color:#17150f;padding:20px 0 64px}
+header .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;justify-content:space-between;align-items:end}
+h1{font-size:18px;margin:0;font-weight:900}
+#score{font-size:76px;line-height:.95;margin:6px 0 8px;letter-spacing:-.03em}#score small{font-size:30px;letter-spacing:0}
+#sub{margin:0;font-size:14px}
+.week{display:flex;gap:4px;align-items:end;flex:0 1 400px}
+.week button{flex:1;text-align:center;font-size:13px;line-height:1.3;border-radius:6px;padding:4px 0}
+.week .arrow{flex:0 0 30px;height:60px;font-size:20px;font-weight:700}.week button:disabled{opacity:.3;cursor:default}
+.bar{display:flex;flex-direction:column;justify-content:end;height:62px;margin:0 5px 4px}
+.bar b{font-size:13px}.bar i{display:block;background:#17150f;border-radius:3px 3px 0 0;min-height:3px}
+.week [aria-pressed=true]{background:#17150f;color:var(--sun);font-weight:700}.week [aria-pressed=true] .bar i{background:var(--sun)}
+main.wrap{margin-top:-46px;padding-bottom:28px}
+#warn{background:#17150f;color:#fff;padding:8px 14px;border-radius:8px;margin:0 0 10px;font-size:14px}
+#board{background:var(--card);border:2px solid var(--line);border-radius:16px;overflow:hidden}
+.row{display:grid;grid-template-columns:150px repeat(7,minmax(0,1fr));align-items:center;padding:7px 10px;border-top:2px dotted var(--slot)}
+.head{border:0;padding:0 10px;align-items:stretch}
+.head span{display:flex;gap:6px;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:14px;padding:8px 0;margin:0 2px;border-radius:0 0 10px 10px}
+.head svg{width:17px;height:17px;flex:none}
+.names{border:0;padding:6px 10px 2px}.names span{text-align:center;font-size:13px;color:var(--sub)}
 .three{grid-column:span 3}.two{grid-column:span 2}
-.YouTube{background:#d92d27}.Instagram{background:#a8329b}.Threads{background:light-dark(#1c1c1c,#4a4a4a)}
-.cell{height:44px;border-radius:4px;font-size:17px;font-weight:700}
-.yes{background:var(--yes);color:#fff}.no{background:var(--no);color:var(--noink)}.wait{background:var(--wait);color:var(--waitink)}.unknown{background:var(--unk);color:var(--sub)}
-.cell[aria-expanded=true]{box-shadow:inset 0 0 0 3px var(--ink)}
-.detail{grid-column:1/-1;border:1px solid var(--line);border-radius:4px;padding:8px 12px;margin:2px 0 6px;font-size:14px}
-.detail h3{margin:0 0 4px;font-size:14px}.detail p{margin:0;color:var(--sub)}
-.detail ul{list-style:none;margin:0;padding:0}.detail li{display:flex;gap:10px;border-top:1px solid var(--line)}
-.detail time{flex:none;width:46px;color:var(--sub);padding:7px 0;font-variant-numeric:tabular-nums}
-.detail a{color:inherit;padding:7px 0;flex:1;overflow-wrap:anywhere}
-footer{color:var(--sub);font-size:13px;margin-top:10px}
+.YouTube{--c:var(--yt);--k:#fff}.Instagram{--c:var(--ig);--k:#fff}.Threads{--c:var(--th);--k:var(--thk)}
+.head span{background:var(--c);color:var(--k)}
+.who{display:flex;align-items:center;gap:10px}.who h2{font-size:17px;line-height:1.2;margin:0;font-weight:900}
+.who small{color:var(--sub);font-size:13px;display:block}
+.face{flex:none;width:42px;height:42px;border-radius:50%;background:var(--sun);color:#17150f;display:grid;place-items:center;font-weight:900;font-size:18px}
+.cell{height:48px;display:grid;place-items:center;border-radius:10px}
+.cell i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:17px;line-height:1}
+.yes i{background:var(--c);color:var(--k);box-shadow:inset 0 0 0 3px var(--c),inset 0 0 0 4.5px var(--k);transform:rotate(var(--r))}
+.wait i{border:2px dashed var(--slot)}
+.no i{border:2px solid var(--miss);color:var(--miss)}
+.unknown i{color:var(--ink);background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--slot) 45%,transparent) 0 3px,transparent 3px 7px)}
+.cell:hover{background:color-mix(in srgb,var(--sun) 35%,transparent)}
+.cell[aria-expanded=true]{background:var(--sun)}
+.detail{grid-column:1/-1;background:var(--sun);color:#17150f;border-radius:10px;padding:10px 14px;margin-top:6px;font-size:15px}
+.detail h3{margin:0 0 4px;font-size:15px;font-weight:900}.detail p{margin:0}
+.detail ul{list-style:none;margin:0;padding:0}.detail li{display:flex;gap:12px;border-top:1px solid #17150f55}
+.detail time{flex:none;width:46px;padding:8px 0;font-variant-numeric:tabular-nums}
+.detail a{color:inherit;padding:8px 0;flex:1;overflow-wrap:anywhere;text-underline-offset:3px}
+footer{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:13px;margin:12px 4px 0}
+footer span{display:flex;align-items:center;gap:6px}footer .cell{height:auto}footer .cell i{width:20px;height:20px;font-size:11px;box-shadow:none}
+@media(max-width:640px){
+header{padding:14px 0 58px}#score{font-size:58px}.week{flex:1 1 100%}
+.row{grid-template-columns:50px repeat(7,minmax(0,1fr));padding:5px 6px}.head{padding:0 6px}.names{padding:5px 6px 0}
+.head span{font-size:13px;gap:4px}.face{display:none}.who h2{font-size:15px}.cell{height:46px}.cell i{width:38px;height:38px;font-size:15px}}
 </style>
 </head>
 <body>
-<main>
-<div class="top"><div><h1 id="title">頻道更新監控</h1><p id="sub">讀取資料中…</p></div>
-<nav aria-label="切換日期"><button id="prev" aria-label="前一天">←</button><strong id="date"></strong><button id="next" aria-label="後一天">→</button><button id="today">今天</button></nav></div>
+<header><div class="wrap">
+<div><h1>頻道打卡板</h1><div id="score" class="num">–</div><p id="sub">讀取資料中…</p></div>
+<nav class="week" id="week" aria-label="選擇日期"></nav>
+</div></header>
+<main class="wrap">
 <p id="warn" hidden></p>
 <div id="board"></div>
-<footer>數字＝更新則數（+ 表示至少）　–＝今天還沒更新　✕＝整天沒更新　?＝無法判斷。點格子看內容。</footer>
+<footer>
+<span><b class="cell yes Instagram"><i class="num">3</i></b>更新 3 則（+ 是至少）</span>
+<span><b class="cell wait"><i></i></b>今天還沒更新</span>
+<span><b class="cell no"><i>✕</i></b>整天沒更新</span>
+<span><b class="cell unknown"><i>?</i></b>無法判斷</span>
+<span>點章看內容</span>
+</footer>
 </main>
 <script type="module">
 import { TYPES, cell, dayOf, dayStart } from './status.js';
@@ -52,7 +84,17 @@ const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const fmt = (t, o) => new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hourCycle: 'h23', ...o }).format(t);
 const LABEL = { no: '沒更新', wait: '還沒更新', unknown: '無法判斷' };
-const MARK = { no: '✕', wait: '–', unknown: '?' };
+const MARK = { no: '✕', wait: '', unknown: '?' };
+const ICON = {
+  YouTube: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M4 5h16a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H4a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3Zm6 3.5v7l6-3.5Z"/></svg>',
+  Instagram: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg>',
+  Threads: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5.5c0 3.5 5 3 5-1.5a9 9 0 1 0-4 7.5"/></svg>',
+};
+const tally = d => {
+  const n = { yes: 0, no: 0, wait: 0, unknown: 0 };
+  for (const a of data.accounts) for (const ty of TYPES) n[cell(data, a.id, ty, d).state]++;
+  return n;
+};
 let data, day, open = null;
 
 function detail(acc, type, c) {
@@ -64,50 +106,77 @@ function detail(acc, type, c) {
     const li = el('li'), a = el('a', '', i.title || '（無標題）');
     if (/^https:\/\//.test(i.url)) a.href = i.url;
     a.target = '_blank'; a.rel = 'noopener';
-    li.append(el('time', '', i.approx ? '約' : fmt(i.t, { hour: '2-digit', minute: '2-digit' })), a);
+    li.append(el('time', '', i.approx ? '約略' : fmt(i.t, { hour: '2-digit', minute: '2-digit' })), a);
     ul.append(li);
   }
   box.append(ul);
   return box;
 }
 
+function drawWeek(today, total) {
+  const week = $('week'), last = today - 7 * Math.floor((today - day) / 7);
+  const arrow = (label, text, to, off) => {
+    const b = el('button', 'arrow', text);
+    b.setAttribute('aria-label', label); b.disabled = off;
+    b.onclick = () => { day = to; draw(); };
+    return b;
+  };
+  week.replaceChildren(arrow('前一週', '‹', last - 7, last - 7 < today - 60));
+  for (let d = last - 6; d <= last; d++) {
+    const t = dayStart(d), n = tally(d).yes, b = el('button'), bar = el('span', 'bar'), fill = el('i');
+    fill.style.height = n / total * 42 + 'px';
+    bar.append(el('b', '', n), fill);
+    b.append(bar, fmt(t, { weekday: 'narrow' }), el('br'), fmt(t, { month: 'numeric', day: 'numeric' }));
+    b.id = 'd' + d;
+    b.setAttribute('aria-pressed', d === day);
+    b.setAttribute('aria-label', `${fmt(t, { month: 'numeric', day: 'numeric', weekday: 'long' })}，${n} 項有更新`);
+    b.onclick = () => { day = d; draw(); $('d' + d).focus(); };
+    week.append(b);
+  }
+  week.append(arrow('後一週', '›', Math.min(today, last + 7), last >= today));
+}
+
 function draw() {
-  const today = dayOf(Date.now()), t = dayStart(day);
-  $('date').textContent = fmt(t, { month: 'numeric', day: 'numeric', weekday: 'short' });
-  $('next').disabled = $('today').disabled = day >= today;
-  $('prev').disabled = day <= today - 60;
+  const today = dayOf(Date.now()), total = data.accounts.length * TYPES.length, sum = tally(day);
+  drawWeek(today, total);
+  $('score').replaceChildren(String(sum.yes), el('small', '', ` / ${total}`));
+  $('sub').textContent = `${day === today ? '今天' : fmt(dayStart(day), { month: 'numeric', day: 'numeric' })}有更新的項目${sum.unknown ? `，另有 ${sum.unknown} 項無法判斷` : ''}。最後檢查 ${fmt(data.updatedAt, { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}`;
   const board = $('board'), head = el('div', 'row head'), names = el('div', 'row names');
   board.replaceChildren(head, names);
-  head.append(el('div'), el('span', 'YouTube three', 'YouTube'), el('span', 'Instagram two', 'IG'), el('span', 'Threads two', 'Threads'));
+  head.append(el('div'));
+  for (const [g, span, label] of [['YouTube', 'three', 'YouTube'], ['Instagram', 'two', 'IG'], ['Threads', 'two', 'Threads']]) {
+    const h = el('span', `${g} ${span}`);
+    h.innerHTML = ICON[g];
+    h.append(label);
+    head.append(h);
+  }
   names.append(el('div'));
   for (const ty of TYPES) names.append(el('span', '', { 長影片: '長片', 短影片: '短片', 海巡回覆: '海巡' }[ty.name] || ty.name));
-  let yes = 0, unknown = 0;
-  for (const acc of data.accounts) {
-    const row = el('div', 'row');
-    row.append(el('h2', '', acc.name));
-    let shown = null;
-    for (const ty of TYPES) {
+  data.accounts.forEach((acc, r) => {
+    const row = el('div', 'row'), who = el('div', 'who'), label = el('div');
+    let shown = null, done = 0;
+    row.append(who);
+    TYPES.forEach((ty, k) => {
       const c = cell(data, acc.id, ty, day), key = acc.id + ':' + ty.id;
-      if (c.state === 'yes') yes++; if (c.state === 'unknown') unknown++;
-      const b = el('button', 'cell ' + c.state);
       const text = c.state === 'yes' ? c.items.length + (c.partial ? '+' : '') : LABEL[c.state];
+      if (c.state === 'yes') done++;
+      const b = el('button', `cell ${c.state} ${ty.group}`);
       b.id = key;
+      b.style.setProperty('--r', ((r * 5 + k * 7) % 5 - 2) * 4 + 'deg'); // 手蓋章的微微歪斜
       b.setAttribute('aria-expanded', open === key);
       b.setAttribute('aria-label', `${acc.name} ${ty.group} ${ty.name}：${c.state === 'yes' ? `有更新 ${text} 則` : text}`);
-      b.textContent = c.state === 'yes' ? text : MARK[c.state];
+      b.append(el('i', 'num', c.state === 'yes' ? text : MARK[c.state]));
       b.onclick = () => { open = open === key ? null : key; draw(); $(key).focus(); };
       row.append(b);
       if (open === key) shown = detail(acc, ty, c);
-    }
+    });
+    label.append(el('h2', '', acc.name), el('small', '', `${done} / ${TYPES.length}`));
+    who.append(el('span', 'face', [...acc.name][0]), label);
     if (shown) row.append(shown);
     board.append(row);
-  }
-  const total = data.accounts.length * TYPES.length;
-  $('title').textContent = `${day === today ? '今天' : '當天'}更新 ${yes}/${total} 項`;
-  $('sub').textContent = `${unknown ? unknown + ' 項無法判斷・' : ''}最後檢查 ${fmt(data.updatedAt, { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}`;
+  });
 }
 
-for (const [id, f] of [['prev', () => day--], ['next', () => day++], ['today', () => day = dayOf(Date.now())]]) $(id).onclick = () => { if (data) { f(); draw(); } };
 async function load() {
   const r = await fetch('data.json', { cache: 'no-cache' });
   if (!r.ok) throw new Error(r.status);
