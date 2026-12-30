@@ -152,6 +152,7 @@ function pickTeam() {
   team = teams.includes(want) ? want : teams[0];
   members = data.accounts.filter(a => a.team === team);
   document.body.classList.toggle('ice', team === '冰凍戰隊');
+  document.title = document.querySelector('h1').textContent = team === '冰凍戰隊' ? '冰凍頻道例行公事' : 'DMC頻道例行公事';
   $('teams').replaceChildren(...teams.map(name => {
     const b = el('button', '', name);
     b.id = 'team-' + name;
