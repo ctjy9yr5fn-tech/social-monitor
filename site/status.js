@@ -102,5 +102,6 @@ export function series(data, account, type, metric, last, span) {
   const range = end => Array.from({ length: span }, (_, i) => at(end - span + 1 + i));
   const points = range(last), before = range(last - span);
   const sum = l => l.reduce((n, p) => n + (p.v ?? 0), 0);
-  return { points, total: sum(points), prev: [...points, ...before].every(p => p.covered) ? sum(before) : null, pending };
+  const count = l => l.reduce((n, p) => n + p.n, 0), full = [...points, ...before].every(p => p.covered);
+  return { points, total: sum(points), prev: full ? sum(before) : null, pending, posts: { total: count(points), prev: full ? count(before) : null } };
 }
