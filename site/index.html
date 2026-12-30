@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DMC每日打卡</title>
+<title>DMC頻道例行公事</title>
 <meta name="claude:search" content="每日社群更新打卡板。每個帳號一列，YouTube 長影片、短影片、貼文，Instagram 貼文、短影片，Threads 發文與海巡回覆有新內容就蓋一顆平台色的章。上方是黃色標題區與一週長條圖，可切換日期、點章看內容連結。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
 <style>
@@ -18,8 +18,8 @@ button:focus-visible,a:focus-visible{outline:3px solid #1d6fe0;outline-offset:2p
 .wrap{max-width:900px;margin:auto;padding:0 14px}
 header{background:var(--sun);color:#17150f;padding:20px 0 64px}
 header .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;justify-content:space-between;align-items:end}
-h1{font-size:18px;margin:0;font-weight:900}
-#score{font-size:76px;line-height:.95;margin:6px 0 8px;letter-spacing:-.03em}#score small{font-size:30px;letter-spacing:0}
+h1{font-size:42px;line-height:1.15;margin:0;font-weight:900}
+#score{font-size:30px;line-height:1;margin:10px 0 6px}#score small{font-size:18px}
 #sub{margin:0;font-size:14px}
 .week{display:flex;gap:4px;align-items:end;flex:0 1 400px}
 .week button{flex:1;text-align:center;font-size:13px;line-height:1.3;border-radius:6px;padding:4px 0}
@@ -55,27 +55,28 @@ main.wrap{margin-top:-46px;padding-bottom:28px}
 .detail time{flex:none;width:46px;padding:8px 0;font-variant-numeric:tabular-nums}
 .detail a{color:inherit;padding:8px 0;flex:1;overflow-wrap:anywhere;text-underline-offset:3px}
 footer{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:13px;margin:12px 4px 0}
+footer p{flex:1 1 100%;margin:0 0 4px;font-size:15px;color:var(--ink)}
 footer span{display:flex;align-items:center;gap:6px}footer .cell{height:auto}footer .cell i{width:20px;height:20px;font-size:11px;box-shadow:none}
 @media(max-width:640px){
-header{padding:14px 0 58px}#score{font-size:58px}.week{flex:1 1 100%}
+header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 1 100%}
 .row{grid-template-columns:50px repeat(7,minmax(0,1fr));padding:5px 6px}.head{padding:0 6px}.names{padding:5px 6px 0}
 .head span{font-size:13px;gap:4px}.face{display:none}.who h2{font-size:15px}.cell{height:46px}.cell i{width:38px;height:38px;font-size:15px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<div><h1>DMC每日打卡</h1><div id="score" class="num">–</div><p id="sub">讀取資料中…</p></div>
+<div><h1>DMC頻道例行公事</h1><div id="score" class="num">–</div><p id="sub">讀取資料中…</p></div>
 <nav class="week" id="week" aria-label="選擇日期"></nav>
 </div></header>
 <main class="wrap">
 <p id="warn" hidden></p>
 <div id="board"></div>
 <footer>
+<p><strong>怎麼看內容：</strong>點任何一顆有數字的章，下方會展開那個人當天發布的時間和標題；再點標題，就會打開原本的影片或貼文。再點一次章可收合。</p>
 <span><b class="cell yes Instagram"><i class="num">3</i></b>更新 3 則（+ 是至少）</span>
 <span><b class="cell wait"><i></i></b>今天還沒更新</span>
 <span><b class="cell no"><i>✕</i></b>整天沒更新</span>
 <span><b class="cell unknown"><i>?</i></b>無法判斷</span>
-<span>點章看內容</span>
 </footer>
 </main>
 <script type="module">
