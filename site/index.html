@@ -7,7 +7,7 @@
 <meta name="claude:search" content="每日社群更新打卡板。每個帳號一列，YouTube 長影片、短影片、貼文，Instagram 貼文、短影片，Threads 發文與海巡回覆有新內容就蓋一顆平台色的章。上方是黃色標題區與一週長條圖，可切換日期、點章看內容連結。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
 <style>
-:root{color-scheme:light dark;--sun:#ffcb2e;--ink:light-dark(#17150f,#f6f1e4);--bg:light-dark(#fff,#17150f);--card:light-dark(#fff,#24211a);--sub:light-dark(#615c50,#b5ae9d);--line:light-dark(#17150f,#5b5546);--slot:light-dark(#a39c8a,#7a7362);--miss:light-dark(#c3200f,#ff8b7d);
+:root{color-scheme:light dark;--sun:#ffcb2e;--on:#17150f;--ink:light-dark(#17150f,#f6f1e4);--bg:light-dark(#fff,#17150f);--card:light-dark(#fff,#24211a);--sub:light-dark(#615c50,#b5ae9d);--line:light-dark(#17150f,#5b5546);--slot:light-dark(#a39c8a,#7a7362);--miss:light-dark(#c3200f,#ff8b7d);
 --yt:#dc2a22;--ig:#a92f98;--th:light-dark(#17150f,#f6f1e4);--thk:light-dark(#fff,#17150f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -16,11 +16,11 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans TC"
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
 button:focus-visible,a:focus-visible{outline:3px solid #1d6fe0;outline-offset:2px}
 .wrap{max-width:900px;margin:auto;padding:0 14px}
-body.ice{--sun:#a5e1f7}
+body.ice{--sun:#122f6e;--on:#e6f5ff}
 .teams{display:flex;gap:6px;flex:1 1 100%}
-.teams button{min-height:44px;padding:0 18px;border:2px solid #17150f;border-radius:22px;font-weight:700}
-.teams [aria-pressed=true]{background:#17150f;color:var(--sun)}
-header{background:var(--sun);color:#17150f;padding:20px 0 64px}
+.teams button{min-height:44px;padding:0 18px;border:2px solid var(--on);border-radius:22px;font-weight:700}
+.teams [aria-pressed=true]{background:var(--on);color:var(--sun)}
+header{background:var(--sun);color:var(--on);padding:20px 0 64px}
 header .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;justify-content:space-between;align-items:end}
 h1{font-size:42px;line-height:1.15;margin:0;font-weight:900}
 #score{font-size:30px;line-height:1;margin:10px 0 6px}#score small{font-size:18px}
@@ -29,8 +29,8 @@ h1{font-size:42px;line-height:1.15;margin:0;font-weight:900}
 .week button{flex:1;text-align:center;font-size:13px;line-height:1.3;border-radius:6px;padding:4px 0}
 .week .arrow{flex:0 0 30px;height:60px;font-size:20px;font-weight:700}.week button:disabled{opacity:.3;cursor:default}
 .bar{display:flex;flex-direction:column;justify-content:end;height:62px;margin:0 5px 4px}
-.bar b{font-size:13px}.bar i{display:block;background:#17150f;border-radius:3px 3px 0 0;min-height:3px}
-.week [aria-pressed=true]{background:#17150f;color:var(--sun);font-weight:700}.week [aria-pressed=true] .bar i{background:var(--sun)}
+.bar b{font-size:13px}.bar i{display:block;background:var(--on);border-radius:3px 3px 0 0;min-height:3px}
+.week [aria-pressed=true]{background:var(--on);color:var(--sun);font-weight:700}.week [aria-pressed=true] .bar i{background:var(--sun)}
 main.wrap{margin-top:-46px;padding-bottom:28px}
 #warn{background:#17150f;color:#fff;padding:8px 14px;border-radius:8px;margin:0 0 10px;font-size:14px}
 #board{background:var(--card);border:2px solid var(--line);border-radius:16px;overflow:hidden}
@@ -44,18 +44,19 @@ main.wrap{margin-top:-46px;padding-bottom:28px}
 .head span{background:var(--c);color:var(--k)}
 .who{display:flex;align-items:center;gap:10px}.who h2{font-size:17px;line-height:1.2;margin:0;font-weight:900}
 .who small{color:var(--sub);font-size:13px;display:block}
-.face{flex:none;width:42px;height:42px;border-radius:50%;background:var(--sun);color:#17150f;display:grid;place-items:center;font-weight:900;font-size:18px}
+.face{flex:none;width:42px;height:42px;border-radius:50%;background:var(--sun);color:var(--on);display:grid;place-items:center;font-weight:900;font-size:18px}
 .cell{height:48px;display:grid;place-items:center;border-radius:10px}
 .cell i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:17px;line-height:1}
 .yes i{background:var(--c);color:var(--k);box-shadow:inset 0 0 0 3px var(--c),inset 0 0 0 4.5px var(--k);transform:rotate(var(--r))}
 .wait i{border:2px dashed var(--slot)}
 .no i{border:2px solid var(--miss);color:var(--miss)}
 .unknown i{color:var(--ink);background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--slot) 45%,transparent) 0 3px,transparent 3px 7px)}
-.cell:hover{background:color-mix(in srgb,var(--sun) 35%,transparent)}
-.cell[aria-expanded=true]{background:var(--sun)}
-.detail{grid-column:1/-1;background:var(--sun);color:#17150f;border-radius:10px;padding:10px 14px;margin-top:6px;font-size:15px}
+.cell .long{font-size:12.5px}
+.cell:hover{background:color-mix(in srgb,var(--sun) 25%,transparent)}
+.cell[aria-expanded=true]{background:var(--sun);color:var(--on)}
+.detail{grid-column:1/-1;background:var(--sun);color:var(--on);border-radius:10px;padding:10px 14px;margin-top:6px;font-size:15px}
 .detail h3{margin:0 0 4px;font-size:15px;font-weight:900}.detail p{margin:0}
-.detail ul{list-style:none;margin:0;padding:0}.detail li{display:flex;gap:12px;border-top:1px solid #17150f55}
+.detail ul{list-style:none;margin:0;padding:0}.detail li{display:flex;gap:12px;border-top:1px solid color-mix(in srgb,var(--on) 35%,transparent)}
 .detail time{flex:none;width:46px;padding:8px 0;font-variant-numeric:tabular-nums}
 .detail a{color:inherit;padding:8px 0;flex:1;overflow-wrap:anywhere;text-underline-offset:3px}
 footer{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:13px;margin:12px 4px 0}
@@ -65,6 +66,7 @@ footer span{display:flex;align-items:center;gap:6px}footer .cell{height:auto}foo
 header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 1 100%}
 .row{grid-template-columns:50px repeat(7,minmax(0,1fr));padding:5px 6px}.head{padding:0 6px}.names{padding:5px 6px 0}
 .head span{font-size:13px;gap:4px}.face{display:none}.who h2{font-size:15px}.cell{height:46px}.cell i{width:38px;height:38px;font-size:15px}}
+@media(max-width:640px){.cell .long{font-size:11px}}
 </style>
 </head>
 <body>
@@ -194,7 +196,7 @@ function draw() {
       b.style.setProperty('--r', ((r * 5 + k * 7) % 5 - 2) * 4 + 'deg'); // 手蓋章的微微歪斜
       b.setAttribute('aria-expanded', open === key);
       b.setAttribute('aria-label', `${acc.name} ${ty.group} ${ty.name}：${c.state === 'yes' ? `有更新 ${text} 則` : text}`);
-      b.append(el('i', 'num', c.state === 'yes' ? text : MARK[c.state]));
+      b.append(el('i', String(text).length > 2 && c.state === 'yes' ? 'num long' : 'num', c.state === 'yes' ? text : MARK[c.state]));
       b.onclick = () => { open = open === key ? null : key; draw(); $(key).focus(); };
       row.append(b);
       if (open === key) shown = detail(acc, ty, c);
