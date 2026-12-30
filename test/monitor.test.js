@@ -155,6 +155,7 @@ test('粉絲數解析與 7 天增長', () => {
   mergeFans(d, 'a:ig', null, start + 11 * D);
   assert.deepEqual(growth(d.fans['a:ig'], day + 9), { now: 120, diff: 14, days: 7 });
   assert.equal(growth(d.fans['a:ig'], day - 2), null);
+  assert.deepEqual(growth(d.fans['a:ig'], day + 9, 30), { now: 120, diff: 20, days: 10 });
   assert.equal(growth(d.fans['a:ig'], day + 1).diff, 4);
   assert.equal(liveGain(d.fans['a:ig'], start + H, start + D), 2);
   assert.equal(liveGain(d.fans['a:ig'], start - H, start + D), null);

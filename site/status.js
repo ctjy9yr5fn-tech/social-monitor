@@ -59,12 +59,12 @@ export function cell(data, account, type, day) {
 }
 
 export const fanAt = (f, t) => f?.pts.findLast(p => p[0] <= t)?.[1] ?? null;
-// 所選日期往前 7 天的增減；紀錄不滿 7 天就從第一筆算起
-export function growth(f, day) {
+// 所選日期往前 span 天的增減；紀錄不滿就從第一筆算起
+export function growth(f, day, span = 7) {
   const end = f && Math.min(dayStart(day + 1), f.last);
   const now = f ? fanAt(f, end) : null;
   if (now == null) return null;
-  const from = Math.max(end - 7 * DAY, f.pts[0][0]);
+  const from = Math.max(end - span * DAY, f.pts[0][0]);
   return { now, diff: now - fanAt(f, from), days: (end - from) / DAY };
 }
 // 直播期間的訂閱增減：開播前最後一次檢查，比對結束後的下一次檢查
