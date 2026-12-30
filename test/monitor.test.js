@@ -73,3 +73,16 @@ test('YouTube 沒有該分頁時不誤抓首頁', () => {
   assert.equal(P.ytTab(data, 'posts'), null);
   assert.throws(() => P.ytTab({}, 'posts'));
 });
+
+test('IG 已看到全部貼文時視為完整', () => {
+  const page = (count, n) => {
+    const ctx = { username: 'me', posts_count: count, graphql_media: Array.from({ length: n }, (_, i) => ({ shortcode_media: { shortcode: 's' + i, __typename: 'GraphVideo', taken_at_timestamp: 1 } })) };
+    return `"contextJSON":${JSON.stringify(JSON.stringify({ context: ctx }))}`;
+  };
+  assert.equal(P.igEmbed(page(1, 1), 'me').complete, true);
+  assert.equal(P.igEmbed(page(27, 6), 'me').complete, false);
+  const d = db();
+  mergeFeed(d, 'a:th_post', 'a', { items: [it('1', start + H)] }, noon);
+  mergeFeed(d, 'a:th_post', 'a', { items: [it('1', start + H)], complete: true }, noon + H);
+  assert.equal(cell(d, 'a', type, day).partial, false);
+});

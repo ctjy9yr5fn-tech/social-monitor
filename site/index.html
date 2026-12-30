@@ -16,6 +16,10 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans TC"
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
 button:focus-visible,a:focus-visible{outline:3px solid #1d6fe0;outline-offset:2px}
 .wrap{max-width:900px;margin:auto;padding:0 14px}
+body.ice{--sun:#a5e1f7}
+.teams{display:flex;gap:6px;flex:1 1 100%}
+.teams button{min-height:44px;padding:0 18px;border:2px solid #17150f;border-radius:22px;font-weight:700}
+.teams [aria-pressed=true]{background:#17150f;color:var(--sun)}
 header{background:var(--sun);color:#17150f;padding:20px 0 64px}
 header .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;justify-content:space-between;align-items:end}
 h1{font-size:42px;line-height:1.15;margin:0;font-weight:900}
@@ -65,6 +69,7 @@ header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 
 </head>
 <body>
 <header><div class="wrap">
+<nav class="teams" id="teams" aria-label="選擇隊伍"></nav>
 <div><h1>DMC頻道例行公事</h1><div id="score" class="num">–</div><p id="sub">讀取資料中…</p></div>
 <nav class="week" id="week" aria-label="選擇日期"></nav>
 </div></header>
@@ -93,10 +98,10 @@ const ICON = {
 };
 const tally = d => {
   const n = { yes: 0, no: 0, wait: 0, unknown: 0 };
-  for (const a of data.accounts) for (const ty of TYPES) n[cell(data, a.id, ty, d).state]++;
+  for (const a of members) for (const ty of TYPES) n[cell(data, a.id, ty, d).state]++;
   return n;
 };
-let data, day, open = null;
+let data, day, team, members = [], open = null;
 
 function detail(acc, type, c) {
   const box = el('div', 'detail');
@@ -137,8 +142,31 @@ function drawWeek(today, total) {
   week.append(arrow('後一週', '›', Math.min(today, last + 7), last >= today));
 }
 
+// 分頁記在網址 # 後面，可以直接把某一隊的連結貼給別人
+function pickTeam() {
+  const teams = [...new Set(data.accounts.map(a => a.team))];
+  let want = '';
+  try { want = decodeURIComponent(location.hash.slice(1)); } catch {}
+  team = teams.includes(want) ? want : teams[0];
+  members = data.accounts.filter(a => a.team === team);
+  document.body.classList.toggle('ice', team === '冰凍戰隊');
+  $('teams').replaceChildren(...teams.map(name => {
+    const b = el('button', '', name);
+    b.id = 'team-' + name;
+    b.setAttribute('aria-pressed', name === team);
+    b.onclick = () => { location.hash = encodeURIComponent(name); };
+    return b;
+  }));
+}
+addEventListener('hashchange', () => {
+  if (!data) return;
+  const focused = document.activeElement?.id;
+  open = null; pickTeam(); draw();
+  if (focused?.startsWith('team-')) $(focused)?.focus();
+});
+
 function draw() {
-  const today = dayOf(Date.now()), total = data.accounts.length * TYPES.length, sum = tally(day);
+  const today = dayOf(Date.now()), total = members.length * TYPES.length, sum = tally(day);
   drawWeek(today, total);
   $('score').replaceChildren(String(sum.yes), el('small', '', ` / ${total}`));
   $('sub').textContent = `${day === today ? '今天' : fmt(dayStart(day), { month: 'numeric', day: 'numeric' })}有更新的項目${sum.unknown ? `，另有 ${sum.unknown} 項無法判斷` : ''}。最後檢查 ${fmt(data.updatedAt, { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}`;
@@ -153,7 +181,7 @@ function draw() {
   }
   names.append(el('div'));
   for (const ty of TYPES) names.append(el('span', '', { 長影片: '長片', 短影片: '短片', 海巡回覆: '海巡' }[ty.name] || ty.name));
-  data.accounts.forEach((acc, r) => {
+  members.forEach((acc, r) => {
     const row = el('div', 'row'), who = el('div', 'who'), label = el('div');
     let shown = null, done = 0;
     row.append(who);
@@ -183,6 +211,7 @@ async function load() {
   if (!r.ok) throw new Error(r.status);
   data = await r.json();
   day ??= dayOf(Date.now());
+  pickTeam();
   const hours = Math.floor((Date.now() - data.updatedAt) / 36e5);
   $('warn').hidden = hours < 2;
   $('warn').textContent = `資料已經 ${hours} 小時沒有更新，自動檢查可能停了。`;

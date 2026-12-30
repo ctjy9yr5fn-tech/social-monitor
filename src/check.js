@@ -87,9 +87,9 @@ async function withPage(browser, fn) {
 const instagram = (browser, user) => feed(() => retry(() => withPage(browser, async page => {
   const r = await page.goto(`https://www.instagram.com/${user}/embed/`, { waitUntil: 'domcontentloaded', timeout: 40000 });
   if (!r.ok()) throw new Error(`Instagram 回應 ${r.status()}`);
-  const items = P.igEmbed(await page.content(), user);
-  if (!items.length) throw new Error('Instagram 沒有回傳貼文');
-  return { items };
+  const result = P.igEmbed(await page.content(), user);
+  if (!result.items.length) throw new Error('Instagram 沒有回傳貼文');
+  return result;
 }), 2));
 
 const threads = (browser, user, type) => feed(() => retry(() => withPage(browser, async page => {

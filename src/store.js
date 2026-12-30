@@ -29,7 +29,8 @@ export function mergeFeed(db, key, account, result, now) {
   }
 
   const from = result.complete ? 0 : reach(times) ?? now;
-  if (feed.lastOk == null) feed.coverFrom = from;
+  if (result.complete) { feed.coverFrom = 0; feed.gaps = []; }
+  else if (feed.lastOk == null) feed.coverFrom = from;
   else if (from > feed.lastOk) feed.gaps.push([feed.lastOk, from]);
   feed.lastOk = now;
 }

@@ -89,13 +89,15 @@ export function igEmbed(html, username) {
   if (!m) throw new Error('Instagram 沒有提供公開預覽');
   const ctx = JSON.parse(JSON.parse(m[1])).context;
   if (ctx?.username !== username || !Array.isArray(ctx.graphql_media)) throw new Error('Instagram 預覽內容不完整');
-  return ctx.graphql_media.map(g => g.shortcode_media).filter(p => p?.taken_at_timestamp).map(p => ({
+  const items = ctx.graphql_media.map(g => g.shortcode_media).filter(p => p?.taken_at_timestamp).map(p => ({
     id: p.shortcode,
     type: p.__typename === 'GraphVideo' ? 'ig_reel' : 'ig_post',
     t: p.taken_at_timestamp * 1000,
     url: `https://www.instagram.com/p/${p.shortcode}/`,
     title: clean(p.edge_media_to_caption?.edges?.[0]?.node?.text),
   }));
+  // 帳號總貼文數不超過看得到的數量，代表已經看到全部
+  return { items, complete: ctx.posts_count > 0 && ctx.posts_count <= items.length };
 }
 
 export function threadsItems(jsons, username, type) {
