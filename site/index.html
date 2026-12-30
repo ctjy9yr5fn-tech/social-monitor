@@ -43,7 +43,7 @@ main.wrap{margin-top:-46px;padding-bottom:28px}
 .four{grid-column:span 4}.three{grid-column:span 3}.two{grid-column:span 2}
 .YouTube{--c:var(--yt);--k:#fff}.Instagram{--c:var(--ig);--k:#fff}.Threads{--c:var(--th);--k:var(--thk)}
 .head span{background:var(--c);color:var(--k)}
-.who{display:flex;align-items:center;gap:10px}.who h2{font-size:17px;line-height:1.2;margin:0;font-weight:900}
+.who{display:flex;align-items:center;gap:10px}.who{text-align:left;min-height:44px;border-radius:10px}.who strong{display:block;font-size:17px;line-height:1.2;font-weight:900;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .who small{color:var(--sub);font-size:13px;display:block}
 .face{flex:none;width:42px;height:42px;border-radius:50%;background:var(--sun);color:var(--on);display:grid;place-items:center;font-weight:900;font-size:18px}
 .cell{height:48px;display:grid;place-items:center;border-radius:10px}
@@ -63,6 +63,23 @@ main.wrap{margin-top:-46px;padding-bottom:28px}
 .detail time{flex:none;min-width:46px;padding:8px 0;font-variant-numeric:tabular-nums}
 .detail li div{flex:1;padding:8px 0}.detail small{display:block;font-size:13px;font-weight:700}
 .detail a{color:inherit;overflow-wrap:anywhere;text-underline-offset:3px}
+dialog{width:min(860px,100vw - 16px);max-width:none;height:min(860px,100dvh - 16px);max-height:none;padding:0;border:2px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);overflow:hidden}
+dialog::backdrop{background:#000a}
+dialog[open]{display:flex;flex-direction:column}
+.pt{background:var(--sun);color:var(--on);padding:14px 16px;flex:none}
+.pt div{display:flex;justify-content:space-between;align-items:center;gap:10px}.pt h2{margin:0;font-size:24px;line-height:1.2;font-weight:900}
+.pt button{min-height:44px;padding:0 14px;border:2px solid var(--on);border-radius:22px;font-weight:700;font-size:15px;flex:none}
+.pt [aria-pressed=true]{background:var(--on);color:var(--sun)}
+.pt nav{display:flex;gap:6px;overflow-x:auto;margin:10px -16px 0;padding:0 16px 4px}
+.pt p{margin:8px 0 0;font-size:15px;font-weight:700}
+#plist{overflow-y:auto;flex:1;padding:0 16px 16px}
+.pi{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,68px);gap:0 8px;align-items:center;padding:10px 0;border-bottom:2px dotted var(--slot)}
+.pi.ph{position:sticky;top:0;background:var(--card);padding:0;z-index:1;border-bottom:2px solid var(--line)}
+.ph button{white-space:nowrap;direction:ltr;justify-self:end;min-height:44px;font-size:14px;font-weight:700;text-align:right}.ph button:first-child{text-align:left;justify-self:start}.ph [aria-pressed=true]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.pi>.num{text-align:right;font-size:16px}
+.pi small{display:block;font-size:13px;color:var(--sub)}.pi small b{display:inline-block;background:var(--c);color:var(--k);border-radius:4px;padding:0 6px;margin-right:6px}
+.pi a{color:inherit;overflow-wrap:anywhere;text-underline-offset:3px}
+.pn{color:var(--sub);font-size:14px;margin:12px 0 0}
 #fans{border:2px solid var(--line);border-radius:16px;background:var(--card);margin-top:16px;overflow:hidden}
 #fans header nav{display:flex;gap:6px}#fans header button{min-height:44px;padding:0 14px;border:2px solid var(--on);border-radius:22px;font-weight:700;font-size:15px}
 #fans header [aria-pressed=true]{background:var(--on);color:var(--sun)}
@@ -75,9 +92,10 @@ footer{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:13px;
 footer p{flex:1 1 100%;margin:0 0 4px;font-size:15px;color:var(--ink)}
 footer span{display:flex;align-items:center;gap:6px}footer .cell{height:auto}footer .cell i{width:20px;height:20px;font-size:11px;box-shadow:none}
 @media(max-width:640px){
+.pi{grid-template-columns:minmax(0,1fr) repeat(3,44px);gap:0 4px}.pi a{font-size:15px}.pi>.num{font-size:13px}#plist{padding:0 12px 12px}
 header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 1 100%}
 .row{grid-template-columns:46px repeat(9,minmax(0,1fr));padding:5px 4px}.head{padding:0 4px}.names{padding:5px 4px 0}.head svg{display:none}.head span{margin:0 1px}
-.head span{font-size:13px;gap:4px}.face{display:none}.who h2{font-size:15px}.cell{height:46px}.cell i{width:32px;height:32px;font-size:14px}.who h2{font-size:14px}.fan{grid-template-columns:64px repeat(3,minmax(0,1fr))}.fan h4{font-size:14px}.wrap{padding:0 8px}}
+.head span{font-size:13px;gap:4px}.face{display:none}.who h2{font-size:15px}.cell{height:46px}.cell i{width:32px;height:32px;font-size:14px}.who strong{font-size:14px}.fan{grid-template-columns:64px repeat(3,minmax(0,1fr))}.fan h4{font-size:14px}.wrap{padding:0 8px}}
 @media(max-width:640px){.cell .long{font-size:10px}.cell .live{font-size:9px}}
 </style>
 </head>
@@ -91,7 +109,7 @@ header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 
 <p id="warn" hidden></p>
 <div id="board"></div>
 <footer>
-<p><strong>怎麼看內容：</strong>點任何一顆有數字的章，下方會展開當天發布的時間、標題、觀看數、讚數和留言數；再點標題，打開原本的影片或貼文。</p>
+<p><strong>怎麼看內容：</strong>點任何一顆有數字的章，下方會展開當天發布的時間、標題、觀看數、讚數和留言數；再點標題，打開原本的影片或貼文。點<strong>名字</strong>可以看那個人近 14 天的所有內容和數據。</p>
 <span><b class="cell yes Instagram"><i class="num">3</i></b>更新 3 則（+ 是至少）</span>
 <span><b class="cell yes Instagram"><i>✓</i></b>有發限動（IG 不公開則數）</span>
 <span><b class="cell maybe Instagram"><i>有</i></b>目前有限動，午夜後確定是哪天發的</span>
@@ -101,8 +119,9 @@ header{padding:14px 0 58px}h1{font-size:36px}#score{font-size:26px}.week{flex:1 
 </footer>
 <section id="fans"></section>
 </main>
+<dialog id="person" aria-labelledby="pname"></dialog>
 <script type="module">
-import { TYPES, cell, dayOf, dayStart, growth, liveGain } from './status.js';
+import { TYPES, cell, dayOf, dayStart, growth, liveGain, recent, LIST_DAYS } from './status.js';
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const fmt = (t, o) => new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hourCycle: 'h23', ...o }).format(t);
@@ -211,6 +230,68 @@ addEventListener('hashchange', () => {
   if (focused?.startsWith('team-')) $(focused)?.focus();
 });
 
+const SHORT_NAME = { yt_video: 'YT 長片', yt_short: 'YT 短片', yt_live: 'YT 直播', yt_post: 'YT 貼文', ig_post: 'IG 貼文', ig_reel: 'IG 短片', th_post: 'Threads' };
+const COLS = [['t', '最新'], ['views', '觀看'], ['likes', '讚'], ['comments', '留言']];
+let person = null;
+const big = n => n >= 10000 ? (n / 10000).toFixed(1).replace(/\.0$/, '') + '萬' : n.toLocaleString();
+
+function openPerson(acc) {
+  person = { acc, type: '', by: 't' };
+  drawPerson();
+  $('person').showModal();
+}
+function drawPerson() {
+  const { acc, type, by } = person, box = $('person');
+  const { items: all, short } = recent(data, acc.id, dayOf(Date.now()));
+  const items = all.filter(i => !type || i.type === type).sort((a, b) => (b[by] ?? -1) - (a[by] ?? -1) || b.t - a.t);
+  const top = el('div', 'pt'), line = el('div'), close = el('button', '', '關閉'), h = el('h2', '', `${acc.name}　近 ${LIST_DAYS} 天`), pick = el('nav');
+  h.id = 'pname';
+  close.onclick = () => box.close();
+  line.append(h, close);
+  pick.setAttribute('aria-label', '篩選類型');
+  const again = id => { const x = pick.scrollLeft; drawPerson(); box.querySelector('nav').scrollLeft = x; $(id).focus({ preventScroll: true }); };
+  for (const [id, name] of [['', '全部'], ...Object.entries(SHORT_NAME)]) {
+    const n = all.filter(i => !id || i.type === id).length;
+    if (id && !n) continue;
+    const b = el('button', '', `${name} ${n}`);
+    b.id = 'pf-' + id;
+    b.setAttribute('aria-pressed', id === type);
+    b.onclick = () => { person.type = id; again(b.id); };
+    pick.append(b);
+  }
+  const total = k => items.reduce((n, i) => n + (i[k] ?? 0), 0);
+  top.append(line, pick, el('p', '', `共 ${items.length} 則　觀看 ${big(total('views'))}　讚 ${big(total('likes'))}　留言 ${big(total('comments'))}`));
+  const list = el('div'), head = el('div', 'pi ph');
+  list.id = 'plist';
+  for (const [k, name] of COLS) {
+    const b = el('button', '', name + (k === by ? '↓' : ''));
+    b.id = 'ps-' + k;
+    b.setAttribute('aria-pressed', k === by);
+    b.setAttribute('aria-label', k === 't' ? '依時間排序' : `依${name}數排序`);
+    b.onclick = () => { person.by = k; again(b.id); };
+    head.append(b);
+  }
+  list.append(head);
+  for (const i of items) {
+    const row = el('div', 'pi'), main = el('div'), info = el('small'), a = el('a', '', i.title || '（無標題）');
+    if (/^https:\/\//.test(i.url)) a.href = i.url;
+    a.target = '_blank'; a.rel = 'noopener';
+    info.append(el('b', TYPES.find(t => t.id === i.type).group, SHORT_NAME[i.type]), `${i.approx ? '約 ' : ''}${fmt(i.t, { month: 'numeric', day: 'numeric' })}${i.approx ? '' : ' ' + fmt(i.t, { hour: '2-digit', minute: '2-digit' })}`);
+    main.append(info, a);
+    row.append(main);
+    for (const [k, name] of COLS.slice(1)) {
+      const c = el('span', 'num', i[k] == null ? '–' : big(i[k]));
+      c.setAttribute('aria-label', `${name} ${i[k] ?? '沒有資料'}`);
+      row.append(c);
+    }
+    list.append(row);
+  }
+  if (!items.length) list.append(el('p', 'pn', '這段期間沒有內容。'));
+  list.append(el('p', 'pn', `「–」是平台沒有公開，或還沒查到。貼文都沒有公開觀看數。${short.length ? short.join('、') + ' 較早的內容在開始監控前就看不到了，所以沒有列出。' : ''}`));
+  box.replaceChildren(top, list);
+}
+$('person').onclick = e => { if (e.target === $('person')) $('person').close(); };
+
 function drawFans() {
   const cols = [['yt', 'YouTube', 'YT 訂閱'], ['ig', 'Instagram', 'IG 粉絲'], ['th', 'Threads', 'Threads 粉絲']];
   const top = el('div', 'fan top'), rows = [], days = [];
@@ -262,7 +343,9 @@ function draw() {
   names.append(el('div'));
   for (const ty of TYPES) names.append(el('span', '', { 長影片: '長片', 短影片: '短片', 海巡回覆: '海巡' }[ty.name] || ty.name));
   members.forEach((acc, r) => {
-    const row = el('div', 'row'), who = el('div', 'who'), label = el('div');
+    const row = el('div', 'row'), who = el('button', 'who'), label = el('span');
+    who.setAttribute('aria-label', `看${acc.name}近 ${LIST_DAYS} 天的所有內容`);
+    who.onclick = () => openPerson(acc);
     let shown = null, done = 0;
     row.append(who);
     TYPES.forEach((ty, k) => {
@@ -279,7 +362,7 @@ function draw() {
       row.append(b);
       if (open === key) shown = detail(acc, ty, c);
     });
-    label.append(el('h2', '', acc.name), el('small', '', `${done} / ${TYPES.length}`));
+    label.append(el('strong', '', acc.name), el('small', '', `${done} / ${TYPES.length}`));
     who.append(el('span', 'face', [...acc.name][0]), label);
     if (shown) row.append(shown);
     board.append(row);

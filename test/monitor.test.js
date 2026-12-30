@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import * as P from '../src/parse.js';
 import { mergeFeed, mergeStory, mergeFans, reach } from '../src/store.js';
-import { cell, growth, liveGain, TYPES, dayOf, dayStart } from '../site/status.js';
+import { cell, growth, liveGain, recent, TYPES, dayOf, dayStart } from '../site/status.js';
 
 const H = 36e5, D = 24 * H;
 const day = 20800, start = dayStart(day), noon = start + 12 * H;
@@ -175,4 +175,13 @@ test('IG 短影片觀看數', () => {
   const html = `"contextJSON":${JSON.stringify(JSON.stringify({ context: { media: { shortcode_media: { shortcode: 'x', video_view_count: 1332, edge_liked_by: { count: 393 }, edge_media_to_comment: { count: 9 } } } } }))}`;
   assert.deepEqual(P.igReel(html, 'x'), { views: 1332, likes: 393, comments: 9 });
   assert.throws(() => P.igReel(html, 'y'));
+});
+
+test('近 14 天清單：不含海巡，標出紀錄不滿 14 天的來源', () => {
+  const d = { feeds: { 'a:ig': { coverFrom: start }, 'a:th_post': { coverFrom: 0 }, 'a:yt_post': { coverFrom: 0 } }, items: [
+    { a: 'a', type: 'yt_video', t: start }, { a: 'a', type: 'th_reply', t: start }, { a: 'b', type: 'yt_video', t: start },
+    { a: 'a', type: 'ig_post', t: start - 13 * D }, { a: 'a', type: 'ig_post', t: start - 13 * D - 1 }] };
+  const r = recent(d, 'a', day);
+  assert.equal(r.items.length, 2);
+  assert.deepEqual(r.short, ['IG']);
 });

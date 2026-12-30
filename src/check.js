@@ -137,8 +137,13 @@ let db = { items: [], feeds: {} };
 try { db = JSON.parse(await readFile(DATA, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
 const known = new Map(db.items.map(i => [i.id, i]));
 
-const isDue = type => i => type.test(i.type) && now - i.t < 3 * 864e5
-  && now - (i.statsAt ?? 0) > Math.min(6 * 36e5, Math.max(25 * 6e4, (now - i.t) / 6));
+// 3 天內：越新越常更新（最久 6 小時一次）；3~14 天：YT 一天一次、IG 四天一次；更舊就停
+const isDue = (type, slow) => i => {
+  const age = now - i.t;
+  if (!type.test(i.type) || age > 14 * 864e5) return false;
+  const every = age < 3 * 864e5 ? Math.min(6 * 36e5, Math.max(25 * 6e4, age / 6)) : slow;
+  return now - (i.statsAt ?? 0) > every;
+};
 const oldest = (a, b) => (a.statsAt ?? 0) - (b.statsAt ?? 0) || b.t - a.t;
 
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || undefined });
@@ -167,7 +172,7 @@ try {
   });
 
   // IG 短影片的觀看數要逐支查。IG 查太快會限流，所以放在最後、慢慢查，一被限流就停，下一輪再補
-  const reels = db.items.filter(isDue(/^ig_reel$/)).sort(oldest).slice(0, 8);
+  const reels = db.items.filter(isDue(/^ig_reel$/, 4 * 864e5)).sort(oldest).slice(0, 8);
   let ok = 0, stop = '';
   for (const i of reels) {
     try {
@@ -186,8 +191,8 @@ try {
   console.log(`IG 短影片互動數：更新 ${ok}/${reels.length}${stop}`);
 } finally { await browser.close(); }
 
-// 影片讚數／留言數要逐支查：越新越常更新（最久 6 小時一次），超過 3 天就不再更新
-const due = db.items.filter(isDue(/^yt_(video|short|live)$/)).sort(oldest).slice(0, 60);
+// 影片讚數／留言數要逐支查
+const due = db.items.filter(isDue(/^yt_(video|short|live)$/, 864e5)).sort(oldest).slice(0, 60);
 let failed = 0;
 await Promise.all(due.map(async i => {
   try {
