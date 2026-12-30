@@ -90,7 +90,7 @@ const instagram = (browser, user) => feed(() => retry(() => withPage(browser, as
   const items = P.igEmbed(await page.content(), user);
   if (!items.length) throw new Error('Instagram 沒有回傳貼文');
   return { items };
-})));
+}), 2));
 
 const threads = (browser, user, type) => feed(() => retry(() => withPage(browser, async page => {
   const jsons = [];
@@ -115,7 +115,7 @@ let db = { items: [], feeds: {} };
 try { db = JSON.parse(await readFile(DATA, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
 const known = new Map(db.items.map(i => [i.id, i]));
 
-const browser = await chromium.launch();
+const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || undefined });
 try {
   const [yt, meta] = await Promise.all([
     Promise.all(accounts.map(a => youtube(a, known))),

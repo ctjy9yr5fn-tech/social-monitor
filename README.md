@@ -3,7 +3,7 @@
 監控名單上的帳號每天有沒有更新：YT 長影片／短影片／貼文、IG 貼文／短影片、Threads 發文／海巡回覆。
 
 - `accounts.json`：監控名單，增減帳號改這裡。
-- `.github/workflows/monitor.yml`：每 2 小時檢查一次，結果存到 `site/data.json`。排程只在預設分支（main）生效。
+- `.github/workflows/monitor.yml`：每 30 分鐘檢查一次，結果存到 `site/data.json`。排程只在預設分支（main）生效。
 - `site/`：網頁。repo 開啟 GitHub Pages（Settings → Pages → Source 選 GitHub Actions）後，每次檢查完自動發布。
 
 在自己電腦上執行：
