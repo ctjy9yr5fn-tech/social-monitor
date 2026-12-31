@@ -226,3 +226,23 @@ test('補查到更早內容時，涵蓋範圍往前延伸', () => {
   run(d, [it('2', start), it('1', start - 9 * D)], noon + H);
   assert.equal(d.feeds['a:th_post'].coverFrom, start - 9 * D);
 });
+test('需要注意：斷更、下滑、爆款，資料不夠不示警', async () => {
+  const { alerts, median, summary } = await import('../site/insight.js');
+  assert.deepEqual([median([]), median([3, 1, 2]), median([1, 2, 3, 100])], [null, 2, 3]);
+  const now = start + 12 * H, acc = { id: 'a', name: 'A' };
+  const feeds = Object.fromEntries(['yt_video', 'yt_short', 'yt_live', 'yt_post', 'ig'].map(f => ['a:' + f, { coverFrom: 0, lastOk: now, gaps: [] }]));
+  const mk = (ago, views, type = 'yt_short') => ({ a: 'a', type, t: start - ago * D + H, views, likes: 1, comments: 0 });
+  const kinds = items => alerts({ feeds, items }, [acc], now).map(x => x.kind);
+  const steady = Array.from({ length: 20 }, (_, k) => mk(k + 1, 100));
+  assert.deepEqual(kinds(steady), []);
+  assert.deepEqual(kinds([]), ['stop']);
+  assert.deepEqual(kinds(steady.slice(4)), ['stop']);
+  assert.deepEqual(kinds([...steady.slice(4), mk(1, 5, 'ig_post')]), ['stop']); // 有發別的，但短片停了
+  assert.deepEqual(kinds(steady.map((i, k) => ({ ...i, views: k < 8 ? 30 : 100 }))), ['drop']);
+  assert.deepEqual(kinds([mk(1, 900), ...steady]), ['hit']);
+  assert.deepEqual(kinds(steady.map(i => ({ ...i, views: 7 }))), ['low']);
+  const stale = { ...feeds, 'a:yt_short': { ...feeds['a:yt_short'], lastOk: now - 2 * D } };
+  assert.deepEqual(alerts({ feeds: stale, items: steady.slice(4) }, [acc], now), []);
+  const s = summary({ feeds, items: [...steady, mk(3, 5000)] }, acc, day - 1, 7);
+  assert.deepEqual([s.days, s.yt_short, s.yt_short_n, s.yt_live, s.yt_fans], [7, 100, 8, null, null]);
+});

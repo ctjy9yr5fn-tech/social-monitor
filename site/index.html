@@ -42,13 +42,36 @@ main.wrap{padding-top:10px;padding-bottom:40px}
 #warn{background:light-dark(#fdeeec,#43211e);color:var(--miss);padding:10px 14px;border-radius:8px;margin:0 0 14px;font-size:15px;font-weight:700}
 
 /* 共用：卡片、切換鈕 */
-:is(#today,#board,#fans,.sum,.cg,.kpi){background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+:is(#alerts,#compare,#today,#board,#fans,.sum,.cg,.kpi){background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg{display:flex;flex:none;gap:2px;background:var(--soft);border-radius:8px;padding:2px}
 .seg button{min-height:40px;padding:0 14px;border-radius:6px;font-size:15px;font-weight:700;color:var(--sub);white-space:nowrap}
 .seg [aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
 .bar-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line)}
 .bar-h :is(h2,h3){margin:0;font-size:18px;font-weight:700;line-height:1.35}.bar-h p{margin:0;font-size:14px;color:var(--sub)}
 .tag{display:inline-block;background:var(--c);color:var(--k);border-radius:4px;padding:0 6px;font-size:12px;line-height:19px;font-weight:700;margin-right:8px;vertical-align:1px}
+
+/* 提醒 */
+#alerts{display:grid;grid-template-columns:1fr 1fr;margin-bottom:14px}
+#alerts>div{padding:14px 18px}#alerts>div+div{border-left:1px solid var(--line)}
+#alerts h3{margin:0 0 4px;font-size:16px;font-weight:700}#alerts h3 span{color:var(--sub);margin-left:8px}#alerts p{margin:0;font-size:15px;color:var(--sub)}
+#alerts ul{list-style:none;margin:0;padding:0}#alerts li{display:grid;grid-template-columns:56px 1fr;gap:10px;align-items:start;padding:8px 0;font-size:15px}#alerts li+li{border-top:1px solid var(--line)}
+#alerts li>b{font-size:13px;line-height:24px;text-align:center;border-radius:5px;background:light-dark(#fdeeec,#3b2220);color:var(--miss)}
+#alerts .low{background:light-dark(#fdf3dc,#3a301a);color:light-dark(#7d5300,#f0c567)}#alerts .hit{background:light-dark(#e5f4ec,#1c3327);color:var(--up)}
+#alerts li button{font-weight:700;margin-right:8px;text-decoration:underline;text-decoration-color:var(--slot);text-underline-offset:4px}#alerts li small{color:var(--sub);font-size:13px;margin-right:8px}
+#alerts li a{display:block;color:var(--sub);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-underline-offset:3px}
+
+#alerts summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:14px;font-weight:700;color:var(--sub);border-top:1px solid var(--line)}#alerts [open] summary{display:none}#alerts details li:first-of-type{border-top:1px solid var(--line)}
+
+/* 全員比較 */
+body.compare #compare{display:block}
+.scroll{overflow-x:auto}#compare table{width:100%;min-width:860px;border-collapse:separate;border-spacing:0}
+#compare :is(th,td){text-align:right;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+#compare th:first-child{position:sticky;left:0;z-index:1;background:var(--card);text-align:left;padding-left:18px;font-size:14px;color:var(--sub);vertical-align:middle}
+#compare tr:first-child th{padding-top:4px;padding-bottom:4px}#compare tr:first-child button{min-height:48px;font-size:14px;font-weight:700;text-align:right;white-space:nowrap}#compare [aria-sort$=ending] small{color:var(--ink);font-weight:700}
+#compare small{display:block;font-size:13px;font-weight:400;color:var(--sub);white-space:nowrap}
+#compare tr+tr button{min-height:44px;text-align:left;font-size:16px;font-weight:700;color:var(--ink)}#compare tr+tr button:hover{text-decoration:underline;text-underline-offset:4px}
+#compare td b{display:block;font-size:17px;line-height:1.35}#compare .up{color:var(--up)}#compare .down{color:var(--miss)}
+#compare td i{display:block;height:3px;border-radius:2px;background:var(--slot);margin:4px 0 0 auto}#compare .on{background:var(--soft)}#compare .on i{background:var(--ink)}
 
 /* 今日進度與一週 */
 #today{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 40px;padding:16px 18px;margin-bottom:14px}
@@ -107,8 +130,8 @@ dialog::backdrop{background:#000a}dialog[open]{display:flex;flex-direction:colum
 .pt div{display:flex;justify-content:space-between;align-items:center;gap:14px}.pt h2{margin:0;font-size:22px;line-height:1.2;font-weight:700}
 .pt .seg{margin-right:auto}.pt .close{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;font-weight:700;font-size:15px}
 .pt nav{display:flex;gap:6px;overflow-x:auto;margin:12px -18px 0;padding:0 18px 4px}
-.pt nav button,#pick nav:first-child button{white-space:nowrap;flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;font-size:15px;font-weight:700;background:var(--card)}
-:is(.pt nav,#pick nav:first-child) [aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.pt nav button,#pick nav:not(.seg) button{white-space:nowrap;flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;font-size:15px;font-weight:700;background:var(--card)}
+:is(.pt nav,#pick nav:not(.seg)) [aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
 .pt p{margin:8px 0 0;font-size:15px;color:var(--sub)}
 #plist{overflow-y:auto;flex:1;padding:0 18px 18px}
 .pi{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,72px);gap:0 8px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
@@ -119,12 +142,12 @@ dialog::backdrop{background:#000a}dialog[open]{display:flex;flex-direction:colum
 .pn{color:var(--sub);font-size:14px;margin:12px 0 0}
 
 /* 數據曲線 */
-#pick,#curves{display:none}
-body.curve :is(#today,#board,#fans,footer){display:none}
+#pick,#curves,#compare{display:none}
+body.curve :is(#alerts,#today,#board,#fans,footer),body.compare :is(#today,#board,#fans,footer){display:none}
 body.curve #curves{display:grid;gap:14px}
 #pick .seg{background:var(--line)}
-body.curve #pick{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-bottom:14px}
-#pick nav:first-child{display:flex;flex-wrap:wrap;gap:6px}
+:is(body.curve,body.compare) #pick{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-bottom:14px}
+#pick nav:first-child:not(.seg){display:flex;flex-wrap:wrap;gap:6px}
 #curves .up{color:var(--up)}#curves .down{color:var(--miss)}#curves .wait{color:var(--sub);font-weight:400}#curves .same{color:var(--sub)}
 .kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 .kpi div{padding:16px 18px}.kpi div+div{border-left:1px solid var(--line)}
@@ -153,7 +176,9 @@ body.curve #pick{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1
 
 @media(max-width:640px){
 .wrap{padding:0 10px}body>header .wrap{padding-top:12px;padding-bottom:10px}h1{font-size:26px;flex:1 1 100%}.teams button{padding:0 12px;font-size:15px}
-.tools{margin-bottom:12px}#sub{font-size:13px}
+.tools{margin-bottom:12px}#sub{font-size:13px;padding:6px 0}
+#alerts{grid-template-columns:1fr}#alerts>div{padding:12px}#alerts>div+div{border-left:0;border-top:1px solid var(--line)}.views{gap:18px}.views button{font-size:15px}
+#compare :is(th,td){padding:8px 10px}#compare th:first-child{padding-left:12px;border-right:1px solid var(--line)}#compare tr+tr button{font-size:15px}
 #today{padding:14px 12px 10px}#today>div{max-width:none;flex:1 1 100%}#score{font-size:32px}.week{flex:1 1 100%;gap:2px}.week .arrow{flex-basis:26px}.bar{margin:0 6px 5px}
 .row{grid-template-columns:var(--w,52px) repeat(var(--n,9),minmax(0,1fr));padding:4px 6px}.head{padding-top:10px}.head svg{display:none}.head span{font-size:14px;margin:0 2px}.names span{font-size:13px}
 .face,.who strong::after{display:none}.who strong{font-size:15px}.cell i{min-width:30px;height:30px;padding:0 2px;font-size:15px}.cell .long{font-size:12px}.cell .live{font-size:10px;letter-spacing:0}
@@ -161,7 +186,7 @@ body.curve #pick{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1
 .fan{grid-template-columns:64px repeat(3,minmax(0,1fr));padding:8px 12px}.fan h4{font-size:15px}.fan.top,.fan small{font-size:13px}
 .pt{padding:12px}.pt div{flex-wrap:wrap;gap:10px}.pt h2{flex:1}.pt .seg{order:1;flex:1 1 100%}.pt .seg button{flex:1}.pt nav{margin:10px -12px 0;padding:0 12px 4px}
 .pi{grid-template-columns:minmax(0,1fr) repeat(3,46px);gap:0 4px}.pi a{font-size:15px}.pi>.num{font-size:14px}#plist{padding:0 12px 12px}
-#pick nav:first-child button{padding:0 13px}#pick .seg{flex:1 1 100%}#pick .seg button{flex:1}
+#pick nav:not(.seg) button{padding:0 13px}#pick .seg{flex:1 1 100%}#pick .seg button{flex:1}
 .kpi{grid-template-columns:1fr 1fr}.kpi div{padding:12px}.kpi div:nth-child(3){border-left:0}.kpi div:nth-child(n+3){border-top:1px solid var(--line)}.kpi b{font-size:28px}
 .sum th,.sum td{padding:8px 10px 8px 2px}.sum td b,.sum td span{display:block;min-width:0}.sum td b{font-size:17px}.sum td span{font-size:13px}.sum th button{padding:4px 2px 4px 10px;font-size:15px}.sum th small{display:block;margin:0;font-size:13px}.sum .tag{margin-right:5px;padding:0 4px}
 .cc{grid-template-columns:1fr}.cm{display:grid;grid-template-columns:100px minmax(0,1fr);gap:8px;align-items:center;padding:12px}.cm+.cm{border-left:0;border-top:1px solid var(--line)}
@@ -177,10 +202,12 @@ body.curve #pick{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1
 <main class="wrap">
 <div class="tools"><nav class="views" id="views" aria-label="選擇頁面"></nav><p id="sub">讀取資料中…</p></div>
 <p id="warn" hidden></p>
+<div id="pick"></div>
+<section id="alerts" aria-label="提醒"></section>
 <section id="today"><div><p id="label"></p><div id="score" class="num">–</div><div id="prog"><i></i></div></div>
 <nav class="week" id="week" aria-label="選擇日期"></nav></section>
-<div id="pick"></div>
 <section id="curves"></section>
+<section id="compare"></section>
 <div id="board"></div>
 <footer>
 <p><strong>怎麼看內容：</strong>點有數字的格子，會展開當天的發布時間、標題和數據，再點標題打開原文。點<strong>名字</strong>看那個人近 7、14 或 30 天的所有內容。</p>
@@ -196,6 +223,7 @@ body.curve #pick{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1
 <dialog id="person" aria-labelledby="pname"></dialog>
 <script type="module">
 import { simplify, zhHans } from './zh.js';
+import { drawAlerts, drawCompare } from './compare.js';
 import { drawCurves } from './curves.js';
 import { TYPES, cell, dayOf, dayStart, growth, liveGain, recent, LIST_DAYS } from './status.js';
 const $ = id => document.getElementById(id);
@@ -213,7 +241,7 @@ const tally = d => {
   for (const a of members) for (const ty of types) n[cell(data, a.id, ty, d).state]++;
   return n;
 };
-let data, day, team, members = [], types = TYPES, open = null, span = 7, view = 'board', who = null, curveDays = 7;
+let data, day, team, members = [], types = TYPES, open = null, span = 7, view = 'board', who = null, curveDays = 7, everyone = true;
 
 const fanAbout = f => f?.pts.at(-1)[1] >= 1000; // 滿 1000 訂閱後 YouTube 只給概數
 const ty_live = type => type.id === 'yt_live';
@@ -284,33 +312,35 @@ function drawWeek(today, total) {
 }
 
 // 分頁記在網址 # 後面，可以直接把某一隊的連結貼給別人
+const PAGE = { board: '', curve: '~' + encodeURIComponent('曲線'), compare: '~' + encodeURIComponent('比較') };
+const SOLO = new URLSearchParams(location.search).has('solo'); // 網址加 ?solo 只看這一隊
 function pickTeam() {
   const teams = [...new Set(data.accounts.map(a => a.team))];
   let want = '';
   try { want = decodeURIComponent(location.hash.slice(1)); } catch {}
   const cut = want.indexOf('~');
-  view = cut >= 0 ? 'curve' : 'board';
+  view = cut < 0 ? 'board' : want.slice(cut + 1) === '比較' ? 'compare' : 'curve';
   if (cut >= 0) want = want.slice(0, cut);
   team = teams.includes(want) ? want : teams[0];
   members = data.accounts.filter(a => a.team === team);
   types = TYPES.filter(t => t.group !== 'Threads' || members.some(m => m.threads));
   simplify(team === '狗哥K大'); // 這一隊整頁用簡體字
   document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff', 狗哥K大: 'gou' }[team] || '';
-  document.body.classList.toggle('curve', view === 'curve');
+  document.body.classList.add(view);
   if (!members.some(m => m.id === who)) who = members[0].id;
-  $('views').replaceChildren(...[['board', '每日打卡'], ['curve', '數據曲線']].map(([v, name]) => {
+  $('views').replaceChildren(...[['board', '每日打卡'], ['curve', '數據曲線'], ['compare', '全員比較']].map(([v, name]) => {
     const b = el('button', '', name);
     b.id = 'view-' + v;
     b.setAttribute('aria-pressed', v === view);
-    b.onclick = () => { location.hash = encodeURIComponent(team) + (v === 'curve' ? '~' + encodeURIComponent('曲線') : ''); };
+    b.onclick = () => { location.hash = encodeURIComponent(team) + PAGE[v]; };
     return b;
   }));
-  $('teams').hidden = new URLSearchParams(location.search).has('solo'); // 網址加 ?solo 只看這一隊
+  $('teams').hidden = SOLO;
   $('teams').replaceChildren(...teams.map(name => {
     const b = el('button', '', name);
     b.id = 'team-' + name;
     b.setAttribute('aria-pressed', name === team);
-    b.onclick = () => { location.hash = encodeURIComponent(name) + (view === 'curve' ? '~' + encodeURIComponent('曲線') : ''); };
+    b.onclick = () => { location.hash = encodeURIComponent(name) + PAGE[view]; };
     return b;
   }));
 }
@@ -408,11 +438,31 @@ function drawCurve() {
   drawCurves($('curves'), data, members.find(m => m.id === who), dayOf(Date.now()), curveDays);
   scrollTo(0, x);
 }
+function drawAll() {
+  const pick = $('pick'), scope = el('nav', 'seg'), range = el('nav', 'seg');
+  scope.setAttribute('aria-label', '選擇範圍');
+  range.setAttribute('aria-label', '選擇期間');
+  const add = (box, id, name, on, go) => {
+    const b = el('button', '', name);
+    b.id = id;
+    b.setAttribute('aria-pressed', on);
+    b.onclick = () => { go(); drawAll(); $(id).focus({ preventScroll: true }); };
+    box.append(b);
+  };
+  const all = everyone && !SOLO; // 專用網址只給看自己那一隊
+  add(scope, 'sc-all', '所有人', all, () => { everyone = true; });
+  add(scope, 'sc-team', '只看這一隊', !all, () => { everyone = false; });
+  for (const n of [7, 14]) add(range, 'cr-' + n, `最近 ${n} 天`, n === curveDays, () => { curveDays = n; });
+  pick.replaceChildren(...(SOLO ? [] : [scope]), range);
+  const list = all ? data.accounts : members;
+  drawAlerts($('alerts'), data, list, data.updatedAt, openPerson);
+  drawCompare($('compare'), data, list, dayOf(Date.now()) - 1, curveDays, openPerson);
+}
 let width = innerWidth;
 addEventListener('resize', () => { if (data && view === 'curve' && innerWidth !== width) { width = innerWidth; drawCurve(); } });
 
 function drawFans() {
-  const cols = [['yt', 'YouTube', 'YT 訂閱'], ['ig', 'Instagram', 'IG 粉絲'], ['th', 'Threads', 'Threads 粉絲'], ['tg', 'Telegram', 'Telegram 訂閱']]
+  const cols = [['yt', 'YouTube', 'YT 訂閱'], ['ig', 'Instagram', 'IG 粉絲（較慢）'], ['th', 'Threads', 'Threads 粉絲'], ['tg', 'Telegram', 'Telegram 訂閱']]
     .filter(([p]) => p === 'th' ? members.some(m => m.threads) : p !== 'tg' || members.some(m => m.telegram));
   const top = el('div', 'fan top'), rows = [], days = [];
   top.append(el('div'), ...cols.map(([, , name]) => el('span', '', name)));
@@ -448,6 +498,8 @@ function drawFans() {
 function draw() {
   $('sub').textContent = `最後檢查 ${fmt(data.updatedAt, { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}`;
   if (view === 'curve') { drawCurve(); return; }
+  if (view === 'compare') { drawAll(); return; }
+  drawAlerts($('alerts'), data, members, data.updatedAt, openPerson);
   const today = dayOf(Date.now()), total = members.length * types.length, sum = tally(day);
   drawWeek(today, total);
   drawFans();
