@@ -45,9 +45,10 @@ export function alerts(data, members, now) {
     const fresh = t => now - (data.feeds[`${acc.id}:${typeOf(t).feed}`]?.lastOk ?? 0) < DAY;
     const idle = list => today - 1 - Math.max(...list.map(i => dayOf(i.t))); // 已經空了幾個完整的日子
     const all = CONTENT.filter(t => has(acc, typeOf(t))).every(fresh);
+    if (!acc.youtube && !acc.instagram) continue;
     if (all && !mine.length) { add(acc, 'stop', 0, '還沒有發布過任何內容'); continue; }
     const quiet = all && idle(mine) >= 2;
-    if (quiet) add(acc, 'stop', 100 + idle(mine), `${acc.youtube ? 'YT 和 IG' : 'IG'} 已經 ${idle(mine)} 天沒有新內容`);
+    if (quiet) add(acc, 'stop', 100 + idle(mine), `${[acc.youtube && 'YT', acc.instagram && 'IG'].filter(Boolean).join(' 和 ')} 已經 ${idle(mine)} 天沒有新內容`);
 
     const hits = [];
     for (const t of WATCHED) {

@@ -229,7 +229,7 @@ test('補查到更早內容時，涵蓋範圍往前延伸', () => {
 test('需要注意：斷更、下滑、爆款，資料不夠不示警', async () => {
   const { alerts, median, summary } = await import('../site/insight.js');
   assert.deepEqual([median([]), median([3, 1, 2]), median([1, 2, 3, 100])], [null, 2, 3]);
-  const now = start + 12 * H, acc = { id: 'a', name: 'A', youtube: 'x' };
+  const now = start + 12 * H, acc = { id: 'a', name: 'A', youtube: 'x', instagram: 'x' };
   const feeds = Object.fromEntries(['yt_video', 'yt_short', 'yt_live', 'yt_post', 'ig'].map(f => ['a:' + f, { coverFrom: 0, lastOk: now, gaps: [] }]));
   const mk = (ago, views, type = 'yt_short') => ({ a: 'a', type, t: start - ago * D + H, views, likes: 1, comments: 0 });
   const kinds = items => alerts({ feeds, items }, [acc], now).map(x => x.kind);
@@ -263,7 +263,7 @@ test('24 小時觀看：滿 24 小時第一次讀到的數字，之後不再改�
 
 test('沒有 YouTube 的人：不算 YT 項目，仍能判斷 IG 斷更', async () => {
   const { alerts, summary } = await import('../site/insight.js'), { has } = await import('../site/status.js');
-  const acc = { id: 'a', name: 'A', threads: 'a' }, now = start + 12 * H;
+  const acc = { id: 'a', name: 'A', instagram: 'a', threads: 'a' }, now = start + 12 * H;
   assert.deepEqual(TYPES.filter(t => has(acc, t)).map(t => t.group).filter((g, i, l) => l.indexOf(g) === i), ['Instagram', 'Threads']);
   const d = { feeds: { 'a:ig': { coverFrom: 0, lastOk: now, gaps: [] } }, items: [{ a: 'a', type: 'ig_post', t: start - 5 * D }] };
   assert.deepEqual(alerts(d, [acc], now).map(x => x.text), ['IG 已經 4 天沒有新內容']);
@@ -275,4 +275,11 @@ test('短暫讀取失敗沿用上次結果，超過 2 小時才算無法判斷',
   const at = h => ({ items: [], feeds: { 'a:ig': { coverFrom: 0, gaps: [], lastOk: ok, lastTry: ok + h * H, error: '限流' }, 'a:ig_story': { spans: [[start - D, ok, false]], lastOk: ok, lastTry: ok + h * H, error: '限流' } } });
   assert.deepEqual([cell(at(.5), 'a', v, day).state, cell(at(.5), 'a', s, day).state], ['wait', 'wait']);
   assert.deepEqual([cell(at(3), 'a', v, day).state, cell(at(3), 'a', s, day).state], ['unknown', 'unknown']);
+});
+
+test('只有 YouTube 的人：不需要 IG 資料也能判斷斷更', async () => {
+  const { alerts } = await import('../site/insight.js');
+  const acc = { id: 'a', name: 'A', youtube: 'x' }, now = start + 12 * H;
+  const feeds = Object.fromEntries(['yt_video', 'yt_short', 'yt_live', 'yt_post'].map(f => ['a:' + f, { coverFrom: 0, lastOk: now, gaps: [] }]));
+  assert.deepEqual(alerts({ feeds, items: [{ a: 'a', type: 'yt_video', t: start - 5 * D }] }, [acc], now).map(x => x.text), ['YT 已經 4 天沒有新內容']);
 });

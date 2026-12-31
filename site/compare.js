@@ -42,8 +42,11 @@ export function drawCompare(box, data, members, last, span, day1, open) {
     ['rate', '互動率', '讚＋留言', { text: s => (s.rate == null ? '–' : s.rate.toFixed(1) + '%'), note: () => '\u00a0' }],
     ['yt_fans', 'YT 訂閱', '增減', fans('yt')], ['ig_fans', 'IG 粉絲', '增減（較慢）', fans('ig')],
   ];
+  // 沒有人用 IG 時，不顯示 IG 欄位
+  if (!members.some(m => m.instagram)) COLS.splice(0, COLS.length, ...COLS.filter(c => !c[0].startsWith('ig_')));
   // 切換累積／24 小時時，沿用同一欄的排序
   if (!COLS.some(c => c[0] === by)) by = by.endsWith('_24') ? by.slice(0, -3) : by + '_24';
+  if (!COLS.some(c => c[0] === by)) by = 'days';
   const redraw = id => { const x = box.querySelector('.scroll').scrollLeft; drawCompare(box, data, members, last, span, day1, open); box.querySelector('.scroll').scrollLeft = x; document.getElementById(id).focus({ preventScroll: true }); };
   const rows = members.map(m => summary(data, m, last, span));
   const val = s => s[by] ?? null;

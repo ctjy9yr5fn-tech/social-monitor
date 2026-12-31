@@ -177,9 +177,9 @@ try {
     (async () => { // IG / Threads 依帳號逐一跑，避免太密集被擋
       const out = [];
       for (const a of accounts) {
-        const [ig, post, reply] = await Promise.all([instagram(browser, a.instagram), ...(a.threads ? [threads(browser, a.threads, 'th_post'), threads(browser, a.threads, 'th_reply')] : [])]);
+        const [ig, post, reply] = await Promise.all([a.instagram ? instagram(browser, a.instagram) : null, ...(a.threads ? [threads(browser, a.threads, 'th_post'), threads(browser, a.threads, 'th_reply')] : [])]);
         const tg = a.telegram ? await telegram(a.telegram) : null;
-        out.push({ tg, feeds: { ig, ...(a.threads && { th_post: post, th_reply: reply }) } });
+        out.push({ tg, feeds: { ...(ig && { ig }), ...(a.threads && { th_post: post, th_reply: reply }) } });
       }
       return out;
     })(),
@@ -187,10 +187,10 @@ try {
   accounts.forEach((a, i) => {
     const { fans: subs, ...tabs } = yt[i];
     const { tg, feeds: social } = meta[i];
-    const fans = { yt: subs, ig: social.ig.fans, ...(a.threads && { th: social.th_post.fans ?? social.th_reply.fans }), ...(a.telegram && { tg }) };
+    const fans = { yt: subs, ig: social.ig?.fans, ...(a.threads && { th: social.th_post.fans ?? social.th_reply.fans }), ...(a.telegram && { tg }) };
     for (const [p, n] of Object.entries(fans)) mergeFans(db, `${a.id}:${p}`, n, now);
-    console.log(`${a.name} 粉絲：${a.youtube ? `YT ${fans.yt ?? '✗'} ` : ''}IG ${fans.ig ?? '✗'}${a.threads ? ` Threads ${fans.th ?? '✗'}` : ''}${a.telegram ? ` Telegram ${fans.tg ?? '✗'}` : ''}`);
-    for (const it of social.ig.items ?? []) { if (it.img) images.set(it.id, it.img); delete it.img; }
+    console.log(`${a.name} 粉絲：${a.youtube ? `YT ${fans.yt ?? '✗'} ` : ''}${a.instagram ? `IG ${fans.ig ?? '✗'}` : ''}${a.threads ? ` Threads ${fans.th ?? '✗'}` : ''}${a.telegram ? ` Telegram ${fans.tg ?? '✗'}` : ''}`);
+    for (const it of social.ig?.items ?? []) { if (it.img) images.set(it.id, it.img); delete it.img; }
     for (const [name, result] of Object.entries({ ...tabs, ...social })) {
       mergeFeed(db, `${a.id}:${name}`, a.id, result, now);
       if (name === 'ig') mergeStory(db, `${a.id}:ig_story`, result, now);

@@ -21,8 +21,10 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #1d
 .wrap{max-width:1080px;margin:auto;padding:0 20px}
 body.ice{--sun:#122f6e;--on:#e6f5ff}
 body.fluff{--sun:#ffb1c4}
+body.laoma{--sun:#56306b;--on:#fbf3ff;--w:92px;--fn:110px}
+body.noig footer span:is(:nth-of-type(2),:nth-of-type(3)){display:none}
 body.snipe{--sun:#4a5527;--on:#f7f6e8;--w:58px}
-body.gou{--sun:#0f6f63;--on:#f1fbf7;--n:7;--w:62px;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+body.gou{--sun:#0f6f63;--on:#f1fbf7;--w:62px;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
 body.gou .num{font-family:"IBM Plex Sans","Noto Sans SC",sans-serif}
 .YouTube{--c:var(--yt);--k:#fff}.Instagram{--c:var(--ig);--k:#fff}.Telegram{--c:#1c7db0;--k:#fff}.Threads{--c:var(--th);--k:var(--thk)}
 
@@ -120,7 +122,7 @@ footer p{flex:1 1 100%;margin:0}footer span{display:flex;align-items:center;gap:
 footer .cell{height:auto}footer .cell i{min-width:26px;height:20px;padding:0 4px;font-size:12px;border-radius:5px}
 
 /* 粉絲增長 */
-.fan{display:grid;grid-template-columns:168px repeat(3,minmax(0,1fr));align-items:center;padding:9px 18px;border-top:1px solid var(--line);text-align:right}
+.fan{display:grid;grid-template-columns:168px repeat(var(--f,3),minmax(0,1fr));align-items:center;padding:9px 18px;border-top:1px solid var(--line);text-align:right}
 .fan h4{margin:0;font-size:16px;font-weight:700;text-align:left}
 .fan.top{border:0;padding-bottom:6px;font-size:14px;color:var(--sub)}
 .fan b{display:block;font-size:19px;line-height:1.3;color:var(--up)}.fan small{color:var(--sub);font-size:14px}.fan .same{font-size:16px;color:var(--sub);font-weight:500}.fan .down{color:var(--miss)}
@@ -193,7 +195,7 @@ body.curve #curves{display:grid;gap:14px}
 .row{grid-template-columns:var(--w,52px) repeat(var(--n,9),minmax(0,1fr));padding:4px 6px}.head{padding-top:10px}.head svg{display:none}.head span{font-size:14px;margin:0 2px}.names span{font-size:13px}
 .face,.who strong::after{display:none}.who strong{font-size:15px}.cell i{min-width:30px;height:30px;padding:0 2px;font-size:15px}.cell .long{font-size:12px}.cell .live{font-size:10px;letter-spacing:0}
 .bar-h{padding:10px 12px}.bar-h :is(h2,h3){font-size:17px}.bar-h p{font-size:13px}
-.fan{grid-template-columns:64px repeat(3,minmax(0,1fr));padding:8px 12px}.fan h4{font-size:15px}.fan.top,.fan small{font-size:13px}
+.fan{grid-template-columns:var(--fn,64px) repeat(var(--f,3),minmax(0,1fr));padding:8px 12px}.fan h4{font-size:15px}.fan.top,.fan small{font-size:13px}
 dialog{width:100vw;height:100dvh;max-height:100dvh;border:0;border-radius:0}
 .pt{padding:8px 12px}.po .seg{flex:1 1 100%}.po .seg button{flex:1;padding:0 4px}.chips{margin:8px -12px 0;padding:0 12px 2px}.chips button{padding:0 12px}
 #plist{padding:0 12px 20px}.ps,#plist h3{margin:0 -12px}.ps div{padding:0 12px}.ps b{font-size:20px}#plist h3{padding:10px 12px 4px}
@@ -337,9 +339,11 @@ function pickTeam() {
   if (cut >= 0) want = want.slice(0, cut);
   team = teams.includes(want) ? want : teams[0];
   members = data.accounts.filter(a => a.team === team);
-  types = TYPES.filter(t => t.group !== 'Threads' || members.some(m => m.threads));
+  types = TYPES.filter(t => members.some(m => has(m, t)));
+  document.body.style.setProperty('--n', types.length);
   simplify(team === '狗哥K大'); // 這一隊整頁用簡體字
-  document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff', 狗哥K大: 'gou', 狙擊戰隊: 'snipe' }[team] || '';
+  document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff', 狗哥K大: 'gou', 狙擊戰隊: 'snipe', 鍾神老馬: 'laoma' }[team] || '';
+  document.body.classList.toggle('noig', !members.some(m => m.instagram));
   document.body.classList.add(view);
   if (!members.some(m => m.id === who)) who = members[0].id;
   $('views').replaceChildren(...[['board', '每日打卡'], ['curve', '數據曲線'], ['compare', '全員比較']].map(([v, name]) => {
@@ -415,7 +419,8 @@ addEventListener('resize', () => { if (data && view === 'curve' && innerWidth !=
 
 function drawFans() {
   const cols = [['yt', 'YouTube', 'YT 訂閱'], ['ig', 'Instagram', 'IG 粉絲'], ['th', 'Threads', 'Threads 粉絲'], ['tg', 'Telegram', 'Telegram 訂閱']]
-    .filter(([p]) => p === 'th' ? members.some(m => m.threads) : p !== 'tg' || members.some(m => m.telegram));
+    .filter(([p]) => members.some(m => m[{ yt: 'youtube', ig: 'instagram', th: 'threads', tg: 'telegram' }[p]]));
+  $('fans').style.setProperty('--f', cols.length);
   const top = el('div', 'fan top'), rows = [], days = [];
   top.append(el('div'), ...cols.map(([, , name]) => el('span', '', name)));
   for (const acc of members) {
@@ -434,7 +439,7 @@ function drawFans() {
   const note = !days.length ? '這天還沒開始記錄' : least < 1 / 24 ? '剛開始記錄' : least < span - 0.1 ? `目前累積 ${least < 1 ? Math.floor(least * 24) + ' 小時' : Math.floor(least) + ' 天'}` : '';
   const words = el('div'), pick = el('nav', 'seg');
   words.append(el('h3', '', `${span} 天粉絲增長`));
-  words.append(el('p', '', `${note ? note + '，' : ''}IG 公開的數字更新較慢`));
+  words.append(el('p', '', [note, cols.some(c => c[0] === 'ig') && 'IG 公開的數字更新較慢'].filter(Boolean).join('，')));
   pick.setAttribute('aria-label', '選擇期間');
   for (const n of [7, 30]) {
     const b = el('button', '', `${n} 天`);
