@@ -462,7 +462,7 @@ let width = innerWidth;
 addEventListener('resize', () => { if (data && view === 'curve' && innerWidth !== width) { width = innerWidth; drawCurve(); } });
 
 function drawFans() {
-  const cols = [['yt', 'YouTube', 'YT 訂閱'], ['ig', 'Instagram', 'IG 粉絲（較慢）'], ['th', 'Threads', 'Threads 粉絲'], ['tg', 'Telegram', 'Telegram 訂閱']]
+  const cols = [['yt', 'YouTube', 'YT 訂閱'], ['ig', 'Instagram', 'IG 粉絲'], ['th', 'Threads', 'Threads 粉絲'], ['tg', 'Telegram', 'Telegram 訂閱']]
     .filter(([p]) => p === 'th' ? members.some(m => m.threads) : p !== 'tg' || members.some(m => m.telegram));
   const top = el('div', 'fan top'), rows = [], days = [];
   top.append(el('div'), ...cols.map(([, , name]) => el('span', '', name)));
@@ -482,7 +482,7 @@ function drawFans() {
   const note = !days.length ? '這天還沒開始記錄' : least < 1 / 24 ? '剛開始記錄' : least < span - 0.1 ? `目前累積 ${least < 1 ? Math.floor(least * 24) + ' 小時' : Math.floor(least) + ' 天'}` : '';
   const words = el('div'), pick = el('nav', 'seg');
   words.append(el('h3', '', `${span} 天粉絲增長`));
-  if (note) words.append(el('p', '', note));
+  words.append(el('p', '', `${note ? note + '，' : ''}IG 公開的數字更新較慢`));
   pick.setAttribute('aria-label', '選擇期間');
   for (const n of [7, 30]) {
     const b = el('button', '', `${n} 天`);
