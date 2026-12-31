@@ -18,6 +18,8 @@ export const dayOf = t => Math.floor((t + TPE) / DAY); // 台北日序號
 export const dayStart = d => d * DAY - TPE;
 
 // 限動存活 24 小時：某刻 T 看得到，代表 T 之前 24 小時內發過；看不到就代表那段時間沒有
+// 平台偶爾整輪擋掉檢查：2 小時內成功讀過就沿用上次結果，不馬上變成「無法判斷」
+const broken = f => !!f.error && (f.lastTry ?? Infinity) - (f.lastOk ?? 0) > 2 * 36e5;
 const SLOP = 10 * 6e4, NEAR = 90 * 6e4;
 function storyCell(f, day) {
   const from = dayStart(day), to = from + DAY;
@@ -33,7 +35,7 @@ function storyCell(f, day) {
   const last = f.spans.at(-1);
   if (f.lastOk >= from && f.lastOk < to) {
     if (last[2]) return { state: 'maybe', items: [], why: '目前看得到限動，但可能是昨天發的。限動會保留 24 小時，午夜後就能確定今天有沒有發。' };
-    if (!f.error) return { state: 'wait', items: [] };
+    if (!broken(f)) return { state: 'wait', items: [] };
   }
   return { state: 'unknown', items: [], why: f.error || '這段時間沒有監控紀錄' };
 }
@@ -55,7 +57,7 @@ export function cell(data, account, type, day) {
   if (!f || f.lastOk == null) return { state: 'unknown', items, why: f?.error || '還沒檢查過' };
   if (partial) return { state: 'unknown', items, why: '這段時間沒有監控紀錄' };
   if (lastOk >= to) return { state: 'no', items };
-  if (f.error) return { state: 'unknown', items, why: f.error };
+  if (broken(f)) return { state: 'unknown', items, why: f.error };
   if (lastOk < from) return { state: 'unknown', items, why: '這天還沒檢查' };
   return { state: 'wait', items };
 }

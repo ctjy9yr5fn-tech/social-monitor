@@ -269,3 +269,10 @@ test('沒有 YouTube 的人：不算 YT 項目，仍能判斷 IG 斷更', async 
   assert.deepEqual(alerts(d, [acc], now).map(x => x.text), ['IG 已經 4 天沒有新內容']);
   assert.equal(summary(d, acc, day - 1, 7).days, null);
 });
+
+test('短暫讀取失敗沿用上次結果，超過 2 小時才算無法判斷', () => {
+  const v = TYPES.find(t => t.id === 'ig_post'), s = TYPES.find(t => t.id === 'ig_story'), ok = start + 10 * H;
+  const at = h => ({ items: [], feeds: { 'a:ig': { coverFrom: 0, gaps: [], lastOk: ok, lastTry: ok + h * H, error: '限流' }, 'a:ig_story': { spans: [[start - D, ok, false]], lastOk: ok, lastTry: ok + h * H, error: '限流' } } });
+  assert.deepEqual([cell(at(.5), 'a', v, day).state, cell(at(.5), 'a', s, day).state], ['wait', 'wait']);
+  assert.deepEqual([cell(at(3), 'a', v, day).state, cell(at(3), 'a', s, day).state], ['unknown', 'unknown']);
+});
