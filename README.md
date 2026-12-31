@@ -33,3 +33,4 @@ npm run serve   # 開 http://localhost:8080
 - 近期作品視窗（`site/person.js`）：YT 縮圖由瀏覽器直接向 i.ytimg.com 讀取；「平常的 N 倍」以本人近 30 天同類型至少 5 則的中位數計算。
 - IG 縮圖（`src/thumbs.js`）：檢查時把封面縮成 224×224 存在 `site/thumbs/`，每則抓一次，30 天後清掉。
 - 名單可以省略 `youtube` 或 `threads`，該平台顯示「–」且不列入計算。
+- YouTube 標題：頻道頁以英文讀取會拿到翻譯標題，沒有中文字的影片會用 oEmbed 查一次原始標題（`titleOk`）。

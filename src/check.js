@@ -252,6 +252,19 @@ await Promise.all(due.map(async i => {
 }));
 console.log(`影片互動數：更新 ${due.length - failed}，失敗 ${failed}`);
 
+// 頻道頁用英文介面讀取，有翻譯標題的影片會拿到英文版；沒有中文字的再查一次原始標題（每支只查一次）
+const translated = db.items.filter(i => /^yt_(video|short|live)$/.test(i.type) && !i.titleOk && !/[\u4e00-\u9fff]/.test(i.title)).slice(0, 300);
+let fixed = 0;
+await Promise.all(translated.map(i => limit(async () => {
+  try {
+    const r = await fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent('https://www.youtube.com/watch?v=' + i.id)}`, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) });
+    if (r.status === 429 || r.status >= 500) return; // 下一輪再查
+    if (r.ok) { const { title } = await r.json(); if (title && title !== i.title) { i.title = title; fixed++; } }
+    i.titleOk = 1;
+  } catch {}
+})));
+if (translated.length) console.log(`原始標題：查 ${translated.length}，改回 ${fixed}`);
+
 prune(db, now);
 const feeds = Object.fromEntries(Object.entries(db.feeds).filter(([k]) => accounts.some(a => k.startsWith(a.id + ':'))));
 const fans = Object.fromEntries(Object.entries(db.fans ?? {}).filter(([k]) => accounts.some(a => k.startsWith(a.id + ':'))));
