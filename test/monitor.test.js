@@ -42,7 +42,7 @@ test('抓取失敗不會顯示成沒更新', () => {
   mergeFeed(d, 'a:th_post', 'a', { error: 'x' }, noon);
   assert.equal(cell(d, 'a', type, day).state, 'unknown');
   run(d, [it('0', start - 2 * D)], noon);
-  mergeFeed(d, 'a:th_post', 'a', { error: 'x' }, noon + H);
+  mergeFeed(d, 'a:th_post', 'a', { error: 'x' }, noon + 3 * H);
   assert.equal(cell(d, 'a', type, day).state, 'unknown');
 });
 
