@@ -37,6 +37,10 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           if gh api "repos/$GITHUB_REPOSITORY/pages" >/dev/null 2>&1; then echo enabled=true >> "$GITHUB_OUTPUT"; else echo enabled=false >> "$GITHUB_OUTPUT"; fi
+      # 程式檔加上版本號，改版後瀏覽器才不會新頁面配到暫存的舊檔
+      - run: |
+          v=$(cat site/*.js | sha1sum | cut -c1-8)
+          sed -i -E "s#(from '\./[a-z]+\.js)'#\1?v=$v'#" site/index.html site/*.js
       - if: steps.pages.outputs.enabled == 'true' && github.ref_name == github.event.repository.default_branch
         uses: actions/upload-pages-artifact@v3
         with: { path: site }

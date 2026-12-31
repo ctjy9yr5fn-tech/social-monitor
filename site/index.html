@@ -358,7 +358,7 @@ const COLS = [['t', '最新'], ['views', '觀看'], ['likes', '讚'], ['comments
 let person = null;
 // 發布滿 24 小時的觀看數；還沒滿就寫還差多久
 const first24 = i => {
-  if (i.v24) return `24 小時觀看 ${i.v24[0].toLocaleString()}`;
+  if (i.v24) return `24 小時觀看 ${i.v24[0].toLocaleString()}${i.views > i.v24[0] ? `，之後 +${(i.views - i.v24[0]).toLocaleString()}` : ''}`;
   const left = 24 - (Date.now() - i.t) / 36e5;
   return left > 0 && WATCHED.includes(i.type) && !i.approx ? `還差 ${Math.ceil(left)} 小時滿一天` : '';
 };
