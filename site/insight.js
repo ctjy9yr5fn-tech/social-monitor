@@ -21,6 +21,9 @@ export function summary(data, acc, last, span) {
     const views = items.filter(i => i.type === t && i.views != null).map(i => i.views);
     out[t] = median(views);
     out[t + '_n'] = items.filter(i => i.type === t).length;
+    const day1 = items.filter(i => i.type === t && i.v24).map(i => i.v24[0]);
+    out[t + '_24'] = median(day1);
+    out[t + '_24_n'] = day1.length;
   }
   const full = items.filter(i => i.views > 0 && i.likes != null && WATCHED.includes(i.type));
   const views = full.reduce((n, i) => n + i.views, 0);
@@ -57,8 +60,11 @@ export function alerts(data, members, now) {
       }
       const seen = list.filter(i => i.views != null), between = (a, b) => seen.filter(i => dayOf(i.t) >= today - a && dayOf(i.t) <= today - b).map(i => i.views);
       // 一般觀看下滑：前 2～8 天和再往前 14 天比。最近兩天還在累積，不列入
-      const recent = between(8, 2), before = between(22, 9), a = median(recent), b = median(before);
-      if (recent.length >= 3 && before.length >= 3 && b >= 50 && a <= b / 2) add(acc, 'drop', 50 + (1 - a / b) * 40, `${name}一般觀看從 ${b.toLocaleString()} 降到 ${a.toLocaleString()}`);
+      // 兩邊都有夠多「24 小時觀看」時改用它比，新舊內容的累積時間才一樣
+      const day1 = (x, y) => list.filter(i => i.v24 && dayOf(i.t) >= today - x && dayOf(i.t) <= today - y).map(i => i.v24[0]);
+      const fair = day1(8, 2).length >= 3 && day1(22, 9).length >= 3, pick = fair ? day1 : between;
+      const recent = pick(8, 2), before = pick(22, 9), a = median(recent), b = median(before);
+      if (recent.length >= 3 && before.length >= 3 && b >= 50 && a <= b / 2) add(acc, 'drop', 50 + (1 - a / b) * 40, `${name}${fair ? ' 24 小時' : '一般'}觀看從 ${b.toLocaleString()} 降到 ${a.toLocaleString()}`);
       // 發得不少但幾乎沒人看：前 2～15 天
       const two = between(15, 2);
       if (two.length >= 5 && median(two) <= 20) add(acc, 'low', 40 - median(two), `${name}近兩週 ${two.length} 則，一般只有 ${median(two)} 次觀看`);

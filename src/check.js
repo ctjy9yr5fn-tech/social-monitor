@@ -1,7 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import * as P from './parse.js';
-import { mergeFeed, mergeStory, mergeFans, prune } from './store.js';
+import { mergeFeed, mergeStory, mergeFans, prune, mark24, wants24 } from './store.js';
 
 const root = new URL('../', import.meta.url);
 const DATA = new URL('site/data.json', root);
@@ -196,7 +196,9 @@ try {
   });
 
   // IG 短影片的觀看數要逐支查。IG 查太快會限流，所以放在最後、慢慢查，一被限流就停，下一輪再補
-  const reels = db.items.filter(isDue(/^ig_reel$/, 4 * 864e5, 12 * 864e5)).sort(oldest).slice(0, 8);
+  // 剛滿 24 小時的排最前面，才記得到「24 小時觀看」
+  const first = i => i.type === 'ig_reel' && wants24(i, now), reelDue = isDue(/^ig_reel$/, 4 * 864e5, 12 * 864e5);
+  const reels = db.items.filter(i => first(i) || reelDue(i)).sort((a, b) => first(b) - first(a) || oldest(a, b)).slice(0, 8);
   let ok = 0, stop = '';
   for (const i of reels) {
     try {
@@ -204,6 +206,7 @@ try {
         await open(page, `https://www.instagram.com/reel/${i.id}/embed/`);
         const stats = P.igReel(await page.content(), i.id);
         for (const [k, v] of Object.entries(stats)) if (v != null) i[k] = v;
+        if (stats.views != null) mark24(i, now);
         i.statsAt = now;
         ok++;
       });

@@ -7,6 +7,14 @@ export function reach(times) {
   return rest.length ? Math.min(...rest) : null;
 }
 
+// 發布滿 24 小時的觀看數：取滿 24 小時後第一次讀到的數字，超過 27 小時才讀到就不記，才能公平比較
+// 直播的開播時間若是推算的（rough），誤差約 1 小時，仍然採用
+const H = 36e5;
+export const wants24 = (i, now) => !i.v24 && !i.approx && !i.live && now - i.t >= 24 * H && now - i.t <= 27 * H;
+export function mark24(i, now) {
+  if (wants24(i, now) && Number.isInteger(i.views)) i.v24 = [i.views, Math.round((now - i.t) / H * 10) / 10];
+}
+
 export function mergeFeed(db, key, account, result, now) {
   const feed = db.feeds[key] ??= { lastOk: null, coverFrom: null, gaps: [] };
   feed.lastTry = now;
@@ -23,12 +31,14 @@ export function mergeFeed(db, key, account, result, now) {
         if (it.live) { old.live = it.live; if (old.rough && !it.rough) { old.t = it.t; delete old.rough; } }
         else if (old.dur == null) { old.dur = it.dur; delete old.live; delete old.watching; }
       } else if (old.approx && !it.approx) { old.t = it.t; delete old.approx; }
+      if (it.views != null) mark24(old, now);
       times.push(old.t);
       continue;
     }
     const item = { a: account, ...it };
     if (!item.approx) delete item.approx;
     if (!item.rough) delete item.rough;
+    if (it.views != null) mark24(item, now);
     times.push(item.t);
     db.items.push(item);
   }

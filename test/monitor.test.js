@@ -246,3 +246,17 @@ test('需要注意：斷更、下滑、爆款，資料不夠不示警', async ()
   const s = summary({ feeds, items: [...steady, mk(3, 5000)] }, acc, day - 1, 7);
   assert.deepEqual([s.days, s.yt_short, s.yt_short_n, s.yt_live, s.yt_fans], [7, 100, 8, null, null]);
 });
+test('24 小時觀看：滿 24 小時第一次讀到的數字，之後不再改，太晚讀到不記', async () => {
+  const { mergeFeed: merge } = await import('../src/store.js');
+  const d = { items: [], feeds: {} }, t = 1e12, item = views => ({ items: [{ id: 'v', type: 'yt_video', t, views }] });
+  merge(d, 'a:yt_video', 'a', item(10), t + 23 * H);
+  assert.equal(d.items[0].v24, undefined);
+  merge(d, 'a:yt_video', 'a', { error: '失敗' }, t + 24.2 * H); // 沒讀到就不能拿舊數字頂替
+  assert.equal(d.items[0].v24, undefined);
+  merge(d, 'a:yt_video', 'a', item(50), t + 24.5 * H);
+  merge(d, 'a:yt_video', 'a', item(90), t + 25 * H);
+  assert.deepEqual(d.items[0].v24, [50, 24.5]);
+  const late = { items: [], feeds: {} };
+  merge(late, 'a:yt_video', 'a', item(99), t + 30 * H);
+  assert.equal(late.items[0].v24, undefined);
+});

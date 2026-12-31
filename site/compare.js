@@ -31,17 +31,20 @@ export function drawAlerts(box, data, members, now, open) {
 }
 
 const views = t => ({ text: s => (s[t] == null ? '–' : big(s[t])), note: s => `${s[t + '_n']} 則` });
+const TYPES4 = ['yt_video', 'yt_short', 'yt_live', 'ig_reel'];
 const fans = p => ({ text: s => (s[p + '_fans'] == null ? '–' : s[p + '_fans'] ? (s[p + '_fans'] > 0 ? '+' : '−') + Math.abs(s[p + '_fans']).toLocaleString() : '持平'), note: s => (s[p + '_now'] == null ? '沒有紀錄' : `共 ${p === 'yt' && s.yt_now >= 1000 ? '約 ' : ''}${big(s[p + '_now'])} 人`), tone: s => (s[p + '_fans'] > 0 ? 'up' : s[p + '_fans'] < 0 ? 'down' : '') });
 let by = 'days', desc = true;
 
-export function drawCompare(box, data, members, last, span, open) {
+export function drawCompare(box, data, members, last, span, day1, open) {
   const COLS = [
     ['days', 'YT 發布', '天數', { text: s => String(s.days), note: () => `共 ${span} 天` }],
-    ...['yt_video', 'yt_short', 'yt_live', 'ig_reel'].map(t => [t, label(t), '一般觀看', views(t)]),
+    ...TYPES4.map(t => (day1 ? [t + '_24', label(t), '24 小時觀看', views(t + '_24')] : [t, label(t), '一般觀看', views(t)])),
     ['rate', '互動率', '讚＋留言', { text: s => (s.rate == null ? '–' : s.rate.toFixed(1) + '%'), note: () => '\u00a0' }],
     ['yt_fans', 'YT 訂閱', '增減', fans('yt')], ['ig_fans', 'IG 粉絲', '增減（較慢）', fans('ig')],
   ];
-  const redraw = id => { const x = box.querySelector('.scroll').scrollLeft; drawCompare(box, data, members, last, span, open); box.querySelector('.scroll').scrollLeft = x; document.getElementById(id).focus({ preventScroll: true }); };
+  // 切換累積／24 小時時，沿用同一欄的排序
+  if (!COLS.some(c => c[0] === by)) by = by.endsWith('_24') ? by.slice(0, -3) : by + '_24';
+  const redraw = id => { const x = box.querySelector('.scroll').scrollLeft; drawCompare(box, data, members, last, span, day1, open); box.querySelector('.scroll').scrollLeft = x; document.getElementById(id).focus({ preventScroll: true }); };
   const rows = members.map(m => summary(data, m, last, span));
   const val = s => s[by] ?? null;
   rows.sort((a, b) => (val(a) == null) - (val(b) == null) || (desc ? val(b) - val(a) : val(a) - val(b)));
@@ -76,5 +79,5 @@ export function drawCompare(box, data, members, last, span, open) {
   scroll.tabIndex = 0;
   scroll.setAttribute('role', 'region');
   scroll.setAttribute('aria-label', '全員比較表，可左右捲動');
-  box.replaceChildren(scroll, el('p', 'cn', '點欄位名稱可以排序，點名字看所有內容。「一般觀看」取中間那一支的數字，不會被單一爆款拉高。互動率是讚加留言除以觀看數。只算到昨天；粉絲從 12/31 開始記錄，未滿期間前是目前累積的增減。IG 公開的粉絲數會延後更新，短時間內常顯示持平。'));
+  box.replaceChildren(scroll, el('p', 'cn', (day1 ? '「24 小時觀看」是每支內容發布滿 24 小時當時的觀看數，新舊內容站在同樣的起點比，取中間那一支。還沒滿 24 小時，或開始記錄前發布的不列入。' : '') + '點欄位名稱可以排序，點名字看所有內容。「一般觀看」取中間那一支的數字，不會被單一爆款拉高。互動率是讚加留言除以觀看數。只算到昨天；粉絲從 12/31 開始記錄，未滿期間前是目前累積的增減。IG 公開的粉絲數會延後更新，短時間內常顯示持平。'));
 }
