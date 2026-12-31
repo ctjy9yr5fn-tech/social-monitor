@@ -173,7 +173,7 @@ const oldest = (a, b) => (a.statsAt ?? 0) - (b.statsAt ?? 0) || b.t - a.t;
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || undefined });
 try {
   const [yt, meta] = await Promise.all([
-    Promise.all(accounts.map(a => youtube(a, known))),
+    Promise.all(accounts.map(a => (a.youtube ? youtube(a, known) : {}))),
     (async () => { // IG / Threads 依帳號逐一跑，避免太密集被擋
       const out = [];
       for (const a of accounts) {
@@ -189,7 +189,7 @@ try {
     const { tg, feeds: social } = meta[i];
     const fans = { yt: subs, ig: social.ig.fans, ...(a.threads && { th: social.th_post.fans ?? social.th_reply.fans }), ...(a.telegram && { tg }) };
     for (const [p, n] of Object.entries(fans)) mergeFans(db, `${a.id}:${p}`, n, now);
-    console.log(`${a.name} 粉絲：YT ${fans.yt ?? '✗'} IG ${fans.ig ?? '✗'}${a.threads ? ` Threads ${fans.th ?? '✗'}` : ''}${a.telegram ? ` Telegram ${fans.tg ?? '✗'}` : ''}`);
+    console.log(`${a.name} 粉絲：${a.youtube ? `YT ${fans.yt ?? '✗'} ` : ''}IG ${fans.ig ?? '✗'}${a.threads ? ` Threads ${fans.th ?? '✗'}` : ''}${a.telegram ? ` Telegram ${fans.tg ?? '✗'}` : ''}`);
     for (const it of social.ig.items ?? []) { if (it.img) images.set(it.id, it.img); delete it.img; }
     for (const [name, result] of Object.entries({ ...tabs, ...social })) {
       mergeFeed(db, `${a.id}:${name}`, a.id, result, now);

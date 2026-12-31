@@ -10,6 +10,8 @@ export const TYPES = [
   { id: 'th_post', feed: 'th_post', group: 'Threads', name: '發文' },
   { id: 'th_reply', feed: 'th_reply', group: 'Threads', name: '海巡回覆' },
 ];
+// 名單上沒給的平台（YouTube、Threads）不檢查，也不列入計算
+export const has = (acc, type) => (type.group === 'YouTube' ? !!acc.youtube : type.group === 'Threads' ? !!acc.threads : true);
 export const DAY = 864e5;
 const TPE = 8 * 36e5;
 export const dayOf = t => Math.floor((t + TPE) / DAY); // 台北日序號

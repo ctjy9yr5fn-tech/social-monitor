@@ -1,5 +1,5 @@
 // 數據曲線頁：每種內容、每個數據各一張折線圖，並和前一期比較
-import { TYPES, series, dayStart } from './status.js';
+import { TYPES, series, dayStart, has } from './status.js';
 
 const GROUPS = [
   ['yt_live', ['views', 'likes', 'comments']], ['yt_video', ['views', 'likes', 'comments']], ['yt_short', ['views', 'likes', 'comments']],
@@ -96,7 +96,9 @@ export function drawCurves(root, data, acc, today, span) {
   top.append(...['', '觀看', '讚', '留言'].map(n => el('th', '', n)));
   t.append(top);
   for (const [id, metrics] of GROUPS) {
-    const type = TYPES.find(x => x.id === id), name = `${type.group === 'YouTube' ? 'YT' : 'IG'} ${type.name}`;
+    const type = TYPES.find(x => x.id === id);
+    if (!has(acc, type)) continue;
+    const name = `${type.group === 'YouTube' ? 'YT' : 'IG'} ${type.name}`;
     const all = metrics.map(m => series(data, acc.id, type, m, last, span));
     const count = all[0].points.reduce((n, p) => n + p.n, 0);
     if (!count && all[0].prev === 0) { idle.push(name); continue; }

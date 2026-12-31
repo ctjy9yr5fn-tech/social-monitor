@@ -37,7 +37,7 @@ let by = 'days', desc = true;
 
 export function drawCompare(box, data, members, last, span, day1, open) {
   const COLS = [
-    ['days', 'YT 發布', '天數', { text: s => String(s.days), note: () => `共 ${span} 天` }],
+    ['days', 'YT 發布', '天數', { text: s => (s.days == null ? '–' : String(s.days)), note: s => (s.days == null ? '沒有 YT' : `共 ${span} 天`) }],
     ...TYPES4.map(t => (day1 ? [t + '_24', label(t), '24 小時觀看', views(t + '_24')] : [t, label(t), '一般觀看', views(t)])),
     ['rate', '互動率', '讚＋留言', { text: s => (s.rate == null ? '–' : s.rate.toFixed(1) + '%'), note: () => '\u00a0' }],
     ['yt_fans', 'YT 訂閱', '增減', fans('yt')], ['ig_fans', 'IG 粉絲', '增減（較慢）', fans('ig')],

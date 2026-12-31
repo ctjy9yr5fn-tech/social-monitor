@@ -1,5 +1,5 @@
 // 全員比較與「需要注意」的判斷。只用已經記錄到的資料，資料不夠就不下結論
-import { TYPES, dayOf, growth } from './status.js';
+import { TYPES, dayOf, growth, has } from './status.js';
 
 const DAY = 864e5;
 const CONTENT = ['yt_video', 'yt_short', 'yt_live', 'yt_post', 'ig_post', 'ig_reel'];
@@ -16,7 +16,7 @@ export function median(list) {
 // 最近 span 個完整的日子（到 last 為止）
 export function summary(data, acc, last, span) {
   const items = data.items.filter(i => i.a === acc.id && dayOf(i.t) <= last && dayOf(i.t) > last - span);
-  const out = { acc, days: new Set(items.filter(i => /^yt_(video|short|live)$/.test(i.type)).map(i => dayOf(i.t))).size };
+  const out = { acc, days: acc.youtube ? new Set(items.filter(i => /^yt_(video|short|live)$/.test(i.type)).map(i => dayOf(i.t))).size : null };
   for (const t of WATCHED) {
     const views = items.filter(i => i.type === t && i.views != null).map(i => i.views);
     out[t] = median(views);
@@ -44,10 +44,10 @@ export function alerts(data, members, now) {
     // 最近一天沒有成功檢查過的來源，不判斷有沒有發
     const fresh = t => now - (data.feeds[`${acc.id}:${typeOf(t).feed}`]?.lastOk ?? 0) < DAY;
     const idle = list => today - 1 - Math.max(...list.map(i => dayOf(i.t))); // 已經空了幾個完整的日子
-    const all = CONTENT.every(fresh);
+    const all = CONTENT.filter(t => has(acc, typeOf(t))).every(fresh);
     if (all && !mine.length) { add(acc, 'stop', 0, '還沒有發布過任何內容'); continue; }
     const quiet = all && idle(mine) >= 2;
-    if (quiet) add(acc, 'stop', 100 + idle(mine), `YT 和 IG 已經 ${idle(mine)} 天沒有新內容`);
+    if (quiet) add(acc, 'stop', 100 + idle(mine), `${acc.youtube ? 'YT 和 IG' : 'IG'} 已經 ${idle(mine)} 天沒有新內容`);
 
     const hits = [];
     for (const t of WATCHED) {

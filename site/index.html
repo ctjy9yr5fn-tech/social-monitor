@@ -21,6 +21,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #1d
 .wrap{max-width:1080px;margin:auto;padding:0 20px}
 body.ice{--sun:#122f6e;--on:#e6f5ff}
 body.fluff{--sun:#ffb1c4}
+body.snipe{--sun:#4a5527;--on:#f7f6e8;--w:58px}
 body.gou{--sun:#0f6f63;--on:#f1fbf7;--n:7;--w:62px;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
 body.gou .num{font-family:"IBM Plex Sans","Noto Sans SC",sans-serif}
 .YouTube{--c:var(--yt);--k:#fff}.Instagram{--c:var(--ig);--k:#fff}.Telegram{--c:#1c7db0;--k:#fff}.Threads{--c:var(--th);--k:var(--thk)}
@@ -29,7 +30,7 @@ body.gou .num{font-family:"IBM Plex Sans","Noto Sans SC",sans-serif}
 body>header{background:var(--sun);color:var(--on)}
 body>header .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
 h1{font-size:30px;line-height:1.2;margin:0;font-weight:900}
-.teams{display:flex;gap:4px}
+.teams{display:flex;flex-wrap:wrap;gap:4px}
 .teams button{white-space:nowrap;min-height:44px;padding:0 16px;border-radius:8px;font-weight:700}
 .teams button:hover{background:color-mix(in srgb,var(--on) 12%,transparent)}
 .teams [aria-pressed=true]{background:var(--on)!important;color:var(--sun)}
@@ -104,6 +105,7 @@ body.compare #compare{display:block}
 .maybe i{border:1.5px solid light-dark(var(--c),color-mix(in srgb,var(--c) 65%,#fff));font-size:14px}
 .wait i::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--slot)}
 .no i{background:light-dark(#fdeeec,#3b2220);color:var(--miss);font-size:14px}
+.none{color:var(--slot)}.cell.none:hover{background:none}
 .unknown i{background:var(--line);color:var(--sub)}
 .cell .long{font-size:14px}.cell .live{font-size:12px;letter-spacing:.03em}
 .cell:hover{background:var(--soft)}.cell[aria-expanded=true]{background:var(--soft);box-shadow:inset 0 0 0 1.5px var(--ink)}
@@ -237,7 +239,7 @@ import { simplify, zhHans } from './zh.js';
 import { drawAlerts, drawCompare } from './compare.js';
 import { first24, openPerson as showPerson } from './person.js';
 import { drawCurves } from './curves.js';
-import { TYPES, cell, dayOf, dayStart, growth, liveGain } from './status.js';
+import { TYPES, cell, dayOf, dayStart, growth, has, liveGain } from './status.js';
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const fmt = (t, o) => new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', hourCycle: 'h23', ...o }).format(t);
@@ -250,7 +252,7 @@ const ICON = {
 };
 const tally = d => {
   const n = { yes: 0, no: 0, wait: 0, maybe: 0, unknown: 0 };
-  for (const a of members) for (const ty of types) n[cell(data, a.id, ty, d).state]++;
+  for (const a of members) for (const ty of types) if (has(a, ty)) n[cell(data, a.id, ty, d).state]++;
   return n;
 };
 let data, day, team, members = [], types = TYPES, open = null, span = 7, view = 'board', who = null, curveDays = 7, everyone = true, day1 = false;
@@ -337,7 +339,7 @@ function pickTeam() {
   members = data.accounts.filter(a => a.team === team);
   types = TYPES.filter(t => t.group !== 'Threads' || members.some(m => m.threads));
   simplify(team === '狗哥K大'); // 這一隊整頁用簡體字
-  document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff', 狗哥K大: 'gou' }[team] || '';
+  document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff', 狗哥K大: 'gou', 狙擊戰隊: 'snipe' }[team] || '';
   document.body.classList.add(view);
   if (!members.some(m => m.id === who)) who = members[0].id;
   $('views').replaceChildren(...[['board', '每日打卡'], ['curve', '數據曲線'], ['compare', '全員比較']].map(([v, name]) => {
@@ -423,7 +425,7 @@ function drawFans() {
       const g = growth(data.fans?.[`${acc.id}:${p}`], day, span), c = el('div');
       if (g) days.push(g.days);
       const about = p === 'yt' && g?.now >= 1000 ? '約 ' : '';
-      c.append(el('b', 'num' + (g?.diff < 0 ? ' down' : g?.diff ? '' : ' same'), !g ? '–' : g.diff ? (g.diff > 0 ? '+' : '−') + Math.abs(g.diff).toLocaleString() : '持平'), el('small', '', g ? `共 ${about}${g.now.toLocaleString()} 人` : '沒有紀錄'));
+      c.append(el('b', 'num' + (g?.diff < 0 ? ' down' : g?.diff ? '' : ' same'), !g ? '–' : g.diff ? (g.diff > 0 ? '+' : '−') + Math.abs(g.diff).toLocaleString() : '持平'), el('small', '', g ? `共 ${about}${g.now.toLocaleString()} 人` : p === 'yt' && !acc.youtube ? '沒有 YT' : '沒有紀錄'));
       row.append(c);
     }
     rows.push(row);
@@ -450,7 +452,7 @@ function draw() {
   if (view === 'curve') { drawCurve(); return; }
   if (view === 'compare') { drawAll(); return; }
   drawAlerts($('alerts'), data, members, data.updatedAt, openPerson);
-  const today = dayOf(Date.now()), total = members.length * types.length, sum = tally(day);
+  const today = dayOf(Date.now()), total = members.reduce((n, a) => n + types.filter(t => has(a, t)).length, 0), sum = tally(day);
   drawWeek(today, total);
   drawFans();
   $('score').replaceChildren(String(sum.yes), el('small', '', ` / ${total}`));
@@ -475,6 +477,7 @@ function draw() {
     let shown = null, done = 0;
     row.append(who);
     types.forEach(ty => {
+      if (!has(acc, ty)) { const none = el('span', 'cell none', '–'); none.title = `名單上沒有 ${ty.group}`; row.append(none); return; }
       const c = cell(data, acc.id, ty, day), key = acc.id + ':' + ty.id;
       const text = c.state === 'yes' ? (c.check ? '✓' : c.liveNow ? 'LIVE' : c.items.length + (c.partial ? '+' : '')) : LABEL[c.state];
       if (c.state === 'yes') done++;
@@ -487,7 +490,7 @@ function draw() {
       row.append(b);
       if (open === key) shown = detail(acc, ty, c);
     });
-    label.append(el('strong', '', acc.name), el('small', '', `${done} / ${types.length}`));
+    label.append(el('strong', '', acc.name), el('small', '', `${done} / ${types.filter(t => has(acc, t)).length}`));
     who.append(el('span', 'face', [...acc.name][0]), label);
     if (shown) row.append(shown);
     board.append(row);
