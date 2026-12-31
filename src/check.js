@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import * as P from './parse.js';
 import { mergeFeed, mergeStory, mergeFans, prune, mark24, wants24 } from './store.js';
-import { saveThumbs } from './thumbs.js';
+import { needsThumb, saveThumbs } from './thumbs.js';
 
 const root = new URL('../', import.meta.url);
 const DATA = new URL('site/data.json', root);
@@ -219,6 +219,21 @@ try {
     await sleep(2000);
   }
   console.log(`IG 短影片互動數：更新 ${ok}/${reels.length}${stop}`);
+  // 主頁只看得到最新 6 則，更早的封面要逐則查，一輪補 6 則
+  const older = db.items.filter(i => needsThumb(i, now) && !images.has(i.id)).slice(0, stop ? 0 : 6);
+  for (const i of older) {
+    try {
+      await sleep(2000);
+      await withPage(browser, async page => {
+        await open(page, `https://www.instagram.com/p/${i.id}/embed/`);
+        const { img } = P.igReel(await page.content(), i.id);
+        if (img) images.set(i.id, img);
+      });
+    } catch (e) {
+      if (e.message === BLOCKED) break;
+      if (/沒有提供/.test(e.message)) i.thumb = 0;
+    }
+  }
   const blank = await browser.newPage();
   console.log(`IG 縮圖：新增 ${await saveThumbs(blank, db.items, images, new URL('site/thumbs/', root), now)}`);
 } finally { await browser.close(); }

@@ -39,9 +39,9 @@ function button(id, text, on, go) {
 
 // YouTube 直接用影片縮圖；IG 用檢查時存下來的小圖；其餘顯示平台圖示
 function thumb(i) {
-  const group = TYPES.find(t => t.id === i.type).group, box = el('div', `th ${group}`);
+  const group = TYPES.find(t => t.id === i.type).group, box = el('div', `th ${group}${i.thumb ? ' sq' : ''}`);
   box.innerHTML = icons[group];
-  const src = /^yt_(video|short|live)$/.test(i.type) ? `https://i.ytimg.com/vi/${encodeURIComponent(i.id)}/mqdefault.jpg` : i.thumb ? `thumbs/${encodeURIComponent(i.id)}.webp` : '';
+  const src = /^yt_(video|short|live)$/.test(i.type) ? `https://i.ytimg.com/vi/${encodeURIComponent(i.id)}/mqdefault.jpg` : i.thumb ? `thumbs/${encodeURIComponent(i.id)}.webp?${i.thumb}` : '';
   if (src) {
     const img = el('img');
     img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
