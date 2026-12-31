@@ -174,7 +174,7 @@ test('觀看數', () => {
 
 test('IG 短影片觀看數', () => {
   const html = `"contextJSON":${JSON.stringify(JSON.stringify({ context: { media: { shortcode_media: { shortcode: 'x', video_view_count: 1332, edge_liked_by: { count: 393 }, edge_media_to_comment: { count: 9 } } } } }))}`;
-  assert.deepEqual(P.igReel(html, 'x'), { views: 1332, likes: 393, comments: 9 });
+  assert.deepEqual(P.igReel(html, 'x'), { img: null, views: 1332, likes: 393, comments: 9 });
   assert.throws(() => P.igReel(html, 'y'));
 });
 

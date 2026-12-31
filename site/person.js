@@ -37,15 +37,16 @@ function button(id, text, on, go) {
   return b;
 }
 
-// YouTube 用影片縮圖；其他平台的圖片網址會過期，改用平台圖示
+// YouTube 直接用影片縮圖；IG 用檢查時存下來的小圖；其餘顯示平台圖示
 function thumb(i) {
   const group = TYPES.find(t => t.id === i.type).group, box = el('div', `th ${group}`);
   box.innerHTML = icons[group];
-  if (/^yt_(video|short|live)$/.test(i.type)) {
+  const src = /^yt_(video|short|live)$/.test(i.type) ? `https://i.ytimg.com/vi/${encodeURIComponent(i.id)}/mqdefault.jpg` : i.thumb ? `thumbs/${encodeURIComponent(i.id)}.webp` : '';
+  if (src) {
     const img = el('img');
     img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
     img.onerror = () => img.remove();
-    img.src = `https://i.ytimg.com/vi/${encodeURIComponent(i.id)}/mqdefault.jpg`;
+    img.src = src;
     box.append(img);
   }
   return box;

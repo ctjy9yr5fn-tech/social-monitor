@@ -2,6 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import * as P from './parse.js';
 import { mergeFeed, mergeStory, mergeFans, prune, mark24, wants24 } from './store.js';
+import { saveThumbs } from './thumbs.js';
 
 const root = new URL('../', import.meta.url);
 const DATA = new URL('site/data.json', root);
@@ -166,6 +167,7 @@ const isDue = (type, slow, slower) => i => {
   const every = age < 3 * 864e5 ? Math.min(6 * 36e5, Math.max(25 * 6e4, age / 6)) : age < 14 * 864e5 ? slow : slower;
   return now - (i.statsAt ?? 0) > every;
 };
+const images = new Map(); // IG 圖片網址只在這一輪用，不存進資料
 const oldest = (a, b) => (a.statsAt ?? 0) - (b.statsAt ?? 0) || b.t - a.t;
 
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL || undefined });
@@ -188,6 +190,7 @@ try {
     const fans = { yt: subs, ig: social.ig.fans, ...(a.threads && { th: social.th_post.fans ?? social.th_reply.fans }), ...(a.telegram && { tg }) };
     for (const [p, n] of Object.entries(fans)) mergeFans(db, `${a.id}:${p}`, n, now);
     console.log(`${a.name} 粉絲：YT ${fans.yt ?? '✗'} IG ${fans.ig ?? '✗'}${a.threads ? ` Threads ${fans.th ?? '✗'}` : ''}${a.telegram ? ` Telegram ${fans.tg ?? '✗'}` : ''}`);
+    for (const it of social.ig.items ?? []) { if (it.img) images.set(it.id, it.img); delete it.img; }
     for (const [name, result] of Object.entries({ ...tabs, ...social })) {
       mergeFeed(db, `${a.id}:${name}`, a.id, result, now);
       if (name === 'ig') mergeStory(db, `${a.id}:ig_story`, result, now);
@@ -204,7 +207,8 @@ try {
     try {
       await withPage(browser, async page => {
         await open(page, `https://www.instagram.com/reel/${i.id}/embed/`);
-        const stats = P.igReel(await page.content(), i.id);
+        const { img, ...stats } = P.igReel(await page.content(), i.id);
+        if (img) images.set(i.id, img);
         for (const [k, v] of Object.entries(stats)) if (v != null) i[k] = v;
         if (stats.views != null) mark24(i, now);
         i.statsAt = now;
@@ -215,6 +219,8 @@ try {
     await sleep(2000);
   }
   console.log(`IG 短影片互動數：更新 ${ok}/${reels.length}${stop}`);
+  const blank = await browser.newPage();
+  console.log(`IG 縮圖：新增 ${await saveThumbs(blank, db.items, images, new URL('site/thumbs/', root), now)}`);
 } finally { await browser.close(); }
 
 // 影片讚數／留言數要逐支查

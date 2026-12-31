@@ -186,6 +186,7 @@ export function igEmbed(html, username) {
     title: clean(p.edge_media_to_caption?.edges?.[0]?.node?.text),
     likes: p.like_and_view_counts_disabled ? null : p.edge_liked_by?.count ?? null,
     comments: p.edge_media_to_comment?.count ?? null,
+    img: p.display_resources?.[0]?.src ?? p.display_url ?? null,
   }));
   // 帳號總貼文數不超過看得到的數量，代表已經看到全部
   return { items, fans: ctx.followers_count ?? null, story: typeof ctx.has_public_story === 'boolean' ? ctx.has_public_story : null, complete: Number.isInteger(ctx.posts_count) && ctx.posts_count <= items.length };
@@ -198,6 +199,7 @@ export function igReel(html, code) {
   if (!media) throw new Error('Instagram 沒有提供短影片資料');
   const hidden = media.like_and_view_counts_disabled;
   return {
+    img: media.display_resources?.[0]?.src ?? media.display_url ?? null,
     views: hidden ? null : media.video_view_count ?? null,
     likes: hidden ? null : media.edge_liked_by?.count ?? null,
     comments: (media.edge_media_to_comment ?? media.edge_media_to_parent_comment)?.count ?? null,
