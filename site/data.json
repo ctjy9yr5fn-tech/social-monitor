@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798725651388,
+ "updatedAt": 1798726339832,
  "accounts": [
   {
    "id": "david",
@@ -163,19 +163,19 @@
  ],
  "feeds": {
   "david:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "david:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1763928000000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "david:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 0,
    "gaps": [
     [
@@ -183,49 +183,53 @@
      1798620606572
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "david:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798524677000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "david:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798547479000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "david:th_reply": {
    "lastOk": 1798725651388,
    "coverFrom": 1798554273000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "fx:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "fx:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1796846400000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "fx:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1798570899662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "fx:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798616798000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "fx:th_post": {
    "lastOk": 1798725651388,
@@ -236,7 +240,8 @@
      1798611352000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "fx:th_reply": {
    "lastOk": 1798725651388,
@@ -247,73 +252,79 @@
      1798691122000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "mojin:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "mojin:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1795896000000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "mojin:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1781760699662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "mojin:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1796384158000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "mojin:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1796384166000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "mojin:th_reply": {
    "lastOk": 1798725651388,
    "coverFrom": 1798532199000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "chien:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1792128699662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "chien:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1795723200000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "chien:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1786944699662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "chien:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798356677000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "chien:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1795251800000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "chien:th_reply": {
    "lastOk": 1798725651388,
@@ -348,22 +359,23 @@
      1798711615000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "sheep:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "sheep:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1795291200000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "sheep:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 0,
    "gaps": [
     [
@@ -371,19 +383,21 @@
      1798641929572
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "sheep:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1777726042000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "sheep:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798533607000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "sheep:th_reply": {
    "lastOk": 1798725651388,
@@ -438,73 +452,79 @@
      1798722832000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "tong:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1781773814267,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "tong:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1793390400000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "tong:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1792141814267,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "tong:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798516804000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "tong:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798545616000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "tong:th_reply": {
    "lastOk": 1798725651388,
    "coverFrom": 1798611354000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "wuyo:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1796505014267,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "wuyo:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1795982400000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "wuyo:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1797887414267,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "wuyo:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798462893000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "wuyo:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798538453000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "wuyo:th_reply": {
    "lastOk": 1798725651388,
@@ -531,37 +551,40 @@
      1798712436000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "meng:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1779181814267,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "meng:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1795896000000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "meng:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1797973814267,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "meng:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798442102000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "meng:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798533684000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "meng:th_reply": {
    "lastOk": 1798725651388,
@@ -576,37 +599,40 @@
      1798692144000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "fly:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1789549814267,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "fly:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1784577600000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "fly:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1786957814267,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "fly:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "fly:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798439604000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "fly:th_reply": {
    "lastOk": 1798725651388,
@@ -645,37 +671,40 @@
      1798708400000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "mike:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1779181814267,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "mike:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794945600000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "mike:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1797628214267,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "mike:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1771934320000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "mike:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798364815000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "mike:th_reply": {
    "lastOk": 1798725651388,
@@ -686,73 +715,79 @@
      1798707774000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "ppmo:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1786963847734,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "ppmo:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1791144000000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "ppmo:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1751323847734,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "ppmo:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798250405000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "ppmo:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798538411000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "ppmo:th_reply": {
    "lastOk": 1798725651388,
    "coverFrom": 1798620920000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "awei:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1792147847734,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "awei:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1795636800000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "awei:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1781779847734,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "awei:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798467424000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "awei:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798114299000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "awei:th_reply": {
    "lastOk": 1798725651388,
@@ -763,37 +798,40 @@
      1798710732000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "chris:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1789555847734,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "chris:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1795809600000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "chris:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1751323847734,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "chris:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798464481000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "chris:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798565791000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "chris:th_reply": {
    "lastOk": 1798725651388,
@@ -816,37 +854,40 @@
      1798724755000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "snorlax:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1789555847734,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "snorlax:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1773777600000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "snorlax:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1751323847734,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "snorlax:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798468587000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "snorlax:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798541101000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "snorlax:th_reply": {
    "lastOk": 1798725651388,
@@ -861,13 +902,14 @@
      1798720873000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "david:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1789570538662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "david:ig_story": {
    "lastOk": 1798725651388,
@@ -883,13 +925,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "fx:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794727905662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "fx:ig_story": {
    "lastOk": 1798725651388,
@@ -910,13 +953,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "mojin:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794748151662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "mojin:ig_story": {
    "lastOk": 1798725651388,
@@ -927,13 +971,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "chien:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794741777662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "chien:ig_story": {
    "lastOk": 1798725651388,
@@ -944,13 +989,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "sheep:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794752406662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "sheep:ig_story": {
    "lastOk": 1798725651388,
@@ -961,13 +1007,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "tong:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1792159457662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "tong:ig_story": {
    "lastOk": 1798725651388,
@@ -983,13 +1030,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "wuyo:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1792155315662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "wuyo:ig_story": {
    "lastOk": 1798725651388,
@@ -1000,13 +1048,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "meng:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1792163159662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "meng:ig_story": {
    "lastOk": 1798725651388,
@@ -1017,13 +1066,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "fly:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794751150662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "fly:ig_story": {
    "lastOk": 1798725651388,
@@ -1044,13 +1094,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "mike:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794750201662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "mike:ig_story": {
    "lastOk": 1798725651388,
@@ -1071,13 +1122,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "ppmo:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1779201653662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "ppmo:ig_story": {
    "lastOk": 1798725651388,
@@ -1093,13 +1145,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "awei:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794747532662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "awei:ig_story": {
    "lastOk": 1798725651388,
@@ -1120,13 +1173,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "chris:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794751456662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "chris:ig_story": {
    "lastOk": 1798725651388,
@@ -1137,13 +1191,14 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "snorlax:yt_live": {
-   "lastOk": 1798725651388,
-   "coverFrom": 1794751097662,
+   "lastOk": 1798726339832,
+   "coverFrom": 1794749659662,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "snorlax:ig_story": {
    "lastOk": 1798725651388,
@@ -1159,37 +1214,39 @@
      true
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "gouge:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "gouge:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "gouge:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "gouge:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "gouge:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "gouge:ig_story": {
    "lastOk": 1798725651388,
@@ -1200,37 +1257,39 @@
      false
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "kda:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1771482807143,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "kda:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1785528000000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "kda:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1792212829143,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "kda:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1784442807143,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "kda:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798160918000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "kda:ig_story": {
    "lastOk": 1798725651388,
@@ -1241,49 +1300,53 @@
      false
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "kda:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798202833000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "kda:th_reply": {
    "lastOk": 1798725651388,
    "coverFrom": 1788734355000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "justin:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1789626807143,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "justin:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1793217600000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "justin:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794796424143,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "justin:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1794810807143,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "justin:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798186958000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "justin:ig_story": {
    "lastOk": 1798725651388,
@@ -1294,25 +1357,29 @@
      false
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "justin:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798540218000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "justin:th_reply": {
    "lastOk": 1798725651388,
    "coverFrom": 1798554521000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "ttmax:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "ttmax:ig_story": {
    "lastOk": 1798725651388,
@@ -1328,49 +1395,53 @@
      false
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "ttmax:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798623222000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "ttmax:th_reply": {
    "lastOk": 1798725651388,
    "coverFrom": 1798627972000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "sniper:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1792218807143,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "sniper:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1771444800000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "sniper:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1789617196143,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "sniper:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1768890807143,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "sniper:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1798113887000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "sniper:ig_story": {
    "lastOk": 1798725651388,
@@ -1381,13 +1452,15 @@
      false
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "sniper:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1798468726000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "sniper:th_reply": {
    "lastOk": 1798725651388,
@@ -1414,37 +1487,39 @@
      1798723445000
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "weiting:yt_video": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1797187839964,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "weiting:yt_short": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1796587200000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "weiting:yt_live": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 1797181212964,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "weiting:yt_post": {
-   "lastOk": 1798725651388,
+   "lastOk": 1798726339832,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832
   },
   "weiting:ig": {
    "lastOk": 1798725651388,
    "coverFrom": 1777188824000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "weiting:ig_story": {
    "lastOk": 1798725651388,
@@ -1455,24 +1530,27 @@
      false
     ]
    ],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "weiting:th_post": {
    "lastOk": 1798725651388,
    "coverFrom": 1795591299000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   },
   "weiting:th_reply": {
    "lastOk": 1798725651388,
    "coverFrom": 1758814020000,
    "gaps": [],
-   "lastTry": 1798725651388
+   "lastTry": 1798726339832,
+   "error": "平台暫時限制讀取"
   }
  },
  "fans": {
   "david:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -1515,7 +1593,7 @@
    ]
   },
   "fx:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -1558,7 +1636,7 @@
    ]
   },
   "mojin:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -1605,7 +1683,7 @@
    ]
   },
   "chien:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -1648,7 +1726,7 @@
    ]
   },
   "sheep:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -1687,7 +1765,7 @@
    ]
   },
   "tong:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -1734,7 +1812,7 @@
    ]
   },
   "wuyo:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -1933,7 +2011,7 @@
    ]
   },
   "meng:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -1996,7 +2074,7 @@
    ]
   },
   "fly:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -2043,7 +2121,7 @@
    ]
   },
   "mike:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -2094,7 +2172,7 @@
    ]
   },
   "ppmo:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -2121,7 +2199,7 @@
    ]
   },
   "awei:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -2148,7 +2226,7 @@
    ]
   },
   "chris:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -2183,7 +2261,7 @@
    ]
   },
   "snorlax:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798647172834,
@@ -2242,7 +2320,7 @@
    ]
   },
   "gouge:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798651468760,
@@ -2251,7 +2329,7 @@
    ]
   },
   "gouge:tg": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798651468760,
@@ -2269,7 +2347,7 @@
    ]
   },
   "kda:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798698807143,
@@ -2308,7 +2386,7 @@
    ]
   },
   "justin:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798698807143,
@@ -2321,6 +2399,10 @@
     [
      1798722054009,
      942
+    ],
+    [
+     1798726339832,
+     943
     ]
    ]
   },
@@ -2356,7 +2438,7 @@
    ]
   },
   "sniper:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798698807143,
@@ -2408,7 +2490,7 @@
    ]
   },
   "weiting:yt": {
-   "last": 1798725651388,
+   "last": 1798726339832,
    "pts": [
     [
      1798699839964,
@@ -2444,6 +2526,31 @@
   }
  },
  "items": [
+  {
+   "a": "sheep",
+   "id": "16MAhPpBS1o",
+   "type": "yt_video",
+   "t": 1798726249000,
+   "url": "https://www.youtube.com/watch?v=16MAhPpBS1o",
+   "title": "主力洗盤手法3招：為什麼你一停損就噴？洗盤還是出貨，成交量怎麼看 #主力洗盤 #洗盤 #成交量 #停損 #當沖",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "statsAt": 1798726339832
+  },
+  {
+   "a": "snorlax",
+   "id": "qJRz6UsFLtA",
+   "type": "yt_live",
+   "url": "https://www.youtube.com/watch?v=qJRz6UsFLtA",
+   "title": "BTC最後一天暴力反攻！空頭被殺爆，2027年行情要變天？",
+   "live": 1798726339832,
+   "watching": 6,
+   "t": 1798726129832,
+   "likes": 0,
+   "comments": null,
+   "statsAt": 1798726339832
+  },
   {
    "a": "sniper",
    "id": "DhnY5Llo7Oi",
@@ -2589,7 +2696,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/ZacMMJfC1Yc",
    "title": "中學老師兩年100萬變1600萬 他用的VCP五步驟 #Shorts #VCP #突破 #技術分析 #全職交易",
-   "views": 60,
+   "views": 92,
    "t": 1798723224000,
    "likes": 2,
    "comments": 0,
@@ -2630,12 +2737,13 @@
    "id": "dH-imtJrk0E",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/dH-imtJrk0E",
-   "title": "Only 2 password guesses left: get it wrong and lose over $300 million",
-   "views": 11,
+   "title": "密碼只剩 2 次可以猜，錯了 3 億多美元就沒了",
+   "views": 12,
    "t": 1798722933000,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798725651388
+   "statsAt": 1798725651388,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -2746,12 +2854,13 @@
    "id": "UChk4uT-yxg",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/UChk4uT-yxg",
-   "title": "\"I'll sell when I break even?\" He didn't sell when Bitcoin recovered, and it only got wors",
+   "title": "回本我就賣？比特幣漲回來那天他沒走，後來更慘",
    "views": 3,
    "t": 1798722778000,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798725651388
+   "statsAt": 1798725651388,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -2877,7 +2986,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/epO2w1nfJG0",
    "title": "90%的人一回踩就買！交易員怎麼等？｜3根K線比一比，學會哪根才算守住",
-   "views": 160,
+   "views": 172,
    "t": 1798722027000,
    "likes": 3,
    "comments": 0,
@@ -2981,7 +3090,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/oAU76Yr241g",
    "title": "價格停住了，可以抄底嗎？先看成交量分清楚 2 種停住",
-   "views": 28,
+   "views": 32,
    "t": 1798721757000,
    "likes": 1,
    "comments": 0,
@@ -3036,8 +3145,8 @@
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=fIiezLOn3fU",
    "title": "【加密LIVE直播】2026準備收年線，全球市場將迎來牛市?!",
-   "live": 1798725651388,
-   "watching": 7,
+   "live": 1798726339832,
+   "watching": 5,
    "t": 1798721184009,
    "likes": 11,
    "comments": null,
@@ -3194,7 +3303,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/jpMWAYp5_Qg",
    "title": "為什麼你一賣，它就漲？因為你每次都賣在最怕的時候",
-   "views": 27,
+   "views": 32,
    "t": 1798720232000,
    "likes": 0,
    "comments": 0,
@@ -3216,11 +3325,12 @@
    "type": "yt_video",
    "t": 1798719842000,
    "url": "https://www.youtube.com/watch?v=75Ke3g3Yd8o",
-   "title": "Losing 32% in a Single Day: The Trading Rule He Finally Changed to Turn It All Around",
+   "title": "一天賠掉 32% 的教訓：他如何用「這 5 個問題」扭轉虧損",
    "views": 2,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798725651388
+   "statsAt": 1798725651388,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -3269,7 +3379,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/arwtsr2C7yo",
    "title": "比特幣 BTC 2026 一整年走勢：年初放 10 萬，年底剩多少？",
-   "views": 19,
+   "views": 32,
    "t": 1798719163000,
    "likes": 3,
    "comments": 0,
@@ -3290,12 +3400,13 @@
    "id": "7qNSGHiry4A",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/7qNSGHiry4A",
-   "title": "Stop Chasing Highs: Wait for the Pullback Instead of Buying the Pump #Cryptocurrency #USSt",
-   "views": 12,
+   "title": "回踩讓你不要追高，不是看到就買 #加密貨幣 #美股",
+   "views": 11,
    "t": 1798718742000,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798725651388
+   "statsAt": 1798725651388,
+   "titleOk": 1
   },
   {
    "a": "mike",
@@ -3357,7 +3468,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/8e2PP2RozAo",
    "title": "【交易心理】剛停損就想凹回來？先停手 #Shorts",
-   "views": 51,
+   "views": 54,
    "t": 1798718424000,
    "likes": 1,
    "comments": null,
@@ -3390,7 +3501,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/WKt6hM7I9uE",
    "title": "MACD不背離就不做 五屆冠軍的規矩 #Shorts #MACD #比特幣 #當沖 #技術分析",
-   "views": 224,
+   "views": 303,
    "t": 1798718416000,
    "likes": 4,
    "comments": 0,
@@ -3426,7 +3537,7 @@
    "t": 1798718371308,
    "url": "https://www.youtube.com/post/Ugkxi_IW_5iP6IMP1BPZ4o0KPncQwpjVkMZ1",
    "title": "跨年前，孟孟想跟大家說幾句心裡話🎆 有賺錢的時候，記得把一部分抽出來鎖起來。放在帳戶裡，你就會想越開越大，最後連本金都沒了。 再來，把你的交易紀律寫下來，貼在螢幕的旁邊。今天虧多",
-   "likes": 2,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -3591,7 +3702,7 @@
    "t": 1798715342000,
    "url": "https://www.youtube.com/watch?v=7ras8YRobMc",
    "title": "獨家指標公開！Buy 出現先別買，3 步驟用對才有用｜新手教學 EP.08",
-   "views": 12,
+   "views": 17,
    "likes": 1,
    "comments": 0,
    "statsAt": 1798725651388
@@ -3921,7 +4032,7 @@
    "t": 1798711229000,
    "url": "https://www.youtube.com/watch?v=ElkbEUT1-Bk",
    "title": "合約爆倉怎麼避免？開幾倍之前，先算這一步",
-   "views": 4,
+   "views": 0,
    "likes": 1,
    "comments": 0,
    "statsAt": 1798725651388
@@ -4281,8 +4392,8 @@
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=FSKIF_IRfDA",
    "title": "比特幣年K收盤前最後一戰！明早收出什麼K，決定明年多空｜12/31 實戰直播",
-   "live": 1798725651388,
-   "watching": 6,
+   "live": 1798726339832,
+   "watching": 8,
    "t": 1798707739015,
    "likes": 23,
    "comments": null,
@@ -4317,7 +4428,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/MNQQPgqhklI",
    "title": "【裸K交易】趨勢轉了沒？看收盤不看影線 #Shorts",
-   "views": 23,
+   "views": 36,
    "t": 1798707629000,
    "likes": 1,
    "comments": 0,
@@ -4353,7 +4464,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/UplsI_myPBo",
    "title": "等電梯的60秒 阿強追了一根大綠K #技術分析 #投資 #交易系統 #trading #btc日內交易 #smc聰明錢",
-   "views": 43,
+   "views": 96,
    "t": 1798707604000,
    "likes": 0,
    "comments": 0,
@@ -4438,8 +4549,8 @@
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=Kcz3qKucY2g",
    "title": "【比特幣直播】比特幣突破五萬美元！準備收月線！行情準備啟動！進場布局！",
-   "live": 1798725651388,
-   "watching": 11,
+   "live": 1798726339832,
+   "watching": 15,
    "t": 1798706421998,
    "likes": 12,
    "comments": null,
@@ -4540,12 +4651,13 @@
    "id": "RWtTREnay_4",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/RWtTREnay_4",
-   "title": "Taking Profits Early While Holding onto Losses?",
+   "title": "賺一點就跑，賠錢卻一直抱？",
    "views": 65,
    "t": 1798705250000,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798725651388
+   "statsAt": 1798725651388,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -4870,7 +4982,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/v99JcZr00Ac",
    "title": "90%的人只算支撐守住幾次！交易員怎麼看？｜1分鐘學會看反彈有沒有力",
-   "views": 994,
+   "views": 1000,
    "t": 1798700417146,
    "likes": 21,
    "comments": 0,
@@ -4882,7 +4994,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/ym58JLWibC0",
    "title": "五屆交易冠軍的MACD背離 五個步驟講完 #Shorts #MACD #背離 #技術分析 #比特幣",
-   "views": 35,
+   "views": 44,
    "t": 1798700409146,
    "likes": 0,
    "comments": 0,
@@ -4931,7 +5043,7 @@
    "likes": 41,
    "comments": 0,
    "statsAt": 1798725651388,
-   "views": 992,
+   "views": 1000,
    "dur": 22447000
   },
   {
@@ -5353,8 +5465,8 @@
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=2zS3WjPyvlM",
    "title": "比特幣衝上 5 萬，守得住嗎？｜BTC ETH 即時看盤",
-   "live": 1798725651388,
-   "watching": 4,
+   "live": 1798726339832,
+   "watching": 2,
    "t": 1798695459233,
    "likes": 22,
    "comments": null,
@@ -5436,8 +5548,8 @@
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=Cx8D9oB6SKk",
    "title": "【比特幣直播】4.77萬跌3次都跌不破，能做多了嗎？凌晨3點聯準會紀錄公布｜BTC ETH 行情分析 12/31",
-   "live": 1798725651388,
-   "watching": 6,
+   "live": 1798726339832,
+   "watching": 7,
    "t": 1798693931527,
    "likes": 10,
    "comments": null,
@@ -5473,7 +5585,7 @@
    "views": 48,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798720246893
+   "statsAt": 1798726339832
   },
   {
    "a": "fly",
@@ -5610,12 +5722,13 @@
    "id": "MyHhhwSp-pg",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/MyHhhwSp-pg",
-   "title": "How to Read Candlestick Charts? Save These 5 Rules—No Wonder You Keep Buying at the Top If",
+   "title": "K棒怎麼看？5 句口訣先存起來，影線看錯難怪你一直買在最高",
    "views": 52,
    "t": 1798691432896,
-   "likes": null,
-   "comments": null,
-   "statsAt": 1798720246893
+   "likes": 0,
+   "comments": 0,
+   "statsAt": 1798726339832,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -5774,7 +5887,7 @@
    "views": 24,
    "likes": 4,
    "comments": 1,
-   "statsAt": 1798720246893
+   "statsAt": 1798726339832
   },
   {
    "a": "sniper",
@@ -5786,7 +5899,7 @@
    "views": 39,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798720246893
+   "statsAt": 1798726339832
   },
   {
    "a": "sniper",
@@ -5798,7 +5911,7 @@
    "t": 1798689807143,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798720246893
+   "statsAt": 1798726339832
   },
   {
    "a": "tong",
@@ -5882,12 +5995,13 @@
    "id": "o2ztl-Y8NbY",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/o2ztl-Y8NbY",
-   "title": "Just because the last candle is green, does it mean the price is going up? Pick one: A, B,",
+   "title": "最後一根是綠色，就是在漲嗎？A、B、C 選一個，學會先看兩個點 #K線 #趨勢 #Shorts",
    "views": 1000,
    "t": 1798689612504,
    "likes": 10,
    "comments": 0,
-   "statsAt": 1798725651388
+   "statsAt": 1798725651388,
+   "titleOk": 1
   },
   {
    "a": "david",
@@ -5980,11 +6094,12 @@
    "type": "yt_video",
    "t": 1798689581004,
    "url": "https://www.youtube.com/watch?v=g709ShQe1l8",
-   "title": "Why Moving Averages Work Sometimes and Get You Whipsawed Other Times: Check the Slope Firs",
+   "title": "均線一碰就買，為什麼有時有用、有時一直被洗？先看線斜不斜",
    "views": 27,
    "likes": 3,
    "comments": 2,
-   "statsAt": 1798725651388
+   "statsAt": 1798725651388,
+   "titleOk": 1
   },
   {
    "a": "mike",
@@ -6002,7 +6117,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/hyt_XMXveyA",
    "title": "MACD 背離了，高手為什麼反而不進場？",
-   "views": 514,
+   "views": 591,
    "t": 1798689581004,
    "likes": 4,
    "comments": 0,
@@ -6261,7 +6376,7 @@
    "t": 1798682421000,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798718461308
+   "statsAt": 1798726339832
   },
   {
    "a": "ppmo",
@@ -6271,9 +6386,9 @@
    "url": "https://www.youtube.com/watch?v=9FRmYe4PS0E",
    "title": "EMA均線怎麼追車？錯過行情，等第一次回測EMA21（實盤教學）",
    "views": 20,
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
-   "statsAt": 1798718461308
+   "statsAt": 1798726339832
   },
   {
    "a": "awei",
@@ -6281,11 +6396,11 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/RZwC3eeiLh8",
    "title": "【裸K交易】大陽線頂到壓力要追嗎？先看收盤 #Shorts",
-   "views": 42,
+   "views": 53,
    "t": 1798682408000,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798718461308
+   "statsAt": 1798726339832
   },
   {
    "a": "ppmo",
@@ -6439,7 +6554,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/Odoa19M3IDg",
    "title": "你的帳戶，撐得過連輸 10 次嗎？算給你看",
-   "views": 49,
+   "views": 53,
    "t": 1798678824516,
    "likes": 0,
    "comments": 2,
@@ -6508,7 +6623,7 @@
    "t": 1798675231000,
    "url": "https://www.youtube.com/watch?v=aYGWxA_AoHA",
    "title": "移動停損教學｜為什麼你總是賣太早？只看三根 K 棒，讓賺的單跑更遠",
-   "views": 53,
+   "views": 66,
    "likes": 2,
    "comments": 0,
    "statsAt": 1798718461308
@@ -6531,7 +6646,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/HkEyOSqVA4U",
    "title": "錯過大漲別追！先找起漲前那根K #shorts",
-   "views": 252,
+   "views": 253,
    "t": 1798675231000,
    "likes": 1,
    "comments": 1,
@@ -6542,12 +6657,13 @@
    "id": "2vPBywiAISk",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/2vPBywiAISk",
-   "title": "How to Read Trading Volume? Save These 5 Rules: Relying Only on Price Movements Is Why You",
+   "title": "成交量怎麼看？5 句口訣先存起來，只看漲跌難怪你一直追高被套",
    "views": 71,
    "t": 1798675209000,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798718461308
+   "statsAt": 1798718461308,
+   "titleOk": 1
   },
   {
    "a": "tong",
@@ -7250,8 +7366,12 @@
    "likes": 13,
    "comments": 0,
    "statsAt": 1798725651388,
-   "views": 408,
-   "dur": 12302000
+   "views": 414,
+   "dur": 12302000,
+   "v24": [
+    414,
+    24
+   ]
   },
   {
    "a": "snorlax",
@@ -7345,7 +7465,11 @@
    "views": 57,
    "likes": 4,
    "comments": 0,
-   "statsAt": 1798725651388
+   "statsAt": 1798725651388,
+   "v24": [
+    57,
+    24.1
+   ]
   },
   {
    "a": "wuyo",
@@ -7465,7 +7589,7 @@
    "t": 1798637530662,
    "likes": 27,
    "comments": 0,
-   "statsAt": 1798711254533,
+   "statsAt": 1798726339832,
    "views": 1500,
    "dur": 42714000,
    "v24": [
@@ -7677,15 +7801,16 @@
    "type": "yt_video",
    "t": 1798633093000,
    "url": "https://www.youtube.com/watch?v=oIKzlFRB9s4",
-   "title": "Trading Isn't That Hard! Master Moving Averages with the \"Master and Dog\" Theory—Stable Pr",
+   "title": "交易其實沒那麼難！用「父子理論」搞懂均線，穩定獲利不是夢",
    "likes": 6,
    "comments": 0,
    "statsAt": 1798725651388,
-   "views": 113,
+   "views": 134,
    "v24": [
     113,
     24.2
-   ]
+   ],
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -8288,7 +8413,7 @@
    "t": 1798626039964,
    "url": "https://www.youtube.com/watch?v=UJ3vQXTORCA",
    "title": "小資金覺得賺太慢千萬別加槓桿！正解是「增加標的」，9 分鐘避開 4 大虧錢陷阱",
-   "views": 82,
+   "views": 98,
    "likes": 3,
    "comments": 0,
    "statsAt": 1798718461308,
@@ -8507,7 +8632,7 @@
    "likes": 1,
    "comments": 0,
    "statsAt": 1798718461308,
-   "views": 37,
+   "views": 38,
    "v24": [
     35,
     24
@@ -8640,7 +8765,7 @@
    "id": "1vevR7WLdW0",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/1vevR7WLdW0",
-   "title": "Chasing Bitcoin breakouts? Check these 3 things first",
+   "title": "比特幣一突破就追？先看這 3 件事",
    "t": 1798623948000,
    "likes": 7,
    "comments": 0,
@@ -8649,7 +8774,8 @@
    "v24": [
     582,
     24.3
-   ]
+   ],
+   "titleOk": 1
   },
   {
    "a": "meng",
@@ -8661,7 +8787,7 @@
    "likes": 7,
    "comments": 0,
    "statsAt": 1798718461308,
-   "views": 316,
+   "views": 332,
    "v24": [
     295,
     24.3
@@ -9058,7 +9184,7 @@
    "likes": 3,
    "comments": 1,
    "statsAt": 1798709449015,
-   "views": 316,
+   "views": 315,
    "v24": [
     294,
     24
@@ -9440,7 +9566,7 @@
    "likes": 3,
    "comments": null,
    "statsAt": 1798718461308,
-   "views": 218,
+   "views": 213,
    "v24": [
     192,
     24
@@ -9598,7 +9724,7 @@
    "type": "yt_video",
    "t": 1798603299662,
    "url": "https://www.youtube.com/watch?v=Wrhryz9d_X8",
-   "title": "Order Block Masterclass | Why Do You Keep Getting Stopped Out Even When You Draw It Right?",
+   "title": "為什麼你明明看對方向，還是一直止損？因為訂單塊框錯了，3步驟教你找到大戶的成本區｜訂單塊教學",
    "likes": 0,
    "comments": 0,
    "statsAt": 1798718461308,
@@ -9606,7 +9732,8 @@
    "v24": [
     17,
     24.5
-   ]
+   ],
+   "titleOk": 1
   },
   {
    "a": "wuyo",
@@ -9647,7 +9774,7 @@
    "type": "yt_video",
    "t": 1798603235000,
    "url": "https://www.youtube.com/watch?v=WM9XHBwfxXQ",
-   "title": "Buying the Breakout Only to Get Trapped? Wait for These Two Things Before Entering",
+   "title": "一突破就追，結果買在最高點？進場前多等這兩件事",
    "likes": 3,
    "comments": 1,
    "statsAt": 1798707651998,
@@ -9655,7 +9782,8 @@
    "v24": [
     71,
     24
-   ]
+   ],
+   "titleOk": 1
   },
   {
    "a": "wuyo",
@@ -9746,7 +9874,7 @@
    "id": "SqAbIOsYDyE",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/SqAbIOsYDyE",
-   "title": "Price Drop and Bounce Back: Is It a Buy? Pick A, B, or C to See If the Floor Became the Ce",
+   "title": "跌破又彈回來，可以買嗎？A、B、C 選一個，看地板有沒有變天花板 #K線 #支撐壓力 #Shorts",
    "t": 1798603201000,
    "likes": 3,
    "comments": 0,
@@ -9755,7 +9883,8 @@
    "v24": [
     253,
     24
-   ]
+   ],
+   "titleOk": 1
   },
   {
    "a": "sniper",
@@ -10133,7 +10262,7 @@
    "id": "KKERJmWZx8s",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/KKERJmWZx8s",
-   "title": "Chasing Every Breakout Is Why You Keep Getting Trapped! How to Spot a Fakeout First #Bitco",
+   "title": "一突破就追，難怪你一直被套！真的假的突破，先看這個地方 #比特幣 #加密貨幣",
    "t": 1798592499662,
    "likes": 0,
    "comments": 0,
@@ -10142,14 +10271,15 @@
    "v24": [
     8,
     24.5
-   ]
+   ],
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "iNAJkuSB3Bc",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/iNAJkuSB3Bc",
-   "title": "The next trade is the most dangerous after three straight losses! This is how many people ",
+   "title": "連賠三次之後，下一單最危險！很多人就是這樣把本金賠光 #比特幣 #加密貨幣",
    "t": 1798592499662,
    "likes": 2,
    "comments": 0,
@@ -10158,23 +10288,25 @@
    "v24": [
     153,
     24.5
-   ]
+   ],
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "x2idtecvCfk",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/x2idtecvCfk",
-   "title": "Selling Early When Winning but Holding When Losing? No Wonder You Can't Make Money #Bitcoi",
+   "title": "賺一點就跑，賠錢卻一直抱？難怪你一直賺不到錢 #比特幣 #加密貨幣",
    "t": 1798592499662,
    "likes": 1,
    "comments": null,
    "statsAt": 1798716669971,
-   "views": 107,
+   "views": 109,
    "v24": [
     91,
     24.5
-   ]
+   ],
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -10325,7 +10457,7 @@
    "likes": 1,
    "comments": 0,
    "statsAt": 1798718461308,
-   "views": 101,
+   "views": 102,
    "v24": [
     91,
     24.5
@@ -10368,7 +10500,7 @@
    "likes": 12,
    "comments": 1,
    "statsAt": 1798718461308,
-   "views": 503,
+   "views": 502,
    "v24": [
     433,
     24
@@ -10415,7 +10547,7 @@
    "url": "https://www.youtube.com/post/Ugkx4fwuJX2CWbKPAEscxj5q3e4w11RB9ecm",
    "title": "你是在交易，還是在賭？ 看你虧錢之後，下一單下多大就知道。虧越多，下越大，那是賭。虧了，還是一樣大，那才是交易。 左滑看這 5 個徵兆，你中了幾個？ 想學更多技術分析，留言 +1 ",
    "likes": 2,
-   "comments": 1
+   "comments": 0
   },
   {
    "a": "fx",
@@ -10482,7 +10614,7 @@
    "url": "https://www.youtube.com/post/UgkxjFc5Oi94BdeS89zTZdBRr3YudKl-6YHS",
    "title": "K 線怎麼看？一根 K 線，只記 4 個價格：開盤、收盤、最高、最低。 收盤比開盤高，就是漲。 收盤比開盤低，就是跌。 小測驗：圖下面三根，哪一根是跌下去，又被買回來？A、B 還是",
    "likes": 2,
-   "comments": 2
+   "comments": 0
   },
   {
    "a": "wuyo",
@@ -10738,12 +10870,13 @@
    "id": "H5KZJYTog60",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/H5KZJYTog60",
-   "title": "Why You Got It Right But Still Didn't Make Money? Setting Your Take-Profit at the Wrong Le",
+   "title": "為什麼你明明看對了，還是沒賺到？止盈放錯這個位置，等於白賺一場 #止盈 #shorts",
    "t": 1798549299662,
    "likes": 0,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 104
+   "views": 104,
+   "titleOk": 1
   },
   {
    "a": "chien",
@@ -10800,7 +10933,7 @@
    "likes": 8,
    "comments": null,
    "statsAt": 1798716669971,
-   "views": 738
+   "views": 739
   },
   {
    "a": "wuyo",
@@ -11008,11 +11141,12 @@
    "type": "yt_video",
    "t": 1798538499662,
    "url": "https://www.youtube.com/watch?v=2q6ui-5nHvM",
-   "title": "Buying the KD Golden Cross and Selling the Death Cross? I Backtested 425 Trades and Found ",
+   "title": "KD金叉買、死叉賣？我回測了425筆交易，結果還不如抱著不動！",
    "likes": 3,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 82
+   "views": 82,
+   "titleOk": 1
   },
   {
    "a": "wuyo",
@@ -11041,11 +11175,12 @@
    "type": "yt_video",
    "t": 1798538438000,
    "url": "https://www.youtube.com/watch?v=-NQAlmNyqVE",
-   "title": "How to Review Your Trades? 5 Steps to Develop Trading Intuition and Fast-Track Your Techni",
+   "title": "交易復盤怎麼做？5 個步驟練出盤感，技術分析進步最快｜新手教學 EP.06",
    "likes": 3,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 76
+   "views": 76,
+   "titleOk": 1
   },
   {
    "a": "tong",
@@ -11158,12 +11293,13 @@
    "id": "mt9QhmgwwPQ",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/mt9QhmgwwPQ",
-   "title": "Don't Let Your Emotions Ruin Your Trades! 5 Investor Archetypes Revealed #Mindset #Trading",
+   "title": "別讓情緒毀了你的交易！5種投資流派大公開 #心態 #交易心法 #投資",
    "t": 1798534899662,
    "likes": 6,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 312
+   "views": 312,
+   "titleOk": 1
   },
   {
    "a": "awei",
@@ -11197,7 +11333,7 @@
    "t": 1798534829000,
    "url": "https://www.youtube.com/watch?v=M7DMEOopxw8",
    "title": "你一追多它就跌??開單前先問自己三個問題!!",
-   "views": 90,
+   "views": 95,
    "likes": 0,
    "comments": 0,
    "statsAt": 1798722054009
@@ -11289,12 +11425,13 @@
    "id": "rYIs5vM0qfM",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/rYIs5vM0qfM",
-   "title": "Shorting just because you see a long upper wick? Check these 3 things first #LongUpperWick",
+   "title": "看到長上引線就做空？先看這 3 件事 #長上引線 #K線教學 #加密貨幣 #日內交易 #停損 #Shorts",
    "t": 1798532352000,
    "likes": 0,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 18
+   "views": 18,
+   "titleOk": 1
   },
   {
    "a": "sheep",
@@ -11416,12 +11553,13 @@
    "id": "vy1TiV9KSsc",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/vy1TiV9KSsc",
-   "title": "Want to be a Full-Time Trader from Home? Only One of These Three Candlesticks is a Buy—Pic",
+   "title": "想在家當全職交易員？這三根K棒只有一根能買，選錯一進場就被套 #K線 #shorts #高頻交易 #技術分析",
    "t": 1798527699662,
    "likes": 3,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 424
+   "views": 424,
+   "titleOk": 1
   },
   {
    "a": "sheep",
@@ -11528,12 +11666,13 @@
    "id": "G-xxgvdP07M",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/G-xxgvdP07M",
-   "title": "Buying the dip and losing money every time? Both charts are falling, but only one is a buy",
+   "title": "每次抄底都越抄越賠？兩張圖都在跌，只有一張能買，選錯就是在接刀子 #比特幣 #shorts",
    "t": 1798522292000,
    "likes": 2,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 235
+   "views": 235,
+   "titleOk": 1
   },
   {
    "a": "sniper",
@@ -11570,7 +11709,7 @@
    "likes": 7,
    "comments": null,
    "statsAt": 1798716669971,
-   "views": 535
+   "views": 536
   },
   {
    "a": "wuyo",
@@ -11590,12 +11729,13 @@
    "id": "VZ2M9mUIbxY",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/VZ2M9mUIbxY",
-   "title": "Buying the Breakout Just to Watch It Drop? Check This Before You Trade #CandlestickCharts ",
+   "title": "價格一衝過去就追，為什麼常常又掉回來？先看這根收完了沒 #K線 #新手教學 #Shorts",
    "t": 1798516837000,
    "likes": 8,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 115
+   "views": 115,
+   "titleOk": 1
   },
   {
    "a": "tong",
@@ -11698,18 +11838,19 @@
    "type": "yt_video",
    "t": 1798514481000,
    "url": "https://www.youtube.com/watch?v=0ZjokWbApUg",
-   "title": "Why Did I Get Liquidated When I Got the Direction Right? Calculate This Distance Before Us",
+   "title": "方向明明看對，為什麼還是爆倉？開槓桿之前先算這個距離",
    "likes": 5,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 134
+   "views": 134,
+   "titleOk": 1
   },
   {
    "a": "mojin",
    "id": "mp3AuXL68pg",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=mp3AuXL68pg",
-   "title": "[Crypto LIVE] The US has started a war, global markets enter a bear market!",
+   "title": "【加密LIVE直播】美國開戰了，全球市場迎來熊市!",
    "t": 1798513487662,
    "dur": 3443000,
    "approx": true,
@@ -11717,7 +11858,8 @@
    "likes": 5,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 127
+   "views": 127,
+   "titleOk": 1
   },
   {
    "a": "awei",
@@ -11803,7 +11945,7 @@
    "likes": 12,
    "comments": 0,
    "statsAt": 1798716669971,
-   "views": 322
+   "views": 323
   },
   {
    "a": "fx",
@@ -11811,11 +11953,12 @@
    "type": "yt_video",
    "t": 1798509070000,
    "url": "https://www.youtube.com/watch?v=mJDBZvJDprw",
-   "title": "How to Spot Fake Breakouts? 2 Strategies to Stop Guessing | Real Bitcoin Trading Examples:",
+   "title": "假突破怎麼看？2種做法，不用再猜真假｜比特幣真實行情做給你看，連賠3次之後，第4次直接噴出去",
    "likes": 10,
    "comments": 9,
    "statsAt": 1798716669971,
-   "views": 37
+   "views": 37,
+   "titleOk": 1
   },
   {
    "a": "sheep",
@@ -11886,7 +12029,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/zX3zqPBeBSY",
    "title": "均線有地心引力？你忘了階梯也在往上走 #技術分析 #trading #高頻交易 #技術分析 #指標",
-   "views": 101,
+   "views": 102,
    "t": 1798504222000,
    "likes": 1,
    "comments": 0,
@@ -12060,7 +12203,7 @@
    "likes": 4,
    "comments": 3,
    "statsAt": 1798716669971,
-   "views": 123
+   "views": 124
   },
   {
    "a": "fx",
@@ -12148,7 +12291,7 @@
    "likes": 1,
    "comments": 0,
    "statsAt": 1798718461308,
-   "views": 170
+   "views": 172
   },
   {
    "a": "snorlax",
@@ -12230,23 +12373,25 @@
    "type": "yt_video",
    "t": 1798464974000,
    "url": "https://www.youtube.com/watch?v=c6MmruDTuTk",
-   "title": "Bottom-Fishing Savior: Precision Entry Strategy Using KD + MACD + ATR",
+   "title": "抄底救星：KD+MACD+ATR，三合一精準進場策略",
    "likes": 9,
    "comments": 0,
    "statsAt": 1798718461308,
-   "views": 436
+   "views": 436,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "XZnu0RYMhY8",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/XZnu0RYMhY8",
-   "title": "Where Do You Set Your Stop-Loss: A, B, or C? Pick the Wrong Spot and Get Stopped Out Insta",
+   "title": "你的止損放 A、B 還是 C？放錯位置，價格跌一下就被打掉，5 秒選一個",
    "t": 1798464612000,
    "likes": 6,
    "comments": 0,
    "statsAt": 1798718461308,
-   "views": 627
+   "views": 627,
+   "titleOk": 1
   },
   {
    "a": "awei",
@@ -12375,12 +12520,13 @@
    "id": "LM9gaMeRQCA",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/LM9gaMeRQCA",
-   "title": "Why Do You Get Trapped Every Time You Enter a Trade? 3 Steps to a Perfect Entry—Most Peopl",
+   "title": "為什麼你一進場就被套？完美進場 3 步驟，很多人都少等了最後這一步",
    "t": 1798453836000,
    "likes": 8,
    "comments": 0,
    "statsAt": 1798693256282,
-   "views": 674
+   "views": 674,
+   "titleOk": 1
   },
   {
    "a": "meng",
@@ -12416,7 +12562,7 @@
    "likes": 13,
    "comments": 1,
    "statsAt": 1798693256282,
-   "views": 489
+   "views": 487
   },
   {
    "a": "wuyo",
@@ -12472,11 +12618,12 @@
    "type": "yt_video",
    "t": 1798450950000,
    "url": "https://www.youtube.com/watch?v=FSynltlydYg",
-   "title": "How Much Should You Risk Per Trade? Calculate Your Position Size in One Second | Beginner'",
+   "title": "倉位管理教學｜一個公式算出每筆該下多少，連虧也不爆倉｜新手教學 EP.05",
    "views": 76,
    "likes": 6,
    "comments": 0,
-   "statsAt": 1798694201527
+   "statsAt": 1798694201527,
+   "titleOk": 1
   },
   {
    "a": "weiting",
@@ -12509,7 +12656,7 @@
    "t": 1798448403000,
    "url": "https://www.youtube.com/watch?v=soj3gHExl04",
    "title": "小資金翻身到底容不容易？揭開「贏也走鐘、虧也走鐘」的殘酷死結與 500U 歸零真相",
-   "views": 118,
+   "views": 129,
    "likes": 1,
    "comments": 0,
    "statsAt": 1798699839964
@@ -12527,12 +12674,13 @@
    "id": "W_fxvsiX1QQ",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/W_fxvsiX1QQ",
-   "title": "Stopped Out and It Rallies 3 Minutes Later? Remember These 3 Stop-Loss Rules #Shorts",
+   "title": "停損完3分鐘，它就漲回去？停損先記這3句 #Shorts",
    "t": 1798445106000,
    "views": 792,
    "likes": 8,
    "comments": 0,
-   "statsAt": 1798694201527
+   "statsAt": 1798694201527,
+   "titleOk": 1
   },
   {
    "a": "mike",
@@ -12608,12 +12756,13 @@
    "id": "YTDQjJ8MMzQ",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/YTDQjJ8MMzQ",
-   "title": "What does a long lower wick on a candlestick mean: bullish or bearish? Check who pushed th",
+   "title": "K棒下面這條線這麼長，是要漲還是要跌？先看是誰推回來的 #K線 #新手教學 #Shorts",
    "t": 1798438619000,
    "views": 528,
    "likes": 7,
    "comments": 0,
-   "statsAt": 1798694201527
+   "statsAt": 1798694201527,
+   "titleOk": 1
   },
   {
    "a": "ppmo",
@@ -12622,7 +12771,7 @@
    "t": 1798438335000,
    "url": "https://www.youtube.com/watch?v=c_YgPW2Plro",
    "title": "斐波那契回撤怎麼抓？V型反轉進場、止損、出場五步驟（動畫教學）",
-   "views": 313,
+   "views": 337,
    "likes": 3,
    "comments": 0,
    "statsAt": 1798694201527
@@ -12655,7 +12804,7 @@
    "t": 1798435807000,
    "url": "https://www.youtube.com/watch?v=t2x3kft90EI",
    "title": "黃金交叉怎麼進場？新手用 5分K MACD 找進場點｜日內交易完整教學",
-   "views": 176,
+   "views": 181,
    "likes": 3,
    "comments": 0,
    "statsAt": 1798698807143
@@ -12678,12 +12827,13 @@
    "id": "YC-v6W9TYuI",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/YC-v6W9TYuI",
-   "title": "Understand Candlestick Charts in One Minute #cryptocurrency #stockmarket #trading",
+   "title": "一分鐘帶你認識K線  #加密貨幣 #美股 #trading",
    "t": 1798435265000,
    "views": 279,
    "likes": 6,
    "comments": 0,
-   "statsAt": 1798694201527
+   "statsAt": 1798694201527,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -12691,11 +12841,12 @@
    "type": "yt_video",
    "t": 1798434398000,
    "url": "https://www.youtube.com/watch?v=fdoH9GAWyHY",
-   "title": "Why Do Prices Drop When You Buy and Rise When You Sell? It’s Not Bad Luck, It’s the Wrong ",
+   "title": "為什麼你一買就跌、一賣就漲？不是運氣差，是買錯位置，3步驟教你看懂該在哪裡進場",
    "views": 51,
    "likes": 5,
    "comments": 2,
-   "statsAt": 1798671657636
+   "statsAt": 1798671657636,
+   "titleOk": 1
   },
   {
    "a": "kda",
@@ -12703,7 +12854,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/ChEDZ4M1ShI",
    "title": "💬 你有沒有剛追進去，突破就消失的經驗？ 留言 888，拿兩種收盤結果對照圖 📌 收藏這張圖，下次看到突然拉升，先確認這根收了沒",
-   "views": 780,
+   "views": 784,
    "t": 1798434392000,
    "likes": 14,
    "comments": 0,
@@ -12738,23 +12889,25 @@
    "type": "yt_video",
    "t": 1798433516000,
    "url": "https://www.youtube.com/watch?v=0pJp74PWzCM",
-   "title": "Stopped Out the Second You Enter? Why Your Stop-Loss Placement is the Problem",
+   "title": "止損一被掃，價格就往你看的方向走？問題出在你放的位置",
    "views": 96,
    "likes": 2,
    "comments": 2,
-   "statsAt": 1798671657636
+   "statsAt": 1798671657636,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "aUAQXBjztP8",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/aUAQXBjztP8",
-   "title": "Bought at the top again? Not every breakout is worth chasing: 3 signs of a fakeout to watc",
+   "title": "又追高被套？突破不是每次都能追，假突破的 3 個特徵，看完再決定要不要進場",
    "t": 1798432206000,
    "views": 147,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798671657636
+   "statsAt": 1798671657636,
+   "titleOk": 1
   },
   {
    "a": "wuyo",
@@ -13174,11 +13327,12 @@
    "t": 1798392699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=mgk7Yqz_KgI",
-   "title": "How to Use Moving Averages: Why Do Prices Drop on a Golden Cross and Rise on a Death Cross",
+   "title": "均線教學｜為什麼你看到金叉就買，一買就跌？只留2條均線，3個步驟看懂買點、賣點和止損",
    "views": 19,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798647520345
+   "statsAt": 1798647520345,
+   "titleOk": 1
   },
   {
    "a": "weiting",
@@ -13233,12 +13387,13 @@
    "id": "WlEPvNXyZIY",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/WlEPvNXyZIY",
-   "title": "Confused by all the red and green? Just learn to read this one candlestick first #Candlest",
+   "title": "滿滿的紅紅綠綠看不懂？先看懂這一根K棒就好 #K線 #新手教學 #shorts",
    "t": 1798384517000,
    "views": 576,
    "likes": 6,
    "comments": 0,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -13246,11 +13401,12 @@
    "type": "yt_video",
    "t": 1798383914000,
    "url": "https://www.youtube.com/watch?v=mG4_UFqGA7A",
-   "title": "Is a Bitcoin Rally a True Reversal? Don't Get Fooled by the Market—Check This Line First",
+   "title": "比特幣漲了就是反轉？別被市場騙了，先看這條線",
    "views": 118,
    "likes": 7,
    "comments": 2,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -13258,11 +13414,12 @@
    "type": "yt_video",
    "t": 1798383677000,
    "url": "https://www.youtube.com/watch?v=b3Hb7YXOf4s",
-   "title": "Got the Lines Right but Still Got Stopped Out? You Might Be Entering Too Early",
+   "title": "線畫對了還是被止損？你可能太早進場",
    "views": 143,
    "likes": 6,
    "comments": 2,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -13282,12 +13439,13 @@
    "id": "tk9zGXlDklA",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/tk9zGXlDklA",
-   "title": "Why Is Buffett Borrowing So Much Yen? The Shocking Truth Behind It #Buffett #Yen #Investin",
+   "title": "巴菲特為什麼狂借日圓？背後的驚人真相 #巴菲特 #日圓 #投資",
    "t": 1798381657000,
    "views": 574,
    "likes": 8,
    "comments": 0,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "sheep",
@@ -13572,7 +13730,7 @@
    "t": 1798362026000,
    "url": "https://www.youtube.com/watch?v=F1vEolc0OJE",
    "title": "進滿螢幕都是 OB 訂單塊難怪怎麼買怎麼虧！自創「俄羅斯套娃理論」一次打通多時框內外部結構",
-   "views": 241,
+   "views": 242,
    "likes": 1,
    "comments": 0,
    "statsAt": 1798699839964
@@ -13631,12 +13789,13 @@
    "id": "ZsHEYz7szrI",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/ZsHEYz7szrI",
-   "title": "Going Long on a Long Lower Shadow? Check These 3 Things First #Shorts",
+   "title": "看到長下引線就做多？先看這三件事 #Shorts",
    "t": 1798358611000,
    "views": 516,
    "likes": 4,
    "comments": 0,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "chien",
@@ -13705,11 +13864,12 @@
    "type": "yt_video",
    "t": 1798344039000,
    "url": "https://www.youtube.com/watch?v=UBnLeuVY7Qc",
-   "title": "Must-Read for Novice Traders: How to Overcome Emotional Trading? Solving These Two Common ",
+   "title": "新手交易員必修：如何克服情緒化做單？幫你解決這兩種症頭",
    "views": 91,
    "likes": 4,
    "comments": 0,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -13717,11 +13877,12 @@
    "type": "yt_video",
    "t": 1798344008000,
    "url": "https://www.youtube.com/watch?v=RADIEfRgbhw",
-   "title": "Why Do Your Lines Get Pierced? 4 Ways to Draw SNR",
+   "title": "為什麼你畫的線一碰就穿？SNR 四種畫法",
    "views": 113,
    "likes": 7,
    "comments": 6,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "awei",
@@ -13742,7 +13903,7 @@
    "t": 1798338600000,
    "url": "https://www.youtube.com/watch?v=c0x6Cx_cyrA",
    "title": "成交量怎麼看？看懂資金足跡，別再只看價格｜成交量教學",
-   "views": 143,
+   "views": 145,
    "likes": 6,
    "comments": 0,
    "statsAt": 1798650411285
@@ -13943,65 +14104,70 @@
    "id": "aBpJlV2fZ7s",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/aBpJlV2fZ7s",
-   "title": "Stop Loss Hit and Price Immediately Reverses? You're Just Handing Money to the Market by P",
+   "title": "止損剛打到，價格就馬上反轉？因為你放在這3個地方，等於直接送錢給市場",
    "t": 1798315200000,
    "approx": true,
    "views": 339,
    "likes": 7,
    "comments": 2,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "iwWGTVqvm8o",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/iwWGTVqvm8o",
-   "title": "Why do you always enter gap trades too early? Because you're only looking at the 1-hour ch",
+   "title": "缺口單為什麼老是太早進去？因為你只看1小時，沒看裡面的1分鐘，才會一直賠",
    "t": 1798315200000,
    "approx": true,
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "KPgioMd1FRk",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/KPgioMd1FRk",
-   "title": "Buying the dip at the gap is why you keep getting stopped out! Don't enter a trade until y",
+   "title": "價格一回到缺口你就買，難怪每次都打到止損！這10種K棒沒出現，千萬不要進場",
    "t": 1798315200000,
    "approx": true,
    "views": 626,
    "likes": 17,
    "comments": 2,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "3is7mQ5R9dU",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/3is7mQ5R9dU",
-   "title": "The US Hiked Rates Again! Why Your Wallet Will Be the Next to Suffer—Mortgages and Bitcoin",
+   "title": "美國又升息了！為什麼下一個痛的是你的錢包？房貸、比特幣一次講到懂",
    "t": 1798315200000,
    "approx": true,
    "views": 1000,
    "likes": 5,
    "comments": 2,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "RyiItW_Oow4",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/RyiItW_Oow4",
-   "title": "Why Does It Skyrocket Every Time You Short? Because You Shorted at the Bottom! Always Draw",
+   "title": "為什麼你一做空它就噴？因為你剛好空在最低點！做單前先畫出「昨天的箱子」",
    "t": 1798315200000,
    "approx": true,
    "views": 1100,
    "likes": 23,
    "comments": 2,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "tong",
@@ -14345,11 +14511,12 @@
    "type": "yt_video",
    "t": 1798257610000,
    "url": "https://www.youtube.com/watch?v=2sPPoUq7bME",
-   "title": "Charts Full of Lines but Still Can't Enter a Trade? Watch How Price Reacts to the Lines Fi",
+   "title": "圖上畫滿線，還是不會進場？先看碰到線之後的反應",
    "views": 184,
    "likes": 7,
    "comments": 2,
-   "statsAt": 1798650411285
+   "statsAt": 1798650411285,
+   "titleOk": 1
   },
   {
    "a": "chris",
@@ -14470,12 +14637,13 @@
    "id": "tS64FbXNOXs",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/tS64FbXNOXs",
-   "title": "Red Means Up in Taiwan Stocks, Green Means Up in Crypto? Master Candlesticks in Lesson 1 #",
+   "title": "台股紅漲、幣圈綠漲？新手第一課就搞懂K棒 #Shorts #高頻交易",
    "t": 1798243237000,
    "views": 178,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "mike",
@@ -14676,26 +14844,28 @@
    "id": "U5iPxWQjP0Q",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/U5iPxWQjP0Q",
-   "title": "Why You Always Get Stopped Out When Going Long—Only to Watch It Moon: You're Missing These",
+   "title": "為什麼你每次做多都止損，止損完它才漲？因為你少看了這3根K棒",
    "t": 1798228800000,
    "approx": true,
    "views": 1100,
    "likes": 22,
    "comments": 2,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "eI_0LZAMI5I",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/eI_0LZAMI5I",
-   "title": "Misreading this one could cost you a car! Two K-line bars look exactly the same, so why is",
+   "title": "看錯這1根可能賠掉一台車！兩根K棒長得一模一樣，為什麼一根能做、一根追進去就被套？",
    "t": 1798228800000,
    "approx": true,
    "views": 1300,
    "likes": 15,
    "comments": 2,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "tong",
@@ -14767,39 +14937,42 @@
    "id": "5FObHs5NCtE",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/5FObHs5NCtE",
-   "title": "Why Trading Always Goes Against Human Instinct: The Key to Selling High and Buying Low | T",
+   "title": "交易為什麼總是反人性？高空低多的關鍵｜新手學交易 #shorts #比特幣 #交易心態",
    "t": 1798228800000,
    "approx": true,
    "views": 88,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "mike",
    "id": "r8KezyVDKXU",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/r8KezyVDKXU",
-   "title": "Ask Yourself This Before You Start Trading! How to Determine Long/Short｜Trading for Beginn",
+   "title": "畫完圖之後先問自己這一題！多空怎麼判斷｜新手學交易 #shorts #比特幣 #技術分析",
    "t": 1798228800000,
    "approx": true,
    "views": 214,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "mike",
    "id": "9Yilp1U3gBE",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/9Yilp1U3gBE",
-   "title": "What Happens When Support Breaks? How to Draw Vacuum Zones | Trading for Beginners #shorts",
+   "title": "支撐被跌破會變成什麼？真空區怎麼畫｜新手學交易 #shorts #比特幣 #支撐壓力",
    "t": 1798228800000,
    "approx": true,
    "views": 127,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "awei",
@@ -15068,11 +15241,12 @@
    "t": 1798219899662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=xmTv1aox97o",
-   "title": "How to Distinguish Between Trends and Consolidation? Why You Get Stopped Out Every Time—3 ",
+   "title": "為什麼你一買就跌、一止損就漲？因為你分不清現在是趨勢還是盤整，3個步驟教你判斷｜K線教學",
    "views": 20,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -15081,11 +15255,12 @@
    "t": 1798219899662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=Ls2TKuaxx8Y",
-   "title": "Why You Lose Money Watching the Charts for 10 Hours While Pros Log Off in 2—It’s All About",
+   "title": "為什麼你盯盤10小時還賠錢，別人看2小時就關電腦？差在他知道主力幾點動手｜交易時間教學",
    "views": 38,
    "likes": 3,
    "comments": 1,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "justin",
@@ -15154,36 +15329,39 @@
    "id": "aVERU7JALis",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/aVERU7JALis",
-   "title": "Why Do You Always Trade Against the Trend? 3 Market Structures Explained | Beginner Tradin",
+   "title": "為什麼你總是做反方向？3 種市場結構一次看懂｜新手學交易 #shorts #比特幣 #市場結構",
    "t": 1798198384000,
    "views": 147,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "mike",
    "id": "CrrndFVAct8",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/CrrndFVAct8",
-   "title": "Does a Wick Break Support? Only Trust the Close | Trading for Beginners #shorts #bitcoin #",
+   "title": "K 線往下刺算跌破嗎？跌破支撐要看收盤｜新手學交易 #shorts #比特幣 #市場結構",
    "t": 1798198302000,
    "views": 102,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "mike",
    "id": "RychzVf-Obc",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/RychzVf-Obc",
-   "title": "Should You Buy When Bitcoin Hits a New High? A Market Structure Quiz for Beginners | Tradi",
+   "title": "比特幣創新高就能追嗎？考你一題市場結構｜新手學交易 #shorts #比特幣 #市場結構",
    "t": 1798198219000,
    "views": 214,
    "likes": 4,
    "comments": 1,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "chien",
@@ -15202,24 +15380,26 @@
    "id": "JjxwqTRixTw",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/JjxwqTRixTw",
-   "title": "Someone Says Bitcoin Has Turned Bearish? Ask Them This First｜Trading for Beginners #shorts",
+   "title": "有人說比特幣轉空了？先問他這句話｜新手學交易 #shorts #比特幣 #市場結構",
    "t": 1798198134000,
    "views": 196,
    "likes": 3,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "mike",
    "id": "us5olTv7y2w",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/us5olTv7y2w",
-   "title": "3 Common Mistakes Beginners Make When Reading Charts, How Many Are You Guilty Of? | Tradin",
+   "title": "新手看盤最常犯的 3 個錯，你中了幾個？｜新手學交易 #shorts #比特幣 #市場結構",
    "t": 1798198048000,
    "views": 335,
    "likes": 3,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "meng",
@@ -15239,11 +15419,12 @@
    "type": "yt_video",
    "t": 1798192815000,
    "url": "https://www.youtube.com/watch?v=pPz82dl9dtY",
-   "title": "[Retail Trader's Savior] How to Turn Losses Around and Precisely Capture Breakouts Using T",
+   "title": "【散戶救星】如何從虧損中翻身，利用成交動能精準抓住突破行情",
    "views": 79,
    "likes": 9,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "snorlax",
@@ -15302,7 +15483,7 @@
    "id": "DphPxiRJ6xA",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=DphPxiRJ6xA",
-   "title": "[LIVE] Christmas Giveaway! Draw Draw Draw Draw!! #DayTrading #btc #eth #TechnicalAnalysis ",
+   "title": "[LIVE] 聖誕抽獎 抽抽抽抽！！#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1798166765662,
    "dur": 4565000,
    "approx": true,
@@ -15310,7 +15491,8 @@
    "views": 459,
    "likes": 43,
    "comments": 0,
-   "statsAt": 1798651150223
+   "statsAt": 1798651150223,
+   "titleOk": 1
   },
   {
    "a": "tong",
@@ -15597,39 +15779,42 @@
    "id": "wmkUofI3IbQ",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/wmkUofI3IbQ",
-   "title": "Always Guessing Your Entry Points? Learn to Read This One Candlestick First",
+   "title": "進場老是用猜的？先學會看這一根K棒",
    "t": 1798142400000,
    "approx": true,
    "views": 1000,
    "likes": 14,
    "comments": 1,
-   "statsAt": 1798651468760
+   "statsAt": 1798651468760,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "xfIbkGIUBUs",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/xfIbkGIUBUs",
-   "title": "How Many of These 5 K-Line Signals Do You Recognize? Get One Wrong and You Could Get Stuck",
+   "title": "這5種K棒訊號你認得幾個？認錯一個就可能被套",
    "t": 1798142400000,
    "approx": true,
    "views": 1200,
    "likes": 18,
    "comments": 0,
-   "statsAt": 1798651468760
+   "statsAt": 1798651468760,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "HAcgwPdDWlk",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/HAcgwPdDWlk",
-   "title": "3 Seconds to Choose: Long or Short? See If You’re Right",
+   "title": "給你3秒，做多還是做空？先選再看你對不對",
    "t": 1798142400000,
    "approx": true,
    "views": 741,
    "likes": 9,
    "comments": 1,
-   "statsAt": 1798651468760
+   "statsAt": 1798651468760,
+   "titleOk": 1
   },
   {
    "a": "chien",
@@ -15909,7 +16094,7 @@
    "url": "https://www.youtube.com/shorts/xNJQnZd72Ds",
    "title": "跌破缺口!!你要走還是要等",
    "t": 1798136261000,
-   "views": 257,
+   "views": 256,
    "likes": 0,
    "comments": 0,
    "statsAt": 1798651468760
@@ -15986,11 +16171,12 @@
    "t": 1798133499662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=SI7MNW5Dw44",
-   "title": "How to Draw Order Blocks? 3 Steps to Identify Institutional Demand Zones and Stop Guessing",
+   "title": "為什麼你每次抄底，都抄在半山腰？3個步驟畫出訂單塊，看懂大戶真正買在哪裡｜訂單塊教學",
    "views": 46,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798651468760
+   "statsAt": 1798651468760,
+   "titleOk": 1
   },
   {
    "a": "chien",
@@ -16087,7 +16273,7 @@
    "t": 1798108781000,
    "url": "https://www.youtube.com/watch?v=Lhcd1OyLihQ",
    "title": "RSI指標策略 順勢進場 RSI 站上 50 就做多？難怪你一直停損｜先看日線再進場！",
-   "views": 169,
+   "views": 170,
    "likes": 3,
    "comments": 0,
    "statsAt": 1798651468760
@@ -16749,11 +16935,12 @@
    "type": "yt_video",
    "t": 1798020010000,
    "url": "https://www.youtube.com/watch?v=7xtp_wl9kzg",
-   "title": "[Crucial] The Fatal Key to Breakout Trading: Slow Build-up vs. Sudden Spikes",
+   "title": "【關鍵】突破交易的致命關鍵：慢吞吞 vs. 急漲的結局",
    "views": 184,
    "likes": 9,
    "comments": 4,
-   "statsAt": 1798651468760
+   "statsAt": 1798651468760,
+   "titleOk": 1
   },
   {
    "a": "mike",
@@ -16790,7 +16977,7 @@
    "id": "o0wtxl6yee0",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=o0wtxl6yee0",
-   "title": "[LIVE] CRASH CRASH CRASH!!! #daytrading #btc #eth #technicalanalysis #smc #snr #crypto #cr",
+   "title": "[LIVE] 崩崩崩！！！#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1797994062662,
    "dur": 4468000,
    "approx": true,
@@ -16798,7 +16985,8 @@
    "views": 254,
    "likes": 11,
    "comments": 0,
-   "statsAt": 1798651468760
+   "statsAt": 1798651468760,
+   "titleOk": 1
   },
   {
    "a": "meng",
@@ -17095,7 +17283,7 @@
    "id": "fROpubJoCaU",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=fROpubJoCaU",
-   "title": "[LIVE] RAID RAID!!! #daytrading #btc #eth #technicalanalysis #smc #snr #crypto #cryptocurr",
+   "title": "[LIVE] 突襲突襲！！！#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1797905887662,
    "dur": 6243000,
    "approx": true,
@@ -17103,7 +17291,8 @@
    "views": 622,
    "likes": 15,
    "comments": 0,
-   "statsAt": 1798651754117
+   "statsAt": 1798651754117,
+   "titleOk": 1
   },
   {
    "a": "awei",
@@ -17339,11 +17528,12 @@
    "t": 1797874299662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=eftAQhwFZdI",
-   "title": "[The False Breakout Savior] Stop Getting Tricked! Decoding the \"Fakeouts\" Market Makers Lo",
+   "title": "【假突破救星】別再被騙了！破解主力最愛用的「假突破」手法，高手分享按照這四步做抓到真突破",
    "views": 179,
    "likes": 8,
    "comments": 2,
-   "statsAt": 1798651754117
+   "statsAt": 1798651754117,
+   "titleOk": 1
   },
   {
    "a": "chien",
@@ -17421,7 +17611,7 @@
    "id": "cp7K6TiGKFY",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=cp7K6TiGKFY",
-   "title": "[LIVE] Weekly Lower Wick Forming? #daytrading #btc #eth #technicalanalysis #smc #snr #cryp",
+   "title": "[LIVE] 周下影線形成？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1797819466662,
    "dur": 6264000,
    "approx": true,
@@ -17429,7 +17619,8 @@
    "views": 283,
    "likes": 11,
    "comments": 0,
-   "statsAt": 1798651754117
+   "statsAt": 1798651754117,
+   "titleOk": 1
   },
   {
    "a": "meng",
@@ -17888,11 +18079,12 @@
    "t": 1797701499662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=NzA4OQa4cHI",
-   "title": "How to Trade Short-Term with Market Structure? Tired of Waiting 4 Hours and Messing Up 15-",
+   "title": "市場結構怎麼做短線？4小時等太久、15分鐘又亂做，教你日線看方向、15分鐘找進場",
    "views": 65,
    "likes": 5,
    "comments": 1,
-   "statsAt": 1798651754117
+   "statsAt": 1798651754117,
+   "titleOk": 1
   },
   {
    "a": "sniper",
@@ -17937,7 +18129,8 @@
    "views": 127,
    "likes": 7,
    "comments": 0,
-   "statsAt": 1798651754117
+   "statsAt": 1798651754117,
+   "titleOk": 1
   },
   {
    "a": "chris",
@@ -18002,11 +18195,12 @@
    "t": 1797628214267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=ot-t0eXZreM",
-   "title": "Buying at the Top Every Time? 3 Steps to Drawing Support and Resistance",
+   "title": "一追就買在最高點？支撐壓力三步驟畫法",
    "views": 209,
    "likes": 8,
    "comments": 4,
-   "statsAt": 1798651848198
+   "statsAt": 1798651848198,
+   "titleOk": 1
   },
   {
    "a": "mike",
@@ -18202,11 +18396,12 @@
    "t": 1797615099662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=NjCn--g96M4",
-   "title": "Why You Always Lose Money: Relying Only on RSI During This Crash Will Be Disastrous! Which",
+   "title": "為什麼你總是賠錢？這波下跌只看RSI一定會很慘！市場暴跌你是哪種人?",
    "views": 153,
    "likes": 6,
    "comments": 2,
-   "statsAt": 1798651848198
+   "statsAt": 1798651848198,
+   "titleOk": 1
   },
   {
    "a": "sheep",
@@ -18286,7 +18481,7 @@
    "id": "N2m9p0akWUU",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=N2m9p0akWUU",
-   "title": "[LIVE] Bull market back? Or a bottom reversal? Taiwan stocks hit a golden right foot! Give",
+   "title": "【直播】牛回? 破底翻? 台股打出黃金右腳!  給我兩條線帶你學會交易!",
    "t": 1797562074662,
    "dur": 4456000,
    "approx": true,
@@ -18294,14 +18489,15 @@
    "views": 278,
    "likes": 9,
    "comments": 0,
-   "statsAt": 1798651848198
+   "statsAt": 1798651848198,
+   "titleOk": 1
   },
   {
    "a": "fly",
    "id": "R0Ue7p6WMOM",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=R0Ue7p6WMOM",
-   "title": "[LIVE] Friday Market Update!! #DayTrading #btc #eth #TechnicalAnalysis #smc #snr #crypto #",
+   "title": "[LIVE] 週五行情！！#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1797561910662,
    "dur": 4620000,
    "approx": true,
@@ -18309,7 +18505,8 @@
    "views": 241,
    "likes": 15,
    "comments": 0,
-   "statsAt": 1798651848198
+   "statsAt": 1798651848198,
+   "titleOk": 1
   },
   {
    "a": "david",
@@ -18691,7 +18888,7 @@
    "id": "cVA6dfs6oQ4",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=cVA6dfs6oQ4",
-   "title": "[LIVE] VVVVV Pivot??? #DayTrading #btc #eth #TechnicalAnalysis #smc #snr #crypto #cryptocu",
+   "title": "[LIVE] vvvvv轉？？？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1797473519662,
    "dur": 6611000,
    "approx": true,
@@ -18699,7 +18896,8 @@
    "views": 372,
    "likes": 16,
    "comments": 0,
-   "statsAt": 1798651848198
+   "statsAt": 1798651848198,
+   "titleOk": 1
   },
   {
    "a": "david",
@@ -19019,11 +19217,12 @@
    "t": 1797442299662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=XaeYSJaNGe8",
-   "title": "Why You Always Trade in the Wrong Direction: You Don't Understand Market Structure—BOS and",
+   "title": "為什麼你做多就跌、做空就漲？方向老是做反，是因為沒看懂市場結構｜BOS、CHoCH 教學",
    "views": 32,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798652107660
+   "statsAt": 1798652107660,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -19032,11 +19231,12 @@
    "t": 1797442299662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=-qCqc1LKAPk",
-   "title": "[RSI Trading Strategy] A Must-Watch Before You Buy the Dip! Boost Your Win Rate by Adding ",
+   "title": "【RSI指標實戰】想抄底必看！RSI相對強弱指標加上這個條件，勝率大幅提升!",
    "views": 203,
    "likes": 3,
    "comments": 0,
-   "statsAt": 1798652107660
+   "statsAt": 1798652107660,
+   "titleOk": 1
   },
   {
    "a": "sheep",
@@ -19475,7 +19675,7 @@
    "approx": true,
    "url": "https://www.youtube.com/watch?v=OtZWHWpcMlI",
    "title": "EP01 交易裸k基礎",
-   "views": 170,
+   "views": 171,
    "likes": 5,
    "comments": 1,
    "statsAt": 1798699839964
@@ -19651,7 +19851,7 @@
    "id": "xqsvUYAAun8",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=xqsvUYAAun8",
-   "title": "🚨Crypto Live🚨 FOMC Showdown || Cryptocurrency || US Stocks || Gold || Live || Bitcoin",
+   "title": "🚨加密直播中🚨 決戰FOMC  || 加密貨幣 || 美股|| 黃金|| 直播 || Bitcoin",
    "t": 1797131984662,
    "dur": 2546000,
    "approx": true,
@@ -19659,7 +19859,8 @@
    "views": 112,
    "likes": 15,
    "comments": 0,
-   "statsAt": 1798652107660
+   "statsAt": 1798652107660,
+   "titleOk": 1
   },
   {
    "a": "ppmo",
@@ -19726,7 +19927,7 @@
    "id": "LvX7TwWcdWE",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=LvX7TwWcdWE",
-   "title": "[LIVE] Is it going down? #daytrading #btc #eth #technicalanalysis #smc #snr #crypto #crypt",
+   "title": "[LIVE] 下去嗎？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1797129335662,
    "dur": 5195000,
    "approx": true,
@@ -19734,7 +19935,8 @@
    "views": 258,
    "likes": 13,
    "comments": 0,
-   "statsAt": 1798652107660
+   "statsAt": 1798652107660,
+   "titleOk": 1
   },
   {
    "a": "meng",
@@ -19816,7 +20018,7 @@
    "id": "DNQL4RZUCYU",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=DNQL4RZUCYU",
-   "title": "[LIVE] Bounce or Reversal? #DayTrading #btc #eth #TechnicalAnalysis #smc #snr #crypto #cry",
+   "title": "[LIVE] 反彈還是反轉？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1797127722662,
    "dur": 6808000,
    "approx": true,
@@ -19824,7 +20026,8 @@
    "views": 212,
    "likes": 11,
    "comments": 0,
-   "statsAt": 1798652107660
+   "statsAt": 1798652107660,
+   "titleOk": 1
   },
   {
    "a": "awei",
@@ -19876,7 +20079,7 @@
    "id": "d1YeX3YZNMI",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=d1YeX3YZNMI",
-   "title": "[LIVE] Still falling? #DayTrading #btc #eth #TechnicalAnalysis #smc #snr #crypto #cryptocu",
+   "title": "[LIVE] 繼續落？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1797127528662,
    "dur": 7002000,
    "approx": true,
@@ -19884,7 +20087,8 @@
    "views": 295,
    "likes": 15,
    "comments": 0,
-   "statsAt": 1798652107660
+   "statsAt": 1798652107660,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -19899,7 +20103,8 @@
    "views": 107,
    "likes": 14,
    "comments": 0,
-   "statsAt": 1798652107660
+   "statsAt": 1798652107660,
+   "titleOk": 1
   },
   {
    "a": "snorlax",
@@ -20570,7 +20775,7 @@
    "approx": true,
    "url": "https://www.youtube.com/watch?v=_lODpp6f9H4",
    "title": "不是每條線都值得做！線被實體穿過就作廢｜SNR新手入門 EP3",
-   "views": 173,
+   "views": 174,
    "likes": 14,
    "comments": 2,
    "statsAt": 1798653383489
@@ -20609,7 +20814,7 @@
    "approx": true,
    "url": "https://www.youtube.com/watch?v=rIz_CvV04Po",
    "title": "為什麼你的單總是賺了又吐回去？因為你把逆勢單當順勢單在抱",
-   "views": 832,
+   "views": 835,
    "likes": 17,
    "comments": 6,
    "statsAt": 1798653383489
@@ -20686,11 +20891,12 @@
    "t": 1797109814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=XSFpMrap5Ks",
-   "title": "Buy and It Drops, Sell and It Rallies? How to Spot Trends Using Highs and Lows",
+   "title": "一買就跌、一賣就漲？先用高低點看懂趨勢",
    "views": 144,
    "likes": 11,
    "comments": 8,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -20699,11 +20905,12 @@
    "t": 1797109814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=Hvaa6RzW9_k",
-   "title": "Seeing a Bullish or Bearish Candle Means a Reversal? Understanding Engulfing, Harami, and ",
+   "title": "看到一紅一綠就是反轉？先認識吞沒、孕線、三連陽",
    "views": 176,
    "likes": 11,
    "comments": 6,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "mike",
@@ -20723,26 +20930,28 @@
    "id": "Br3dZdEj_6c",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/Br3dZdEj_6c",
-   "title": "Is Bitcoin Actually Safe? Uncovering the Truth Hackers Won't Tell You 😨 #Bitcoin #Cryptoc",
+   "title": "比特幣真的安全嗎？揭開駭客不敢說的真相 😨 #比特幣 #加密貨幣 #投資",
    "t": 1797105600000,
    "approx": true,
    "views": 116,
    "likes": 3,
    "comments": 0,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "Ls8lBSkJpjc",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/Ls8lBSkJpjc",
-   "title": "Buffett: The Dumbest Stock I Ever Bought #Buffett #Finance #ValueInvesting #StockMarket #C",
+   "title": "巴菲特：我買過的最蠢的一次股票 #巴菲特 #財經 #價值投資 #股票知識 #認知思維",
    "views": 6500,
    "t": 1797105600000,
    "approx": true,
    "likes": 41,
    "comments": 1,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -20855,11 +21064,12 @@
    "t": 1797096699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=6Z-mkAskmIE",
-   "title": "How to use order blocks? Why do you chase after a big bullish candlestick and get trapped ",
+   "title": "為什麼看到大陽線就追，一追就被套？訂單塊完整教學，從畫法、進場到止損出場一支影片學完",
    "views": 18,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -20868,11 +21078,12 @@
    "t": 1797096699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=3MYPg8qE5BU",
-   "title": "FVG vs. Order Blocks: Why You Keep Entering at the Wrong Spot—Two Entry Points Explained",
+   "title": "為什麼你老是進錯位置？FVG 跟訂單塊差在哪，兩個進場點一次看懂｜FVG 教學",
    "views": 23,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -20881,11 +21092,12 @@
    "t": 1797096699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=-t89d2kSpuA",
-   "title": "Why You Keep Getting Stopped Out on Intraday Trades: You're Using Fake Order Blocks—How to",
+   "title": "當沖為什麼老是先打掉你的止損，才往你要的方向走？因為你畫到假的訂單塊，看成交量就能過濾",
    "views": 32,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -20894,11 +21106,12 @@
    "t": 1797096699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=Pn0W6n4THlY",
-   "title": "Why Your Order Blocks Keep Getting Breached: You’re Trading Against the Trend—Here’s How t",
+   "title": "為什麼你一買就被打穿？因為你一直逆著趨勢接，順著方向的進場位置要這樣找｜訂單塊教學",
    "views": 32,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -20907,11 +21120,12 @@
    "t": 1797096699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=kLt3MIYLC3g",
-   "title": "What Are Breaker Blocks? Why Do You Keep Getting Stopped Out by Fakeouts? That Position Mi",
+   "title": "為什麼你老是被假突破洗出場？被洗掉的那個位置，可能才是真正的進場點｜破壞塊教學",
    "views": 19,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -20933,11 +21147,12 @@
    "t": 1797096699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=T5NE49mhkig",
-   "title": "How to Use Moving Averages and EMA? Why Do You Keep Getting Whipsawed Buying Golden Crosse",
+   "title": "均線 EMA 完整教學｜為什麼金叉就買、跌破就賣，一直被洗？從看懂趨勢到短線進場一次學會",
    "views": 33,
    "likes": 1,
    "comments": 1,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -20946,11 +21161,12 @@
    "t": 1797096699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=y8hpXJ5F4J8",
-   "title": "[Liquidation Savior] Sharing the One Rule Pros Follow That Helped Me Start Profiting",
+   "title": "【爆倉救星】分享高手轉變執行的一條規則，也是我開始賺錢的起點",
    "views": 2100,
    "likes": 30,
    "comments": 15,
-   "statsAt": 1798653383489
+   "statsAt": 1798653383489,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -20959,11 +21175,12 @@
    "t": 1797096699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=WbGMenpfFD8",
-   "title": "Moving Averages Masterclass: How to Identify Trends, Find Entries, and Set Stop-Losses—All",
+   "title": "均線完整教學：看方向、找進場、設停損，40 分鐘一次學會",
    "views": 445,
    "likes": 19,
    "comments": 16,
-   "statsAt": 1798653653697
+   "statsAt": 1798653653697,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -20972,11 +21189,12 @@
    "t": 1797096699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=Gcd36J0hK40",
-   "title": "[Lifesaver for 9-to-5ers] A follower said trading is too hard, so I’m teaching beginners u",
+   "title": "【上班族救星】群友說交易太難，我決定把新手交易教到你會，每天賺到100U",
    "views": 780,
    "likes": 16,
    "comments": 14,
-   "statsAt": 1798653653697
+   "statsAt": 1798653653697,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -20985,11 +21203,12 @@
    "t": 1797096699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=oRXpbTG-G_4",
-   "title": "[Short-Term Moving Average Strategy Backtest] Testing the EMA Strategy on Bitcoin: Boost Y",
+   "title": "【短線均線策略回測】短線EMA均線比特幣的實測，加上這條件大幅提升盈虧比!｜均線短線EP2",
    "views": 186,
    "likes": 9,
    "comments": 2,
-   "statsAt": 1798653653697
+   "statsAt": 1798653653697,
+   "titleOk": 1
   },
   {
    "a": "sheep",
@@ -21110,26 +21329,28 @@
    "id": "bj82rwypO98",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/bj82rwypO98",
-   "title": "Want consistent profits? Learn this \"moving average retracement\" technique first. #trading",
+   "title": "想要穩定獲利？先學會這招「均線回調」 #交易策略 #財富自由 #投資",
    "views": 281,
    "t": 1797019200000,
    "approx": true,
    "likes": 5,
    "comments": 0,
-   "statsAt": 1798653653697
+   "statsAt": 1798653653697,
+   "titleOk": 1
   },
   {
    "a": "mojin",
    "id": "EL4JBYID-pY",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/EL4JBYID-pY",
-   "title": "Do Golden Crosses and Death Crosses Actually Work? Revealing Four Consecutive Losses #Movi",
+   "title": "均現金叉死叉真的有用？連虧四次大公開 #均線 #比特幣 #投資",
    "views": 159,
    "t": 1797019200000,
    "approx": true,
    "likes": 5,
    "comments": 0,
-   "statsAt": 1798653653697
+   "statsAt": 1798653653697,
+   "titleOk": 1
   },
   {
    "a": "sheep",
@@ -21150,7 +21371,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/IEWA2MPOOyU",
    "title": "四小時K線拆半：盤整與方向預測 📊📈",
-   "views": 363,
+   "views": 364,
    "t": 1797019200000,
    "approx": true,
    "likes": 5,
@@ -21292,39 +21513,42 @@
    "id": "w2moo3o3FWA",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/w2moo3o3FWA",
-   "title": "Why did the Hong Kong government spend 118 billion HKD on stocks when Soros shorted Hong K",
+   "title": "索羅斯做空香港，港府為什麼拿1180億港元買股票？1998香港金融保衛戰",
    "views": 75,
    "t": 1796932800000,
    "approx": true,
    "likes": 1,
    "comments": null,
-   "statsAt": 1798653653697
+   "statsAt": 1798653653697,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "XhzcwW4x_cE",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/XhzcwW4x_cE",
-   "title": "The 5 Most Out-of-Control Moments in Trading History—How Many Do You Know?",
+   "title": "交易史上最瘋狂的5次失控，你知道幾個？",
    "views": 12,
    "t": 1796932800000,
    "approx": true,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798653653697
+   "statsAt": 1798653653697,
+   "titleOk": 1
   },
   {
    "a": "fx",
    "id": "zYa5h9WrlTw",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/zYa5h9WrlTw",
-   "title": "The Greatest Trading Battles in History: Which One Takes the Top Spot for You?",
+   "title": "交易史上的封神之戰，哪一場才是你心裡的第一名？",
    "views": 489,
    "t": 1796932800000,
    "approx": true,
    "likes": 4,
    "comments": 0,
-   "statsAt": 1798653653697
+   "statsAt": 1798653653697,
+   "titleOk": 1
   },
   {
    "a": "justin",
@@ -21906,7 +22130,7 @@
    "id": "i8CNiKnGZAY",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=i8CNiKnGZAY",
-   "title": "🚨Crypto Live🚨 Is it time to buy the dip? analysis || Cryptocurrency || US Stocks || Gold",
+   "title": "🚨加密直播中🚨 分析可以抄底了嗎?   || 加密貨幣 || 美股|| 黃金|| 直播 || Bitcoin",
    "t": 1796528846662,
    "dur": 884000,
    "approx": true,
@@ -21914,7 +22138,8 @@
    "views": 157,
    "likes": 4,
    "comments": 0,
-   "statsAt": 1798653653697
+   "statsAt": 1798653653697,
+   "titleOk": 1
   },
   {
    "a": "snorlax",
@@ -21951,7 +22176,7 @@
    "id": "GPxLYK6h73M",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=GPxLYK6h73M",
-   "title": "[LIVE] Reversal incoming? Is the bottom in? #daytrading #btc #eth #technicalanalysis #smc ",
+   "title": "[LIVE] 準備反轉？底部出現？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1796523986662,
    "dur": 5744000,
    "approx": true,
@@ -21959,7 +22184,8 @@
    "views": 385,
    "likes": 17,
    "comments": 2,
-   "statsAt": 1798653653697
+   "statsAt": 1798653653697,
+   "titleOk": 1
   },
   {
    "a": "snorlax",
@@ -22056,7 +22282,7 @@
    "id": "xdydkDjjI5o",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=xdydkDjjI5o",
-   "title": "[LIVE] Let whoever wants to trade this garbage market do it! #daytrading #btc #eth #techni",
+   "title": "[LIVE] 鬼盤誰愛做誰做！#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1796523042662,
    "dur": 6688000,
    "approx": true,
@@ -22064,22 +22290,24 @@
    "views": 329,
    "likes": 11,
    "comments": 0,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "mojin",
    "id": "bv6krvRr_Zk",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=bv6krvRr_Zk",
-   "title": "🚨 Crypto Live 🚨 Analysis: Is it time to buy the dip? || Cryptocurrency || US Stocks || G",
+   "title": "🚨加密直播中🚨 分析可以抄底了嗎?   || 加密貨幣 || 美股|| 黃金|| 直播 || Bitcoin",
    "t": 1796523021662,
    "dur": 6709000,
    "approx": true,
    "rough": true,
-   "views": 762,
+   "views": 763,
    "likes": 15,
    "comments": 0,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "tong",
@@ -22101,7 +22329,7 @@
    "id": "akKiQeHDXtc",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=akKiQeHDXtc",
-   "title": "[LIVE] Non-Farm Payrolls Market Alert, Pay Attention!!! #DayTrading #btc #eth #TechnicalAn",
+   "title": "[LIVE] 非農行情 注意注意！！！#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1796522816662,
    "dur": 6914000,
    "approx": true,
@@ -22109,7 +22337,8 @@
    "views": 313,
    "likes": 15,
    "comments": 0,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "snorlax",
@@ -22703,11 +22932,12 @@
    "t": 1796505014267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=SywPTgvHimI",
-   "title": "Confused by all the red and green on your screen? Start by learning how to read a single c",
+   "title": "滿螢幕紅紅綠綠看不懂？先學會看一根 K 棒",
    "views": 263,
    "likes": 37,
    "comments": 156,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -22716,11 +22946,12 @@
    "t": 1796505014267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=GU-WQsGO7Ts",
-   "title": "Stop Thinking Like a Retail Trader: Blindly Shorting Every Drop? Learn to Spot Bullish Rev",
+   "title": "打破韭菜思維：看到下跌就盲目追空？教你用「量能強度對比」看懂 3 根吞回緩跌的翻多訊號！",
    "views": 210,
    "likes": 9,
    "comments": 5,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "mike",
@@ -22794,11 +23025,12 @@
    "t": 1796491899662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=MUwF3-SZ0qg",
-   "title": "Why You Keep Getting Stopped Out Despite Drawing So Many Order Blocks: You’re Missing Volu",
+   "title": "為什麼支撐畫了一堆，價格還是直接跌穿？因為你少看了成交量，有效的訂單塊這樣找｜訂單塊教學",
    "views": 55,
    "likes": 3,
    "comments": 0,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -22820,11 +23052,12 @@
    "t": 1796491899662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=nSBEpySjbMQ",
-   "title": "Why Do You Get Stopped Out Even When You're Right? Because You’re Chasing the Peak: How to",
+   "title": "為什麼看對方向還是被止損？因為你追在最高點，教你用均線等回踩再進場｜EMA 教學",
    "views": 21,
    "likes": 1,
    "comments": 1,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -22833,11 +23066,12 @@
    "t": 1796491899662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=93yPbJEvdQM",
-   "title": "[Short-Term EMA Strategy] 5-Minute Moving Average Trading Strategy: Beginner-Friendly Cand",
+   "title": "【短線EMA均線策略】五分K的均線交易策略，新手也會判斷K棒，尋找進場點!  #均線 #EMA",
    "views": 363,
    "likes": 10,
    "comments": 6,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -22846,11 +23080,12 @@
    "t": 1796491899662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=9G50iBLT6pQ",
-   "title": "[How to Turn 100U Into 100,000U] After Hearing My Community Members' Liquidation Stories, ",
+   "title": "【100U如何賺到10萬U】聽完群友的爆倉故事，我只推這一個方法",
    "views": 6300,
    "likes": 54,
    "comments": 20,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -22859,11 +23094,12 @@
    "t": 1796491899662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=Pb8wHOhBLGA",
-   "title": "How Can You Still Be Profitable With Only a 30% Win Rate? A Backtest of 26 Moving Average ",
+   "title": "勝率只有 3 成，為什麼還能賺？26 筆均線交易回測",
    "views": 246,
    "likes": 6,
    "comments": 2,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -22872,11 +23108,12 @@
    "t": 1796491899662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=AwmgfHo0v80",
-   "title": "[EMA Practical Trading] Don't Know When to Exit? Simplify Your Trading with This SOP Logic",
+   "title": "【EMA均線實戰】 不知道甚麼時候出場，這套SOP邏輯幫你簡化交易｜比特幣實戰｜均線教學 EP2 #EMA #均線",
    "views": 220,
    "likes": 4,
    "comments": 0,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -22885,11 +23122,12 @@
    "t": 1796491899662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=hsG9XCvhGGo",
-   "title": "Buying on a Golden Cross: Why Do You Keep Losing? Ask These 3 Questions First",
+   "title": "均線黃金交叉就買，為什麼一直虧？先問這 3 個問題",
    "views": 133,
    "likes": 8,
    "comments": 1,
-   "statsAt": 1798655448512
+   "statsAt": 1798655448512,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -22898,11 +23136,12 @@
    "t": 1796491899662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=eoQ5gy5xnD4",
-   "title": "[Still Losing After Learning?] Stopped Out Again Due to Poor Entry Timing | Naked Trading ",
+   "title": "【學完還是賠?】又被停損是因為進場時機錯了｜裸K教學 EP4｜比特幣 | 新手教學 #K棒行為",
    "views": 192,
    "likes": 8,
    "comments": 3,
-   "statsAt": 1798657252966
+   "statsAt": 1798657252966,
+   "titleOk": 1
   },
   {
    "a": "chien",
@@ -23173,13 +23412,14 @@
    "id": "35fiKl7ioMw",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/35fiKl7ioMw",
-   "title": "Naked Trading in Action, Watch the Full Video Below #cryptocurrency #trading #crypto",
+   "title": "裸K交易實戰，底下看完整版影片 # #加密貨幣 #trading #crypto",
    "views": 115,
    "t": 1796241600000,
    "approx": true,
    "likes": 3,
    "comments": 0,
-   "statsAt": 1798657252966
+   "statsAt": 1798657252966,
+   "titleOk": 1
   },
   {
    "a": "chien",
@@ -23238,13 +23478,14 @@
    "id": "kMWwKOquFJE",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/kMWwKOquFJE",
-   "title": "The Ruler for Trading Pullbacks, Watch the Full Video Below #trading #cryptocurrency #fibo",
+   "title": "交易那把回調的尺，底下看完整版影片 #trading #加密貨幣#fibonacci",
    "views": 103,
    "t": 1796155200000,
    "approx": true,
    "likes": 5,
    "comments": 0,
-   "statsAt": 1798657252966
+   "statsAt": 1798657252966,
+   "titleOk": 1
   },
   {
    "a": "wuyo",
@@ -23277,26 +23518,28 @@
    "id": "kocQlrImxBQ",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/kocQlrImxBQ",
-   "title": "How to tell if the market is trending or consolidating? See more below #trading #bitcoin",
+   "title": "怎麼判斷，這段在走行情還是盤整? 底下看更多 #trading #bitcoin",
    "views": 269,
    "t": 1796068800000,
    "approx": true,
    "likes": 5,
    "comments": 0,
-   "statsAt": 1798657252966
+   "statsAt": 1798657252966,
+   "titleOk": 1
   },
   {
    "a": "mojin",
    "id": "tcKMFgCyhlo",
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/tcKMFgCyhlo",
-   "title": "The market isn't out to get you, you're just doing it wrong! #trading #investing",
+   "title": "市場沒有針對你，是你搞錯了！ #trading #投資",
    "views": 165,
    "t": 1796068800000,
    "approx": true,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798657252966
+   "statsAt": 1798657252966,
+   "titleOk": 1
   },
   {
    "a": "chien",
@@ -23421,12 +23664,13 @@
    "id": "i207RubN1cQ",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=i207RubN1cQ",
-   "title": "[LIVE] December is Here: How to Plan Your Trades? #DayTrading #btc #eth #TechnicalAnalysis",
+   "title": "[LIVE] 12月來了 如何規劃盤面？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1795918005662,
    "dur": 6925000,
    "approx": true,
    "rough": true,
-   "views": 496
+   "views": 496,
+   "titleOk": 1
   },
   {
    "a": "awei",
@@ -23690,7 +23934,7 @@
    "approx": true,
    "url": "https://www.youtube.com/watch?v=Vf5WaSrbk_w",
    "title": "震盪行情怎麼做？盤整區間的實戰邏輯｜技術分析",
-   "views": 195
+   "views": 196
   },
   {
    "a": "david",
@@ -23709,8 +23953,9 @@
    "t": 1795887099662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=uvFYoIS1kzk",
-   "title": "Can You Trade Every Time a Candle Closes Above the Moving Average? 3 EMA Strategies Tested",
-   "views": 43
+   "title": "均線實戰教學｜K棒一收上均線就能買嗎？3種 EMA 用法，做多、做空用真實盤面走給你看",
+   "views": 43,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -23719,8 +23964,9 @@
    "t": 1795887099662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=U2G4ftxxHSs",
-   "title": "How Do You Actually Use Moving Averages? Why Can't You Tell Bullish From Bearish? Beginner",
-   "views": 22
+   "title": "均線教學｜為什麼你看了均線，還是分不清該做多還是做空？新手先看懂這3個用途",
+   "views": 22,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -23729,8 +23975,9 @@
    "t": 1795887099662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=D8mP2P4Sp_s",
-   "title": "[Practical Naked Trading Tools (Part 2)] Never Miss a Big Move: Use a Ruler to Spot Trend ",
-   "views": 119
+   "title": "【裸K實用工具(二) 】教你大行情不踏空，一把尺找出趨勢延續與進場點｜裸K教學 EP3 | 技術分析 | K棒行為  #k線教學",
+   "views": 119,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -23739,8 +23986,9 @@
    "t": 1795887099662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=pY-7dmr17Lg",
-   "title": "[Practical Naked Trading Tool (1)] Stop Chasing Candles and Getting Whipsawed: How to Iden",
-   "views": 179
+   "title": "【裸K實用工具(一) 】追K棒，經常被反打，帶你看懂真正的趨勢｜裸K教學 EP2 | 比特幣 | 美股 | 新手教學 |",
+   "views": 179,
+   "titleOk": 1
   },
   {
    "a": "chien",
@@ -24546,12 +24794,13 @@
    "id": "KcpmTZDrhZQ",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=KcpmTZDrhZQ",
-   "title": "[LIVE] Stocks limit down, margin calls triggered! This is your last chance!! #DayTrading #",
+   "title": "[LIVE] 股票跌停 融資斷頭 今天是你最後機會！！#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1794754626662,
    "dur": 3904000,
    "approx": true,
    "rough": true,
-   "views": 267
+   "views": 267,
+   "titleOk": 1
   },
   {
    "a": "wuyo",
@@ -24618,12 +24867,13 @@
    "id": "eja5P1_JXx0",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=eja5P1_JXx0",
-   "title": "[LIVE] Market Crash: How to Plan for the New Week? #DayTrading #btc #eth #TechnicalAnalysi",
+   "title": "[LIVE] 暴跌 新的一週如何規劃？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1794753601662,
    "dur": 4929000,
    "approx": true,
    "rough": true,
-   "views": 280
+   "views": 280,
+   "titleOk": 1
   },
   {
    "a": "david",
@@ -24678,12 +24928,13 @@
    "id": "LVy6EMu6-bQ",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=LVy6EMu6-bQ",
-   "title": "[LIVE] Is the Bull Market Over? #DayTrading #btc #eth #TechnicalAnalysis #smc #snr #crypto",
+   "title": "[LIVE] 牛市沒了嗎#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1794752865662,
    "dur": 5665000,
    "approx": true,
    "rough": true,
-   "views": 598
+   "views": 598,
+   "titleOk": 1
   },
   {
    "a": "david",
@@ -24702,12 +24953,13 @@
    "id": "jMWntIRs09E",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=jMWntIRs09E",
-   "title": "[LIVE] The Shakeout Continues, Is This the Bottom? #DayTrading #btc #eth #TechnicalAnalysi",
+   "title": "[LIVE] 繼續洗 難道這是底嗎？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1794752766662,
    "dur": 5764000,
    "approx": true,
    "rough": true,
-   "views": 445
+   "views": 445,
+   "titleOk": 1
   },
   {
    "a": "awei",
@@ -24786,12 +25038,13 @@
    "id": "cZ95x6C0Ss0",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=cZ95x6C0Ss0",
-   "title": "[LIVE] Warning: Monthly close is coming up!! #DayTrading #btc #eth #TechnicalAnalysis #smc",
+   "title": "[LIVE] 注意月線要收線了！！#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1794752284662,
    "dur": 6246000,
    "approx": true,
    "rough": true,
-   "views": 220
+   "views": 220,
+   "titleOk": 1
   },
   {
    "a": "david",
@@ -24834,36 +25087,39 @@
    "id": "tlDop97tZIo",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=tlDop97tZIo",
-   "title": "[LIVE] Is the whole market continuing to crash? #daytrading #btc #eth #technicalanalysis #",
+   "title": "[LIVE] 全線繼續崩盤嗎？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1794752121662,
    "dur": 6409000,
    "approx": true,
    "rough": true,
-   "views": 207
+   "views": 207,
+   "titleOk": 1
   },
   {
    "a": "fly",
    "id": "v8conSgZkRc",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=v8conSgZkRc",
-   "title": "[LIVE] Is this a reversal? #daytrading #btc #eth #technicalanalysis #smc #snr #crypto #cry",
+   "title": "[LIVE] 反轉了嗎？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1794751960662,
    "dur": 6570000,
    "approx": true,
    "rough": true,
-   "views": 409
+   "views": 409,
+   "titleOk": 1
   },
   {
    "a": "fly",
    "id": "KqWVpxm4hbI",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=KqWVpxm4hbI",
-   "title": "[LIVE] Will Jensen Huang's return cause prices to soar? #DailyTrading #BTC #ETH #Technical",
+   "title": "[LIVE] 黃仁勳回歸價格也要起飛嗎？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1794751831662,
    "dur": 6699000,
    "approx": true,
    "rough": true,
-   "views": 417
+   "views": 417,
+   "titleOk": 1
   },
   {
    "a": "tong",
@@ -24942,12 +25198,13 @@
    "id": "wYVDFCblR-w",
    "type": "yt_live",
    "url": "https://www.youtube.com/watch?v=wYVDFCblR-w",
-   "title": "[LIVE] How to plan after a massive pump? #daytrading #btc #eth #technicalanalysis #smc #sn",
+   "title": "[LIVE] 爆噴後怎麼規劃？#日內交易  #btc  #eth  #技術分析 #smc  #snr  #crypto #虛幣 ＃加密 貨幣",
    "t": 1794751431662,
    "dur": 7099000,
    "approx": true,
    "rough": true,
-   "views": 322
+   "views": 322,
+   "titleOk": 1
   },
   {
    "a": "tong",
@@ -26620,8 +26877,9 @@
    "t": 1794733814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=fZcKDQ7H-1Q",
-   "title": "What to do when prices break out without a retest? Practical breakdown of \"no retest, no t",
-   "views": 481
+   "title": "價格突破卻不回測怎麼辦？實戰拆解「等不到回測就放棄」的交易紀律，拒絕盲目追高！",
+   "views": 481,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -26630,8 +26888,9 @@
    "t": 1794733814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=tTlJ00tGzvQ",
-   "title": "Stop Thinking Like a Retail Trader: Stuck Holding Shorts in a Downtrend? Learn to \"Pivot W",
-   "views": 334
+   "title": "打破韭菜思維：空頭趨勢就死抱空單不放？教你「結構不允許就果斷轉向」，用 04 開與撐轉抓出反彈多單！",
+   "views": 334,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -26640,8 +26899,9 @@
    "t": 1794733814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=8tuwfdFq-UU",
-   "title": "[Must-Watch for Beginners] How to Identify Swing Highs and Lows? Master Market Structure (",
-   "views": 353
+   "title": "『新手必看』擺盪高低點到底怎麼抓？ 你秒懂上漲、下跌與盤整三大結構！",
+   "views": 353,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -26650,8 +26910,9 @@
    "t": 1794733814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=4OUNlOWbz3w",
-   "title": "Discipline Isn't Self-Torture: Wait for the Structure to Stabilize Before Entering! Live W",
-   "views": 374
+   "title": "自律不是自虐：寧可等結構穩了再出手！隨機 K 棒實戰示範 W 底撐轉回測與 TP 目標規劃全流程！",
+   "views": 374,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -26660,8 +26921,9 @@
    "t": 1794733814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=i_oRggPNlU8",
-   "title": "Stop Thinking Like a Retail Trader: Panicking During Consolidation? Learn to Use \"Higher T",
-   "views": 156
+   "title": "打破韭菜思維：盤整洗盤就手忙腳亂？教你用「大時間框架下跌結構」，結合真空區 0.5 回測完美做空！",
+   "views": 156,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -26670,8 +26932,9 @@
    "t": 1794733814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=GOhl8cmvihw",
-   "title": "[Live K-Line Analysis] What to do during low-volume consolidation and range-bound shakeout",
-   "views": 148
+   "title": "【直播隨K】遇到縮量盤整與區間洗盤怎麼辦？實戰示範跌破回測的吞沒進場法，教你如何告別扛單、輕鬆賺取 3R！",
+   "views": 148,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -26680,8 +26943,9 @@
    "t": 1794733814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=6lvxACMRzoY",
-   "title": "Stop Thinking Like a Retail Trader: Chasing Bullish Candles? Here’s How to Master Bearish ",
-   "views": 228
+   "title": "打破韭菜思維：看到大陽線就手忙腳亂想追多？教你用「下跌結構與撐轉回測」，一根 K 棒直接下課!",
+   "views": 228,
+   "titleOk": 1
   },
   {
    "a": "mike",
@@ -26882,8 +27146,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=LpPWW-5MQrI",
-   "title": "Still Can’t Use RSI? 6 Real-Market Case Studies: Trend Following, Consolidation, and Diver",
-   "views": 29
+   "title": "RSI 教學｜為什麼你學了 RSI 還是一直做錯？6個真實盤面帶你走一遍，順勢、盤整、背離一次看懂",
+   "views": 29,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -26892,8 +27157,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=ZtlgPNrRz88",
-   "title": "Buying the Dip on RSI and Still Getting Burned? You’re Ignoring EMA, Support, and Resistan",
-   "views": 29
+   "title": "RSI 超賣就買，為什麼一直接到飛刀？加上 EMA 和支撐壓力，3個條件到齊再進場｜RSI 教學",
+   "views": 29,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -26902,8 +27168,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=BSa61DxVgxw",
-   "title": "Why Do You Keep Getting Trapped When Buying the Dip? You're Missing This Line: Use EMA50 +",
-   "views": 27
+   "title": "為什麼回調就買，還是一直被套？因為你沒看這條線，EMA50 搭配 RSI 找順勢買點｜RSI 教學",
+   "views": 27,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -26912,8 +27179,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=QSuxZ9gh-N0",
-   "title": "How to Read RSI Divergence? Why Do You Always Get Trapped in False Breakouts When You Trad",
-   "views": 36
+   "title": "RSI 背離教學｜為什麼看到背離就進場，老是買在假突破？頂背離、底背離怎麼找，4個步驟講清楚",
+   "views": 36,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -26922,8 +27190,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=nFHc6c8yFjk",
-   "title": "What is RSI? Is \"Sell Overbought, Buy Oversold\" Actually Correct? No Wonder You Keep Tradi",
-   "views": 30
+   "title": "RSI 是什麼？為什麼超買就賣、超賣就買，反而一直做反？新手先看懂這支｜RSI 教學",
+   "views": 30,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -26932,8 +27201,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=rfKPDlmjUnU",
-   "title": "How to Spot MACD Divergence? Why Does It Keep Failing? You’re Missing This Filter",
-   "views": 15
+   "title": "MACD 背離教學｜為什麼背離都出現了，價格還是不轉？因為你少了這個過濾條件",
+   "views": 15,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -26942,8 +27212,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=Nn-PQRhj_w0",
-   "title": "Why You Get Whipsawed Chasing Every MACD Golden Cross: How to Distinguish Real Signals fro",
-   "views": 15
+   "title": "MACD 看到金叉就追，為什麼一直在盤整裡被洗？教你分辨真訊號和假訊號｜MACD 教學",
+   "views": 15,
+   "titleOk": 1
   },
   {
    "a": "fx",
@@ -26952,8 +27223,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=NGX4Nbevx4A",
-   "title": "How to Use MACD for Long or Short Trades? Wait for These 3 Conditions Before Entering: EMA",
-   "views": 18
+   "title": "MACD 教學｜怎麼判斷該做多還是做空？等 EMA200、零軸、金叉3個條件到齊再進場",
+   "views": 18,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -26962,8 +27234,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=AG-uWcbhZZ4",
-   "title": "[Understanding Candlesticks] Why You Keep Getting Stopped Out: It’s Not the Market, It’s T",
-   "views": 197
+   "title": "【認識K棒】一進場就被掃止損，不是市場針對你，是你沒分清這兩種K｜裸K教學 EP1 | 比特幣 | 美股 | 新手教學 |",
+   "views": 197,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -26972,8 +27245,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=8ajFB5ES5i0",
-   "title": "[RSI Use Cases] Why You Always Miss the Peak: 4 Combinations of Volume + RSI | RSI Indicat",
-   "views": 166
+   "title": "【RSI應用場景】你總是賣飛，問題出在這裡，成交量+RSI 的四種組合｜RSI指標 EP2",
+   "views": 166,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -26982,8 +27256,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=sMxN1dJobUA",
-   "title": "The Truth About Futures Trading: Understand OI Changes and Spot the Market Makers' Next Mo",
-   "views": 110
+   "title": "合約交易真相：看懂 OI 變化，主力下一步動作全寫在圖表上",
+   "views": 110,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -26992,8 +27267,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=oujh-uG7o70",
-   "title": "[From Resignation to Return in Just 11 Days] Jensen Huang's Major Reversal: What Did Nvidi",
-   "views": 87
+   "title": "【辭職到回任只花 11 天】黃仁勳這場大逆轉，輝達付出了什麼代價？",
+   "views": 87,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -27002,8 +27278,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=dolvdSprqOw",
-   "title": "[RSI Basic Course] RSI Relative Strength Index: Buying the dip can wipe out your account! ",
-   "views": 177
+   "title": "【RSI基礎課程】RSI 相對強弱指標，抄底抄到帳戶沒了，新手全基礎教學，不要再調參數了! 避開最常踩的坑! ｜美股｜Bitcoin  ｜交易策略 ｜RSI指標鈍化",
+   "views": 177,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -27012,8 +27289,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=Hh8r_FBXgzg",
-   "title": "From the LUNA & UST Crash to the Binance Hack: A Full Record! Is Crypto a Scam?",
-   "views": 162
+   "title": "從LUNA & UST狙殺到「幣安」這次被盜，全記錄 ！加密貨幣是詐騙嗎?",
+   "views": 162,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -27022,8 +27300,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=g1tmpdO226c",
-   "title": "A Breakout Doesn't Mean You Should Enter! What Really Matters Is the Volume and Key Price ",
-   "views": 155
+   "title": "突破不代表可以進場！真正值得觀察的，是成交量與關鍵價格有沒有配合｜ EP3 台大哥分享如何賺進千萬 ｜開盤價｜新手教學｜量價",
+   "views": 155,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -27032,8 +27311,9 @@
    "t": 1794720699662,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=1rUYbxrQL_c",
-   "title": "Entering the Market at the 4-Hour Open? No Wonder You're Always Wrong! 2 Free Indicators t",
-   "views": 175
+   "title": "4小時一開盤就進場？難怪你總看錯方向！2個免費指標教你判斷多空｜ EP2台大哥分享如何賺進千萬 ｜開盤價｜新手教學｜量價 ｜指標",
+   "views": 175,
+   "titleOk": 1
   },
   {
    "a": "mojin",
@@ -28244,8 +28524,9 @@
    "t": 1792141814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=wOHP6g-3R1E",
-   "title": "What Does a Candlestick With No Lower Shadow Mean? Identifying Bullish/Bearish Reversals U",
-   "views": 210
+   "title": "K棒沒有下影線代表什麼？用 12 開補針和撐轉看多空轉折｜直播隨K",
+   "views": 210,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -28254,8 +28535,9 @@
    "t": 1792141814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=vj3GVF4F1hg",
-   "title": "[Live Stream with K-Line] Break Free from the Mindset of Novice Traders: Do you panic duri",
-   "views": 364
+   "title": "【直播隨K】打破韭菜思維：盤整洗盤就手忙腳亂？教你「看懂大時間框架空頭結構」，用日開位與 0.5 測試精準做空！",
+   "views": 364,
+   "titleOk": 1
   },
   {
    "a": "fly",
@@ -28264,8 +28546,9 @@
    "t": 1792141814267,
    "approx": true,
    "url": "https://www.youtube.com/watch?v=MbTvhNOcPyo",
-   "title": "What to do when the market hits a lower high after a sharp drop? Analyzing 4 trend-followi",
-   "views": 238
+   "title": "快速下跌後，反彈第一個高點沒過怎麼做？4 張順勢空單拆解｜直播隨K",
+   "views": 238,
+   "titleOk": 1
   },
   {
    "a": "mike",
