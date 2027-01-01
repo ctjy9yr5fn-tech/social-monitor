@@ -65,10 +65,12 @@ export function mergeStory(db, key, result, now) {
   feed.lastOk = now;
 }
 
-// 粉絲數只在變動時存一筆 [時間, 數量]
-export function mergeFans(db, key, n, now) {
+// 粉絲數只在變動時存一筆 [時間, 數量]；換了帳號（who 不同）就從頭記，避免算出假的暴增暴跌
+export function mergeFans(db, key, n, now, who) {
   if (!Number.isInteger(n)) return;
   const f = (db.fans ??= {})[key] ??= { last: now, pts: [] };
+  if (who && f.who && f.who !== who) f.pts = [];
+  if (who) f.who = who;
   if (f.pts.at(-1)?.[1] !== n) f.pts.push([now, n]);
   f.last = now;
 }

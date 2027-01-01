@@ -188,7 +188,7 @@ try {
     const { fans: subs, ...tabs } = yt[i];
     const { tg, feeds: social } = meta[i];
     const fans = { yt: subs, ig: social.ig?.fans, ...(a.threads && { th: social.th_post.fans ?? social.th_reply.fans }), ...(a.telegram && { tg }) };
-    for (const [p, n] of Object.entries(fans)) mergeFans(db, `${a.id}:${p}`, n, now);
+    for (const [p, n] of Object.entries(fans)) mergeFans(db, `${a.id}:${p}`, n, now, a[{ yt: 'youtube', ig: 'instagram', th: 'threads', tg: 'telegram' }[p]]);
     console.log(`${a.name} 粉絲：${a.youtube ? `YT ${fans.yt ?? '✗'} ` : ''}${a.instagram ? `IG ${fans.ig ?? '✗'}` : ''}${a.threads ? ` Threads ${fans.th ?? '✗'}` : ''}${a.telegram ? ` Telegram ${fans.tg ?? '✗'}` : ''}`);
     for (const it of social.ig?.items ?? []) { if (it.img) images.set(it.id, it.img); delete it.img; }
     for (const [name, result] of Object.entries({ ...tabs, ...social })) {
@@ -214,7 +214,10 @@ try {
         i.statsAt = now;
         ok++;
       });
-    } catch (e) { if (e.message === BLOCKED) stop = '（被限流，提早停止）'; } // 保留上次的數字，下次再試
+    } catch (e) { // 保留上次的數字，下次再試；已鎖或已刪的先跳過，不占名額
+      if (e.message === BLOCKED) stop = '（被限流，提早停止）';
+      else if (/沒有提供/.test(e.message)) i.statsAt = now;
+    }
     if (stop) break;
     await sleep(2000);
   }

@@ -283,3 +283,11 @@ test('只有 YouTube 的人：不需要 IG 資料也能判斷斷更', async () =
   const feeds = Object.fromEntries(['yt_video', 'yt_short', 'yt_live', 'yt_post'].map(f => ['a:' + f, { coverFrom: 0, lastOk: now, gaps: [] }]));
   assert.deepEqual(alerts({ feeds, items: [{ a: 'a', type: 'yt_video', t: start - 5 * D }] }, [acc], now).map(x => x.text), ['YT 已經 4 天沒有新內容']);
 });
+
+test('換帳號時粉絲數從頭記錄', () => {
+  const d = {};
+  mergeFans(d, 'a:ig', 5147, 1, 'old');
+  mergeFans(d, 'a:ig', 3, 2, 'new');
+  mergeFans(d, 'a:ig', 5, 3, 'new');
+  assert.deepEqual(d.fans['a:ig'].pts, [[2, 3], [3, 5]]);
+});
