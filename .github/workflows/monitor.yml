@@ -21,7 +21,18 @@ jobs:
         with: { node-version: 22 }
       - run: npm ci
       - run: npm test
-      - run: npm run check
+      # 只改外觀（site/ 的程式）時不必重新檢查所有帳號，直接部署
+      - id: changed
+        env: { GH_TOKEN: '${{ github.token }}', BEFORE: '${{ github.event.before }}' }
+        run: |
+          check=true
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            files=$(gh api "repos/$GITHUB_REPOSITORY/compare/$BEFORE...$GITHUB_SHA" --jq '.files[].filename') || files=accounts.json
+            echo "$files" | grep -qE '^(accounts\.json|src/|package|\.github/)' || check=false
+          fi
+          echo "check=$check" >> "$GITHUB_OUTPUT"
+      - if: steps.changed.outputs.check == 'true'
+        run: npm run check
         env: { BROWSER_CHANNEL: chrome } # 用 GitHub 機器內建的 Chrome，省下安裝時間
       - name: 儲存結果
         if: always()
