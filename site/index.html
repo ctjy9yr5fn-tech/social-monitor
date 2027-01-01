@@ -188,7 +188,7 @@ body.curve #curves{display:grid;gap:14px}
 
 @media(max-width:640px){
 .wrap{padding:0 10px}body>header .wrap{padding-top:12px;padding-bottom:10px}h1{font-size:24px;flex:1 1 100%}
-.teams{flex:1 1 100%;display:grid;grid-template-columns:repeat(var(--t,3),minmax(0,1fr));gap:6px}.teams button{padding:0 2px;font-size:15px;background:color-mix(in srgb,var(--on) 9%,transparent)}
+.teams{flex:0 0 calc(100% + 20px);margin:0 -10px;padding:0 10px;flex-wrap:nowrap;gap:2px;overflow-x:auto;scrollbar-width:none}.teams::-webkit-scrollbar{display:none}.teams button{flex:1 0 auto;padding:0 5px;font-size:14px}
 .tools{margin-bottom:12px}#sub{font-size:13px;padding:6px 0}
 #alerts{grid-template-columns:1fr}#alerts>div{padding:12px}#alerts>div+div{border-left:0;border-top:1px solid var(--line)}.views{gap:18px}.views button{font-size:15px}
 #compare :is(th,td){padding:8px 10px}#compare th:first-child{padding-left:12px;border-right:1px solid var(--line)}#compare tr+tr button{font-size:15px}
@@ -355,8 +355,6 @@ function pickTeam() {
     return b;
   }));
   $('teams').hidden = SOLO;
-  // 手機版排成等寬格子：4 隊以內一排，更多就分兩排
-  $('teams').style.setProperty('--t', teams.length <= 4 ? teams.length : Math.min(4, Math.ceil(teams.length / 2)));
   $('teams').replaceChildren(...teams.map(name => {
     const b = el('button', '', name);
     b.id = 'team-' + name;
@@ -364,6 +362,9 @@ function pickTeam() {
     b.onclick = () => { location.hash = encodeURIComponent(name) + PAGE[view]; };
     return b;
   }));
+  // 一排放不下時，把目前的隊伍捲到看得見的地方
+  const nav = $('teams'), on = nav.querySelector('[aria-pressed=true]');
+  nav.scrollLeft = on.offsetLeft - nav.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2;
 }
 addEventListener('hashchange', () => {
   if (!data) return;
