@@ -63,7 +63,7 @@ function card(i, usual) {
   if (first24(i)) main.append(el('p', 'pd', first24(i)));
   for (const [k, name] of SORT.slice(1)) {
     const c = el('div', by === k ? 'on' : '');
-    if (k !== 'views' || WATCHED.includes(i.type)) c.append(el('b', 'num', i[k] == null ? '–' : big(i[k])), el('span', '', name));
+    if (k !== 'views' || WATCHED.includes(i.type)) c.append(el('b', i[k] == null ? 'num na' : 'num', i[k] == null ? '–' : big(i[k])), el('span', '', name));
     nums.append(c);
   }
   row.append(thumb(i), main, nums);

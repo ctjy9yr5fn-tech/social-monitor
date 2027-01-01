@@ -115,7 +115,7 @@ body.compare #compare{display:block}
 .detail h3{margin:0 0 4px;font-size:15px;font-weight:700}.detail p{margin:0}.detail p+a{display:inline-block}
 .detail ul{list-style:none;margin:0;padding:0}.detail li{display:flex;gap:14px;border-top:1px solid var(--line)}
 .detail time{flex:none;min-width:46px;padding:8px 0;color:var(--sub);font-variant-numeric:tabular-nums}
-.detail li div{flex:1;padding:8px 0}.detail small{display:block;font-size:14px;color:var(--sub)}.detail small :is(b,span){display:inline-block;margin-right:14px}.detail small b{color:var(--hot);font-weight:900;font-variant-numeric:tabular-nums}
+.detail li div{flex:1;padding:8px 0}.detail small{display:block;font-size:14px;color:var(--sub)}.detail small :is(b,span){display:inline-block;margin-right:14px}.detail small b{color:var(--hot);font-weight:400;font-variant-numeric:tabular-nums}
 .detail a,.pi a{color:inherit;overflow-wrap:anywhere;text-underline-offset:3px;text-decoration-color:var(--slot)}
 footer{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:14px;margin:12px 4px 18px}
 footer p{flex:1 1 100%;margin:0}footer span{display:flex;align-items:center;gap:6px}
@@ -125,7 +125,7 @@ footer .cell{height:auto}footer .cell i{min-width:26px;height:20px;padding:0 4px
 .fan{display:grid;grid-template-columns:168px repeat(var(--f,3),minmax(0,1fr));align-items:center;padding:9px 18px;border-top:1px solid var(--line);text-align:right}
 .fan h4{margin:0;font-size:16px;font-weight:700;text-align:left}
 .fan.top{border:0;padding-bottom:6px;font-size:14px;color:var(--sub)}
-.fan b{display:block;font-size:19px;line-height:1.3;color:var(--up)}.fan small{color:var(--sub);font-size:14px}.fan .same{font-size:16px;color:var(--sub);font-weight:500}.fan .down{color:var(--miss)}
+.fan b{display:block;font-size:19px;line-height:1.3;color:var(--up)}.fan small{color:var(--sub);font-size:14px}.fan .late{display:block}.fan .same{font-size:16px;color:var(--sub);font-weight:500}.fan .down{color:var(--miss)}
 
 /* 個人內容清單 */
 dialog{width:min(900px,100vw - 16px);max-width:none;height:min(860px,100dvh - 16px);max-height:none;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);overflow:hidden}
@@ -150,7 +150,7 @@ a.pi:hover{background:var(--soft)}a.pi:hover .pt2{text-decoration:underline;text
 .pm p{margin:0}.pd{font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}.pd .tag{margin-right:6px}
 .pt2{font-weight:500;line-height:1.45;margin:2px 0!important;overflow:hidden;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 .best{display:inline-block;margin-left:8px;padding:0 6px;border-radius:4px;font-size:12px;line-height:19px;font-weight:700;background:light-dark(#e5f4ec,#1c3327);color:var(--up)}
-.pn3{display:grid;grid-template-columns:repeat(3,1fr);text-align:right}.pn3 b{display:block;font-size:17px;line-height:1.3}.pn3 span{font-size:13px;color:var(--sub)}.pn3 :is(b,span){color:var(--hot)}.pn3 b{font-weight:900;font-family:inherit}.pn3 span{font-weight:700}.pn3 .on span{text-decoration:underline;text-underline-offset:3px}
+.pn3{display:grid;grid-template-columns:repeat(3,1fr);text-align:right}.pn3 b{display:block;font-size:17px;line-height:1.3}.pn3 span{font-size:13px;color:var(--sub)}.pn3 :is(b,span){color:var(--hot)}.pn3 b{font-weight:400;font-family:inherit}.pn3 .na{color:var(--sub)}
 .pn{color:var(--sub);font-size:14px;margin:14px 0 0}
 
 /* 數據曲線 */
@@ -430,7 +430,7 @@ function drawFans() {
   const cols = [['yt', 'YouTube', 'YT 訂閱'], ['ig', 'Instagram', 'IG 粉絲'], ['th', 'Threads', 'Threads 粉絲'], ['tg', 'Telegram', 'Telegram 訂閱']]
     .filter(([p]) => members.some(m => m[{ yt: 'youtube', ig: 'instagram', th: 'threads', tg: 'telegram' }[p]]));
   $('fans').style.setProperty('--f', cols.length);
-  const top = el('div', 'fan top'), rows = [], days = [];
+  const top = el('div', 'fan top'), rows = [], days = [], late = [];
   top.append(el('div'), ...cols.map(([, , name]) => el('span', '', name)));
   for (const acc of members) {
     const row = el('div', 'fan');
@@ -440,11 +440,14 @@ function drawFans() {
       if (g) days.push(g.days);
       const about = p === 'yt' && g?.now >= 1000 ? '約 ' : '';
       c.append(el('b', 'num' + (g?.diff < 0 ? ' down' : g?.diff ? '' : ' same'), !g ? '–' : g.diff ? (g.diff > 0 ? '+' : '−') + Math.abs(g.diff).toLocaleString() : '持平'), el('small', '', g ? `共 ${about}${g.now.toLocaleString()} 人` : p === 'yt' && !acc.youtube ? '沒有 YT' : '沒有紀錄'));
+      if (g) late.push([g.days, c, data.fans[`${acc.id}:${p}`].pts[0][0]]);
       row.append(c);
     }
     rows.push(row);
   }
-  const least = Math.min(...days), bar = el('header', 'bar-h');
+  // 期間以最早開始記錄的為準；中途才開始的（例如換帳號）單獨標出起算日
+  const least = Math.max(...days), bar = el('header', 'bar-h');
+  for (const [n, c, t] of late) if (n < least - 0.25) c.append(el('small', 'late', `${new Intl.DateTimeFormat('zh-TW', { timeZone: 'Asia/Taipei', month: 'numeric', day: 'numeric' }).format(t)} 起算`));
   const note = !days.length ? '這天還沒開始記錄' : least < 1 / 24 ? '剛開始記錄' : least < span - 0.1 ? `目前累積 ${least < 1 ? Math.floor(least * 24) + ' 小時' : Math.floor(least) + ' 天'}` : '';
   const words = el('div'), pick = el('nav', 'seg');
   words.append(el('h3', '', `${span} 天粉絲增長`));
