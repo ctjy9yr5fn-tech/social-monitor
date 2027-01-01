@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798839044277,
+ "updatedAt": 1798840845459,
  "accounts": [
   {
    "id": "david",
@@ -181,19 +181,19 @@
  ],
  "feeds": {
   "david:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "david:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1763928000000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "david:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [
     [
@@ -201,22 +201,22 @@
      1798620606572
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "david:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798524677000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "david:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798547479000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "david:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798554273000,
    "gaps": [
     [
@@ -224,34 +224,34 @@
      1798818860000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fx:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fx:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1796846400000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fx:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798570899662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fx:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798616798000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fx:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798564036000,
    "gaps": [
     [
@@ -263,10 +263,10 @@
      1798786297000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fx:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798600811000,
    "gaps": [
     [
@@ -278,40 +278,40 @@
      1798798408000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mojin:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mojin:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1795896000000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mojin:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1781760699662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mojin:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1796384158000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mojin:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1796384166000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mojin:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798532199000,
    "gaps": [
     [
@@ -319,40 +319,40 @@
      1798798560000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chien:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1792128699662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chien:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1795723200000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chien:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1786944699662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chien:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798356677000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chien:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1795251800000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chien:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798589551000,
    "gaps": [
     [
@@ -392,22 +392,22 @@
      1798812448000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sheep:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794720699662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sheep:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1795291200000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sheep:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [
     [
@@ -415,10 +415,10 @@
      1798641929572
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sheep:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1777726042000,
    "gaps": [
     [
@@ -426,13 +426,14 @@
      1798755962000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sheep:th_post": {
    "lastOk": 1798839044277,
    "coverFrom": 1798533607000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459,
+   "error": "Threads 沒有回傳內容"
   },
   "sheep:th_reply": {
    "lastOk": 1798839044277,
@@ -503,76 +504,77 @@
      1798744433000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459,
+   "error": "Threads 沒有回傳內容"
   },
   "tong:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1781773814267,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "tong:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1793390400000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "tong:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1792141814267,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "tong:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798516804000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "tong:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798545616000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "tong:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798611354000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "wuyo:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1796505014267,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "wuyo:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794945600000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "wuyo:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1797887414267,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "wuyo:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798462893000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "wuyo:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798538453000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "wuyo:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798437852000,
    "gaps": [
     [
@@ -604,40 +606,40 @@
      1798825453000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "meng:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1779181814267,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "meng:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1795896000000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "meng:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1797973814267,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "meng:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798442102000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "meng:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798533684000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "meng:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1770261336000,
    "gaps": [
     [
@@ -653,40 +655,40 @@
      1798794310000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fly:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1789549814267,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fly:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1784577600000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fly:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1786957814267,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fly:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fly:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798439604000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fly:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798600230000,
    "gaps": [
     [
@@ -758,40 +760,40 @@
      1798784167000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mike:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1779181814267,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mike:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794945600000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mike:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1797628214267,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mike:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1771934320000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mike:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798364815000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mike:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1780047915000,
    "gaps": [
     [
@@ -799,40 +801,40 @@
      1798707774000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ppmo:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1786963847734,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ppmo:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1791144000000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ppmo:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1751323847734,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ppmo:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798250405000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ppmo:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798538411000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ppmo:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798620920000,
    "gaps": [
     [
@@ -840,40 +842,40 @@
      1798726932000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "awei:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1792147847734,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "awei:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1795636800000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "awei:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1781779847734,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "awei:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798467424000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "awei:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798114299000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "awei:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798548172000,
    "gaps": [
     [
@@ -885,40 +887,40 @@
      1798801817000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chris:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1789555847734,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chris:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1795809600000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chris:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1751323847734,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chris:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798464481000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chris:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798565791000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chris:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798621703000,
    "gaps": [
     [
@@ -938,40 +940,40 @@
      1798724755000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "snorlax:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1789555847734,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "snorlax:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1773777600000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "snorlax:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1751323847734,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "snorlax:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798468587000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "snorlax:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798541101000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "snorlax:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1784874151000,
    "gaps": [
     [
@@ -987,16 +989,16 @@
      1798791760000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "david:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1789570538662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "david:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1005,20 +1007,20 @@
     ],
     [
      1798652107660,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fx:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794727905662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fx:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1032,20 +1034,20 @@
     ],
     [
      1798695609233,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mojin:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794748151662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mojin:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1059,37 +1061,37 @@
     ],
     [
      1798797648865,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chien:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794741777662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chien:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sheep:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794745766662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sheep:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1103,20 +1105,20 @@
     ],
     [
      1798807082457,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "tong:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1792158430662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "tong:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1135,54 +1137,54 @@
     ],
     [
      1798785047976,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "wuyo:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1792155315662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "wuyo:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "meng:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1792163159662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "meng:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fly:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794751150662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "fly:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1201,20 +1203,20 @@
     ],
     [
      1798821045284,
-     1798839044277,
+     1798840845459,
      false
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mike:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794746766662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "mike:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1238,20 +1240,20 @@
     ],
     [
      1798810243077,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ppmo:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1779201653662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ppmo:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1270,20 +1272,20 @@
     ],
     [
      1798819253500,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "awei:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794747532662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "awei:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1297,20 +1299,20 @@
     ],
     [
      1798711254533,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chris:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794745416662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "chris:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1319,20 +1321,20 @@
     ],
     [
      1798810243077,
-     1798839044277,
+     1798840845459,
      false
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "snorlax:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794749659662,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "snorlax:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798646530662,
@@ -1351,14 +1353,14 @@
     ],
     [
      1798817444544,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "gouge:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [
     [
@@ -1366,10 +1368,10 @@
      1798742210000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "gouge:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [
     [
@@ -1377,151 +1379,151 @@
      1798752466000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "gouge:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "gouge:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "gouge:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "gouge:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798651754117,
-     1798839044277,
+     1798840845459,
      false
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "kda:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1771482807143,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "kda:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1785528000000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "kda:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1792212829143,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "kda:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1784442807143,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "kda:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798160918000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "kda:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798698807143,
-     1798839044277,
+     1798840845459,
      false
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "kda:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798202833000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "kda:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1788734355000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "justin:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1789626807143,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "justin:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1793217600000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "justin:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794796424143,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "justin:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1794810807143,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "justin:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798186958000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "justin:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798698807143,
-     1798839044277,
+     1798840845459,
      false
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "justin:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798540218000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "justin:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798554521000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ttmax:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ttmax:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798699349166,
@@ -1535,73 +1537,73 @@
     ],
     [
      1798799443216,
-     1798839044277,
+     1798840845459,
      true
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ttmax:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798623222000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "ttmax:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798627972000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sniper:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1792218807143,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sniper:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1771444800000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sniper:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1789617196143,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sniper:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1768890807143,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sniper:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798113887000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sniper:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798698807143,
-     1798839044277,
+     1798840845459,
      false
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sniper:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798468726000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "sniper:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798696670000,
    "gaps": [
     [
@@ -1629,69 +1631,69 @@
      1798812589000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "weiting:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1797187839964,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "weiting:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1796587200000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "weiting:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1797181212964,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "weiting:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "weiting:ig": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1777188824000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "weiting:ig_story": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "spans": [
     [
      1798699839964,
-     1798839044277,
+     1798840845459,
      false
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "weiting:th_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1795591299000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "weiting:th_reply": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1758814020000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_tw:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 1798709053000,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_tw:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [
     [
@@ -1699,16 +1701,16 @@
      1798812345000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_tw:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_tw:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [
     [
@@ -1716,10 +1718,10 @@
      1798812972465
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_cn:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [
     [
@@ -1727,10 +1729,10 @@
      1798779332270
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_cn:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [
     [
@@ -1738,22 +1740,22 @@
      1798812455000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_cn:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_cn:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_vn:yt_video": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [
     [
@@ -1761,10 +1763,10 @@
      1798771165000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_vn:yt_short": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [
     [
@@ -1772,24 +1774,24 @@
      1798812553000
     ]
    ],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_vn:yt_live": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   },
   "laoma_vn:yt_post": {
-   "lastOk": 1798839044277,
+   "lastOk": 1798840845459,
    "coverFrom": 0,
    "gaps": [],
-   "lastTry": 1798839044277
+   "lastTry": 1798840845459
   }
  },
  "fans": {
   "david:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -1799,7 +1801,7 @@
    "who": "https://www.youtube.com/channel/UCxU5Jy5JoTtaZIUp4pK27Kw"
   },
   "david:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -1813,7 +1815,7 @@
    "who": "dmctrader_david"
   },
   "david:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -1899,7 +1901,7 @@
    "who": "dmctrader_david"
   },
   "fx:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -1973,7 +1975,7 @@
    "who": "https://www.youtube.com/@dmc-fx"
   },
   "fx:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -1999,7 +2001,7 @@
    "who": "crypto__fx_"
   },
   "fx:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798807082457,
@@ -2009,7 +2011,7 @@
    "who": "crypto__fx_"
   },
   "mojin:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2067,7 +2069,7 @@
    "who": "https://www.youtube.com/channel/UCjn3s4KI0_FbGI9T9LSjqag"
   },
   "mojin:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2081,7 +2083,7 @@
    "who": "mojun_crypto"
   },
   "mojin:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2099,7 +2101,7 @@
    "who": "mojun_crypto"
   },
   "chien:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2145,7 +2147,7 @@
    "who": "https://www.youtube.com/@dmctrader_chien"
   },
   "chien:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2159,7 +2161,7 @@
    "who": "dmc.chien"
   },
   "chien:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2173,7 +2175,7 @@
    "who": "dmc.chien"
   },
   "sheep:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2191,7 +2193,7 @@
    "who": "https://www.youtube.com/channel/UCMbBm8QKqJg-fqY6GcK068A"
   },
   "sheep:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798807082457,
@@ -2215,7 +2217,7 @@
    "who": "tradersheep777"
   },
   "tong:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2265,7 +2267,7 @@
    "who": "https://www.youtube.com/@tong-trader"
   },
   "tong:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2299,7 +2301,7 @@
    "who": "tong.trader"
   },
   "tong:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2317,7 +2319,7 @@
    "who": "tong.trader"
   },
   "wuyo:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2470,12 +2472,16 @@
     [
      1798839044277,
      688
+    ],
+    [
+     1798840845459,
+     689
     ]
    ],
    "who": "https://www.youtube.com/channel/UCcIYbHgyDHpozEuylj6YA3A"
   },
   "wuyo:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2493,7 +2499,7 @@
    "who": "wuyo.__"
   },
   "wuyo:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2723,7 +2729,7 @@
    "who": "wuyo.__"
   },
   "meng:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2757,7 +2763,7 @@
    "who": "https://www.youtube.com/channel/UCdoL1bWPuguuFgiGD9Ljnng"
   },
   "meng:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2791,7 +2797,7 @@
    "who": "cryptotradinglive"
   },
   "meng:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2845,7 +2851,7 @@
    "who": "cryptotradinglive"
   },
   "fly:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2859,7 +2865,7 @@
    "who": "https://www.youtube.com/@crypto_fly_snr"
   },
   "fly:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2877,7 +2883,7 @@
    "who": "zizp_qwq"
   },
   "fly:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2915,7 +2921,7 @@
    "who": "zizp_qwq"
   },
   "mike:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2937,7 +2943,7 @@
    "who": "https://www.youtube.com/channel/UCKixmD_tZmp25D1EC1LwVow"
   },
   "mike:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -2971,7 +2977,7 @@
    "who": "trader___mikearthur"
   },
   "mike:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3017,7 +3023,7 @@
    "who": "trader___mikearthur"
   },
   "ppmo:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3031,7 +3037,7 @@
    "who": "https://www.youtube.com/@ppmo_pumpummo"
   },
   "ppmo:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3061,7 +3067,7 @@
    "who": "ppmo_crypto"
   },
   "ppmo:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3071,7 +3077,7 @@
    "who": "ppmo_crypto"
   },
   "awei:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3085,7 +3091,7 @@
    "who": "https://www.youtube.com/@ppmo-awei"
   },
   "awei:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3115,7 +3121,7 @@
    "who": "ppmoawei_crypto"
   },
   "awei:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3125,7 +3131,7 @@
    "who": "ppmoawei_crypto"
   },
   "chris:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3147,7 +3153,7 @@
    "who": "https://www.youtube.com/@chris-01111"
   },
   "chris:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3173,7 +3179,7 @@
    "who": "ppmo_chris111"
   },
   "chris:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3183,7 +3189,7 @@
    "who": "ppmo_chris111"
   },
   "snorlax:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3193,7 +3199,7 @@
    "who": "https://www.youtube.com/@%E5%8A%A0%E5%AF%86%E5%8D%A1%E6%AF%94%E7%8D%B8-Snorlax"
   },
   "snorlax:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3207,7 +3213,7 @@
    "who": "snorlax.9967"
   },
   "snorlax:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798647172834,
@@ -3445,7 +3451,7 @@
    "who": "snorlax.7793"
   },
   "gouge:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798651468760,
@@ -3479,7 +3485,7 @@
    "who": "https://www.youtube.com/@gougetrading"
   },
   "gouge:tg": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798651468760,
@@ -3497,7 +3503,7 @@
    "who": "GouGeTradingRoom"
   },
   "gouge:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798651754117,
@@ -3507,7 +3513,7 @@
    "who": "gougetrading"
   },
   "kda:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798698807143,
@@ -3549,7 +3555,7 @@
    "who": "https://www.youtube.com/channel/UCxxzUKq0VSD8CJJVS7lh-vA"
   },
   "kda:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798698807143,
@@ -3563,7 +3569,7 @@
    "who": "kcrypto_8888"
   },
   "kda:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798698807143,
@@ -3581,7 +3587,7 @@
    "who": "kcrypto_8888"
   },
   "justin:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798698807143,
@@ -3639,7 +3645,7 @@
    "who": "https://www.youtube.com/@Crypto_Justin_BB"
   },
   "justin:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798698807143,
@@ -3657,7 +3663,7 @@
    "who": "crypto_justin_bb"
   },
   "justin:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798698807143,
@@ -3675,7 +3681,7 @@
    "who": "crypto_justin_bb"
   },
   "ttmax:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798698807143,
@@ -3685,7 +3691,7 @@
    "who": "ttmax_crypto"
   },
   "sniper:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798698807143,
@@ -3695,7 +3701,7 @@
    "who": "https://www.youtube.com/@SniperKingGT3RS"
   },
   "sniper:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798698807143,
@@ -3721,7 +3727,7 @@
    "who": "smc_sniperking"
   },
   "sniper:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798698807143,
@@ -3759,7 +3765,7 @@
    "who": "smc_sniperking"
   },
   "ttmax:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798699349166,
@@ -3777,7 +3783,7 @@
    "who": "__tt_max"
   },
   "weiting:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798699839964,
@@ -3803,7 +3809,7 @@
    "who": "https://www.youtube.com/@%E4%B8%8D%E8%A6%81%E5%94%AC%E5%81%89%E9%9C%86"
   },
   "weiting:ig": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798699839964,
@@ -3817,7 +3823,7 @@
    "who": "hu_momentum"
   },
   "weiting:th": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798699839964,
@@ -3839,7 +3845,7 @@
    "who": "hu_n7__"
   },
   "laoma_tw:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798745249094,
@@ -3857,7 +3863,7 @@
    "who": "https://www.youtube.com/channel/UC9ePnalN6vDNbgECj8GG17Q"
   },
   "laoma_cn:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798745249094,
@@ -3871,7 +3877,7 @@
    "who": "https://www.youtube.com/channel/UCT_AGsllhUYHvTM5kRSoACg"
   },
   "laoma_vn:yt": {
-   "last": 1798839044277,
+   "last": 1798840845459,
    "pts": [
     [
      1798745249094,
@@ -3883,13 +3889,26 @@
  },
  "items": [
   {
+   "a": "sheep",
+   "id": "DhqyEinvDL0",
+   "type": "ig_reel",
+   "t": 1798839416000,
+   "url": "https://www.instagram.com/p/DhqyEinvDL0/",
+   "title": "VCP是什麼？中學老師轉全職交易，用的突破五步驟 他兩年把 100 萬美元做到 1600 萬 選股、看形態、等買點、放止損、賣出，一次講完 你想在家上班當全職交易員嗎？留言告訴我 ",
+   "likes": 0,
+   "comments": 0,
+   "views": 0,
+   "statsAt": 1798840845459,
+   "thumb": 2
+  },
+  {
    "a": "david",
    "id": "gpnLbPc6KPA",
    "type": "yt_video",
    "t": 1798838051000,
    "url": "https://www.youtube.com/watch?v=gpnLbPc6KPA",
    "title": "比特幣賺一點就跑、賠了就凹！同樣十筆單，贏 8 筆的那個反而賠錢，跟只贏 2 筆的差三萬五 #比特幣 #股票 #新手",
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "statsAt": 1798839044277
@@ -3913,7 +3932,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/IbR0JSo3Yyk",
    "title": "買在反轉K還是虧？少等這一步! 反轉 K 出現後，下一根要越過它的高點，這次進場條件才成立。點下方相關影片看完整教學。教學示例，非投資建議#價格行為 #反轉K",
-   "views": 5,
+   "views": 6,
    "t": 1798837219000,
    "likes": 0,
    "comments": 0,
@@ -4322,7 +4341,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/Ca58otBhOvk",
    "title": "80%的交易者都在虧錢，因為你沒學會這三招 #加密貨幣 #交易技巧 #被動收入",
-   "views": 25,
+   "views": 38,
    "t": 1798819079000,
    "likes": 2,
    "comments": 1,
@@ -4421,7 +4440,7 @@
    "t": 1798818495000,
    "url": "https://www.instagram.com/p/DhqKPJxE3RS/",
    "title": "你的比特幣持倉均價是多少，留言告訴我",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "thumb": 2
   },
@@ -4627,7 +4646,7 @@
    "t": 1798814545000,
    "url": "https://www.youtube.com/watch?v=W_gqS69WY0g",
    "title": "為什麼巴菲特抄底沒事，你一抄底就爆倉？他買完又跌了兩成八！差別就在這件他沒做、你卻做了的事 #巴菲特 #抄底 #股票",
-   "views": 17,
+   "views": 25,
    "likes": 0,
    "comments": 0,
    "statsAt": 1798839044277
@@ -4694,7 +4713,7 @@
    "t": 1798814224000,
    "url": "https://www.youtube.com/watch?v=2qXwSliOFw8",
    "title": "連牛頓買股票都賠掉一大筆，你憑什麼覺得自己追得到？先賺到、賣掉、又追回去，這 3 步正在吃掉你的獲利 #股票 #飆股 #交易心理",
-   "views": 3,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "statsAt": 1798839044277
@@ -4730,7 +4749,7 @@
    "t": 1798814102000,
    "url": "https://www.youtube.com/watch?v=tdYBksBL6y0",
    "title": "為什麼你照均線買賣還是一直賠？站上就買、跌破就賣，照做 1,017 次只贏兩成！問題出在均線「本來就會慢」 #均線 #K線 #技術分析",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "statsAt": 1798839044277
@@ -5117,7 +5136,7 @@
    "views": 13,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798826449692
+   "statsAt": 1798840845459
   },
   {
    "a": "sheep",
@@ -5158,7 +5177,7 @@
    "t": 1798810459253,
    "likes": 5,
    "comments": 0,
-   "statsAt": 1798826449692,
+   "statsAt": 1798840845459,
    "views": 186,
    "dur": 9516000
   },
@@ -5236,9 +5255,9 @@
    "title": "狗狗幣 DOGE 2026 一整年走勢：ETF 上市那年，跌了快 6 成",
    "views": 34,
    "t": 1798810207000,
-   "likes": 1,
-   "comments": null,
-   "statsAt": 1798826449692
+   "likes": 2,
+   "comments": 0,
+   "statsAt": 1798840845459
   },
   {
    "a": "gouge",
@@ -5250,7 +5269,7 @@
    "t": 1798810202000,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798826449692
+   "statsAt": 1798840845459
   },
   {
    "a": "awei",
@@ -5311,7 +5330,7 @@
    "t": 1798809493077,
    "likes": 16,
    "comments": 0,
-   "statsAt": 1798826449692,
+   "statsAt": 1798840845459,
    "views": 462,
    "dur": 9181000
   },
@@ -5345,7 +5364,7 @@
    "views": 1,
    "likes": 0,
    "comments": 1,
-   "statsAt": 1798826449692
+   "statsAt": 1798840845459
   },
   {
    "a": "sniper",
@@ -5463,11 +5482,11 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/0C4zxkX-62k",
    "title": "90%的人都追錯開盤第一根！交易員怎麼做？｜3個步驟的SOP，搞定開盤進場",
-   "views": 1600,
+   "views": 1700,
    "t": 1798808434000,
-   "likes": 22,
+   "likes": 31,
    "comments": 0,
-   "statsAt": 1798826449692
+   "statsAt": 1798840845459
   },
   {
    "a": "wuyo",
@@ -5489,7 +5508,7 @@
    "t": 1798808412000,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798826449692
+   "statsAt": 1798840845459
   },
   {
    "a": "sheep",
@@ -5500,7 +5519,7 @@
    "t": 1798808301194,
    "likes": 9,
    "comments": 0,
-   "statsAt": 1798826449692,
+   "statsAt": 1798840845459,
    "views": 217,
    "dur": 4303000
   },
@@ -5895,7 +5914,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/TKiXEmJc8Yo",
    "title": "想在家上班當全職交易員？先看這位中學老師 #Shorts #全職交易 #交易員 #突破 #比特幣",
-   "views": 589,
+   "views": 644,
    "t": 1798804801000,
    "likes": 2,
    "comments": 0,
@@ -5950,8 +5969,8 @@
    "t": 1798803687000,
    "url": "https://www.instagram.com/p/Dhpt5pNTm2-/",
    "title": "VWAP＋EMA怎麼用？老是買在高點，先看懂這2條線 看到突破就追，買完馬上回檔，很多時候是因為沒看平均成交價。 VWAP 告訴你方向，EMA 9 告訴你時機。 進場分三步： 1.",
-   "likes": 17,
-   "comments": 7,
+   "likes": 18,
+   "comments": 8,
    "views": 343,
    "statsAt": 1798830048083,
    "thumb": 2
@@ -6266,7 +6285,7 @@
    "t": 1798800018000,
    "url": "https://www.youtube.com/watch?v=EHjkClx-3-g",
    "title": "比特幣越跌越補倉，為什麼最後還是賠？抄底、攤平、套牢怎麼辦，兩年 719 次實測算給你看",
-   "views": 71,
+   "views": 75,
    "likes": 4,
    "comments": 0,
    "statsAt": 1798839044277
@@ -6665,7 +6684,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/6rZlgy6sh7I",
    "title": "2027 第一天，1 分鐘複習新手 8 個名詞 🎉",
-   "views": 8,
+   "views": 9,
    "t": 1798797628000,
    "likes": 1,
    "comments": 0,
@@ -8354,7 +8373,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/DGYjhGlBoHU",
    "title": "RSI 過 70 就賣？比特幣那次又漲了 17%，難怪你常常賣太早 #shorts #RSI #比特幣",
-   "views": 82,
+   "views": 121,
    "t": 1798777952270,
    "likes": 0,
    "titleOk": 1,
@@ -9369,7 +9388,11 @@
    "views": 11,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798839044277
+   "statsAt": 1798839044277,
+   "v24": [
+    11,
+    24
+   ]
   },
   {
    "a": "david",
@@ -9392,8 +9415,8 @@
    "views": 663,
    "t": 1798752466000,
    "likes": 6,
-   "comments": 1,
-   "statsAt": 1798824643884,
+   "comments": null,
+   "statsAt": 1798840845459,
    "v24": [
     663,
     24
@@ -9419,7 +9442,7 @@
    "t": 1798750808000,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798824643884,
+   "statsAt": 1798840845459,
    "v24": [
     42,
     24
@@ -9435,7 +9458,7 @@
    "views": 11,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798824643884,
+   "statsAt": 1798840845459,
    "v24": [
     11,
     24.4
@@ -9451,7 +9474,7 @@
    "views": 7,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798824643884
+   "statsAt": 1798840845459
   },
   {
    "a": "sheep",
@@ -10457,7 +10480,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/epO2w1nfJG0",
    "title": "90%的人一回踩就買！交易員怎麼等？｜3根K線比一比，學會哪根才算守住",
-   "views": 742,
+   "views": 772,
    "t": 1798722027000,
    "likes": 16,
    "comments": 0,
@@ -10841,7 +10864,7 @@
    "t": 1798719842000,
    "url": "https://www.youtube.com/watch?v=75Ke3g3Yd8o",
    "title": "一天賠掉 32% 的教訓：他如何用「這 5 個問題」扭轉虧損",
-   "views": 70,
+   "views": 75,
    "likes": 7,
    "comments": 2,
    "statsAt": 1798830048083,
@@ -11597,7 +11620,7 @@
    "t": 1798711229000,
    "url": "https://www.youtube.com/watch?v=ElkbEUT1-Bk",
    "title": "合約爆倉怎麼避免？開幾倍之前，先算這一步",
-   "views": 26,
+   "views": 27,
    "likes": 1,
    "comments": 0,
    "statsAt": 1798824643884,
@@ -12639,7 +12662,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/ym58JLWibC0",
    "title": "五屆交易冠軍的MACD背離 五個步驟講完 #Shorts #MACD #背離 #技術分析 #比特幣",
-   "views": 235,
+   "views": 239,
    "t": 1798700409146,
    "likes": 2,
    "comments": 0,
@@ -13228,7 +13251,7 @@
    "t": 1798693931527,
    "likes": 14,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 213,
    "dur": 39180000,
    "v24": [
@@ -13264,9 +13287,9 @@
    "url": "https://www.youtube.com/watch?v=suBFF1-_NxI",
    "title": "左邊什麼都沒有，價格卻反彈？新手一次看懂真空區｜看不到的支撐壓力這樣框",
    "views": 180,
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "v24": [
     111,
     24
@@ -13408,7 +13431,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/MyHhhwSp-pg",
    "title": "K棒怎麼看？5 句口訣先存起來，影線看錯難怪你一直買在最高",
-   "views": 370,
+   "views": 449,
    "t": 1798691432896,
    "likes": 3,
    "comments": 0,
@@ -13824,7 +13847,7 @@
    "t": 1798689581004,
    "url": "https://www.youtube.com/watch?v=g709ShQe1l8",
    "title": "均線一碰就買，為什麼有時有用、有時一直被洗？先看線斜不斜",
-   "views": 86,
+   "views": 90,
    "likes": 4,
    "comments": 2,
    "statsAt": 1798824643884,
@@ -14455,7 +14478,7 @@
    "type": "yt_short",
    "url": "https://www.youtube.com/shorts/2vPBywiAISk",
    "title": "成交量怎麼看？5 句口訣先存起來，只看漲跌難怪你一直追高被套",
-   "views": 135,
+   "views": 137,
    "t": 1798675209000,
    "likes": 0,
    "comments": 0,
@@ -14679,7 +14702,7 @@
    "views": 106,
    "likes": 3,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "v24": [
     57,
     24.1
@@ -14895,7 +14918,7 @@
    "t": 1798648824302,
    "likes": 23,
    "comments": 1,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 572,
    "dur": 14545000,
    "v24": [
@@ -15015,8 +15038,8 @@
    "views": 120,
    "t": 1798646607143,
    "likes": 4,
-   "comments": null,
-   "statsAt": 1798817444544,
+   "comments": 0,
+   "statsAt": 1798840845459,
    "v24": [
     69,
     24.5
@@ -15052,7 +15075,7 @@
    "t": 1798643080662,
    "likes": 10,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 118,
    "dur": 13666000,
    "v24": [
@@ -15159,7 +15182,7 @@
    "t": 1798640260662,
    "likes": 13,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 709,
    "dur": 26009000,
    "v24": [
@@ -15176,7 +15199,7 @@
    "t": 1798640140662,
    "likes": 17,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 618,
    "dur": 7660000,
    "v24": [
@@ -15193,7 +15216,7 @@
    "t": 1798639960662,
    "likes": 14,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 373,
    "dur": 42248000,
    "v24": [
@@ -15210,7 +15233,7 @@
    "t": 1798639840662,
    "likes": 13,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 425,
    "dur": 12302000,
    "v24": [
@@ -15310,7 +15333,7 @@
    "views": 186,
    "likes": 4,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "v24": [
     57,
     24.1
@@ -15392,9 +15415,9 @@
    "t": 1798638088000,
    "url": "https://www.youtube.com/watch?v=MEN4dHGW4AA",
    "title": "賺一點就跑，後面卻大漲？均線 5、10、30 教你抱到最後｜新手教學 EP.07",
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 84,
    "v24": [
     69,
@@ -15434,7 +15457,7 @@
    "t": 1798637530662,
    "likes": 27,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 1400,
    "dur": 42714000,
    "v24": [
@@ -15542,7 +15565,7 @@
    "t": 1798635622000,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 485,
    "v24": [
     348,
@@ -15556,9 +15579,9 @@
    "url": "https://www.youtube.com/shorts/cKiD3QvDYeI",
    "title": "90%的人都追錯突破！交易員怎麼做？｜3個步驟的SOP，搞定突破進場",
    "t": 1798635611000,
-   "likes": 24,
-   "comments": 0,
-   "statsAt": 1798817444544,
+   "likes": 25,
+   "comments": null,
+   "statsAt": 1798840845459,
    "views": 1400,
    "v24": [
     1200,
@@ -15612,7 +15635,7 @@
    "t": 1798633930662,
    "likes": 42,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "dur": 14842000,
    "views": 732,
    "v24": [
@@ -15648,9 +15671,9 @@
    "t": 1798633093000,
    "url": "https://www.youtube.com/watch?v=oIKzlFRB9s4",
    "title": "交易其實沒那麼難！用「父子理論」搞懂均線，穩定獲利不是夢",
-   "likes": 9,
+   "likes": 11,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 338,
    "v24": [
     113,
@@ -15754,7 +15777,7 @@
    "t": 1798632454000,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 92,
    "v24": [
     71,
@@ -15796,7 +15819,7 @@
    "title": "方向看對了，為什麼還是沒賺到？進場前先找好目標｜ICT 2022 模型第 3 課",
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 53,
    "v24": [
     31,
@@ -15829,7 +15852,7 @@
    "t": 1798632026000,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 35,
    "v24": [
     11,
@@ -16181,8 +16204,8 @@
    "t": 1798626620000,
    "likes": 5,
    "comments": 0,
-   "statsAt": 1798817444544,
-   "views": 237,
+   "statsAt": 1798840845459,
+   "views": 238,
    "v24": [
     211,
     24
@@ -16262,7 +16285,7 @@
    "views": 173,
    "likes": 4,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "v24": [
     67,
     24.2
@@ -16278,7 +16301,7 @@
    "t": 1798626039964,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "v24": [
     13,
     24.2
@@ -16294,7 +16317,7 @@
    "t": 1798626039964,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "v24": [
     171,
     24.2
@@ -16399,7 +16422,7 @@
    "t": 1798625007143,
    "likes": 7,
    "comments": 1,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "v24": [
     121,
     24.5
@@ -16431,7 +16454,7 @@
    "t": 1798624831000,
    "likes": 11,
    "comments": 3,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 853,
    "v24": [
     553,
@@ -16477,7 +16500,7 @@
    "title": "RSI 大家都會開，怎麼照 70、30 做還是賠？先看中間這條 50",
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 41,
    "v24": [
     35,
@@ -16615,7 +16638,7 @@
    "t": 1798623948000,
    "likes": 7,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 716,
    "v24": [
     582,
@@ -16630,9 +16653,9 @@
    "t": 1798623814000,
    "url": "https://www.youtube.com/watch?v=03CK6RpIJ1U",
    "title": "畫了一堆線，到底哪條才是重點？新手必學方框＋FIBO｜支撐壓力怎麼畫才對",
-   "likes": 7,
+   "likes": 8,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 453,
    "v24": [
     295,
@@ -16802,7 +16825,7 @@
    "t": 1798621220000,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 123,
    "v24": [
     87,
@@ -16876,9 +16899,9 @@
    "t": 1798620213662,
    "dur": 20917000,
    "rough": true,
-   "likes": 67,
+   "likes": 68,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 2500,
    "v24": [
     2600,
@@ -16986,7 +17009,7 @@
    "t": 1798617807143,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "v24": [
     31,
     25
@@ -17056,7 +17079,7 @@
    "likes": 1,
    "comments": 0,
    "views": 1,
-   "statsAt": 1798813842465,
+   "statsAt": 1798840845459,
    "thumb": 2,
    "v24": [
     1,
@@ -17073,7 +17096,7 @@
    "likes": 1,
    "comments": 0,
    "views": 2,
-   "statsAt": 1798813842465,
+   "statsAt": 1798840845459,
    "thumb": 2,
    "v24": [
     1,
@@ -17090,7 +17113,7 @@
    "likes": 1,
    "comments": 0,
    "views": 4,
-   "statsAt": 1798813842465,
+   "statsAt": 1798840845459,
    "thumb": 2,
    "v24": [
     4,
@@ -17243,8 +17266,8 @@
    "title": "MACD 交叉的時候，高手反而不進場。為什麼？ 因為你看到交叉，價格早就跑一段了。 高手會先看三件事： ① 是不是盤整？兩條線一直纏在一起，交叉大部分是假的，不要做 ② 位置對不對",
    "likes": 40,
    "comments": 6,
-   "views": 963,
-   "statsAt": 1798813842465,
+   "views": 981,
+   "statsAt": 1798840845459,
    "thumb": 2,
    "v24": [
     846,
@@ -17332,7 +17355,7 @@
    "t": 1798610411000,
    "likes": 11,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 321,
    "v24": [
     255,
@@ -17395,7 +17418,7 @@
    "title": "睡一覺就被掃出場？先看現在換誰接班｜ICT 2022 模型第 4 課",
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 43,
    "v24": [
     18,
@@ -17411,7 +17434,7 @@
    "t": 1798606741000,
    "likes": 3,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 256,
    "v24": [
     192,
@@ -17428,7 +17451,7 @@
    "t": 1798606713000,
    "likes": 1,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "v24": [
     33,
     26
@@ -17472,7 +17495,7 @@
    "rough": true,
    "likes": 11,
    "comments": 1,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 268,
    "v24": [
     269,
@@ -17541,7 +17564,7 @@
    "rough": true,
    "likes": 8,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 142,
    "v24": [
     140,
@@ -17573,7 +17596,7 @@
    "title": "為什麼你明明看對方向，還是一直止損？因為訂單塊框錯了，3步驟教你找到大戶的成本區｜訂單塊教學",
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 32,
    "v24": [
     17,
@@ -17742,7 +17765,7 @@
    "t": 1798603054000,
    "likes": 2,
    "comments": 0,
-   "statsAt": 1798817444544
+   "statsAt": 1798840845459
   },
   {
    "a": "justin",
@@ -17754,7 +17777,7 @@
    "views": 145,
    "likes": 4,
    "comments": 0,
-   "statsAt": 1798817444544
+   "statsAt": 1798840845459
   },
   {
    "a": "tong",
@@ -17799,7 +17822,7 @@
    "views": 154,
    "likes": 1,
    "comments": 1,
-   "statsAt": 1798817444544
+   "statsAt": 1798840845459
   },
   {
    "a": "david",
@@ -17977,8 +18000,8 @@
    "title": "跌破支撐又收回來，空單要怎麼處理？假跌破的看法和停損位置一次整理，收藏起來下次遇到對一次。 ① 跌破支撐 → 很多人跟著追空 ② 下一根收回支撐上面 → 空單的理由沒了，先撤 ③ ",
    "likes": 1,
    "comments": 0,
-   "views": 15,
-   "statsAt": 1798812049253,
+   "views": 16,
+   "statsAt": 1798840845459,
    "thumb": 2
   },
   {
@@ -18023,7 +18046,7 @@
    "likes": 2,
    "comments": 0,
    "views": 38,
-   "statsAt": 1798813842465,
+   "statsAt": 1798840845459,
    "thumb": 2
   },
   {
@@ -18080,7 +18103,7 @@
    "likes": 6,
    "comments": 0,
    "views": 44,
-   "statsAt": 1798813842465,
+   "statsAt": 1798840845459,
    "v24": [
     37,
     24.4
@@ -18147,7 +18170,7 @@
    "likes": 3,
    "comments": 0,
    "statsAt": 1798837251092,
-   "views": 256,
+   "views": 257,
    "v24": [
     91,
     24.5
@@ -18210,7 +18233,7 @@
    "views": 153,
    "likes": 6,
    "comments": 0,
-   "statsAt": 1798817444544
+   "statsAt": 1798840845459
   },
   {
    "a": "chien",
@@ -18286,7 +18309,7 @@
    "title": "為什麼你一停損它就漲？支撐壓力完整教學｜4 個條件找出真正重要的位置",
    "likes": 4,
    "comments": 0,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 108,
    "v24": [
     92,
@@ -18301,8 +18324,8 @@
    "title": "EMA 設 20 還是 200？你問錯問題了｜先看位置和方向，再調數字",
    "t": 1798588899662,
    "likes": 1,
-   "comments": 0,
-   "statsAt": 1798817444544,
+   "comments": null,
+   "statsAt": 1798840845459,
    "views": 111,
    "v24": [
     91,
@@ -18345,7 +18368,7 @@
    "t": 1798588818000,
    "likes": 14,
    "comments": 1,
-   "statsAt": 1798817444544,
+   "statsAt": 1798840845459,
    "views": 629,
    "v24": [
     433,
@@ -18362,7 +18385,7 @@
    "views": 52,
    "likes": 0,
    "comments": 0,
-   "statsAt": 1798817444544
+   "statsAt": 1798840845459
   },
   {
    "a": "chris",
@@ -19468,7 +19491,7 @@
    "likes": 3,
    "comments": 0,
    "statsAt": 1798768850416,
-   "views": 237
+   "views": 242
   },
   {
    "a": "david",
@@ -19555,7 +19578,7 @@
    "likes": 10,
    "comments": 3,
    "statsAt": 1798768850416,
-   "views": 588
+   "views": 591
   },
   {
    "a": "wuyo",
@@ -20408,7 +20431,7 @@
    "likes": 14,
    "comments": 1,
    "statsAt": 1798781442264,
-   "views": 541
+   "views": 546
   },
   {
    "a": "wuyo",
@@ -21261,7 +21284,7 @@
    "t": 1798383677000,
    "url": "https://www.youtube.com/watch?v=b3Hb7YXOf4s",
    "title": "線畫對了還是被止損？你可能太早進場",
-   "views": 149,
+   "views": 150,
    "likes": 6,
    "comments": 2,
    "statsAt": 1798828243097,
@@ -21469,7 +21492,7 @@
    "url": "https://www.youtube.com/shorts/QHrXspy4Ohc",
    "title": "看到長下影線就抄底？先記住這4句 #Shorts #裸K #k棒",
    "t": 1798370015000,
-   "views": 102,
+   "views": 103,
    "likes": 4,
    "comments": 0,
    "statsAt": 1798828243097
@@ -26898,7 +26921,7 @@
    "url": "https://www.youtube.com/post/UgkxaYyKtT1ddMa4cB1kg_XcKspQcTQWl7wZ",
    "title": "聖誕將至 準備了四個禮物來抽獎 預計在12/25當天直播抽獎!!! 請大家密切注意群組訊息~~~",
    "likes": 6,
-   "comments": 0
+   "comments": 1
   },
   {
    "a": "wuyo",
