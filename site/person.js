@@ -63,7 +63,7 @@ function card(i, usual) {
   if (first24(i)) main.append(el('p', 'pd', first24(i)));
   for (const [k, name] of SORT.slice(1)) {
     const c = el('div', by === k ? 'on' : '');
-    if (k !== 'views' || WATCHED.includes(i.type)) c.append(el('b', i[k] == null ? 'num na' : 'num', i[k] == null ? '–' : big(i[k])), el('span', '', name));
+    if (k !== 'views' || WATCHED.includes(i.type)) c.append(el('b', 'num', i[k] == null ? '–' : big(i[k])), el('span', '', name));
     nums.append(c);
   }
   row.append(thumb(i), main, nums);
@@ -80,7 +80,7 @@ function draw() {
   for (const t of WATCHED) { const v = month.filter(i => i.type === t && i.views != null).map(i => i.views); if (v.length >= 5) usual[t] = median(v); }
 
   const top = el('div', 'pt'), line = el('div', 'pl'), h = el('h2', '', acc.name), close = el('button', 'close', '關閉');
-  h.id = 'pname'; h.tabIndex = -1; h.autofocus = true; // 打開時不要讓「上一位」出現選取框
+  h.id = 'pname';
   close.onclick = () => box.close();
   line.append(h);
   const mates = data.accounts.filter(a => a.team === acc.team), at = mates.findIndex(a => a.id === acc.id);
@@ -91,27 +91,28 @@ function draw() {
     b.setAttribute('aria-label', `${step < 0 ? '上一位' : '下一位'}：${to.name}`);
     line.append(b);
   }
-  const range = el('div', 'seg'), chips = el('nav', 'chips');
+  line.append(close);
+  const range = el('div', 'seg'), sort = el('div', 'seg'), tools = el('div', 'po'), chips = el('nav', 'chips');
   for (const n of LIST_DAYS) range.append(button('pr-' + n, `${n} 天`, n === days, () => { days = n; }));
+  sort.append(el('span', '', '排序'));
+  for (const [k, name] of SORT) { const b = button('ps-' + k, name, k === by, () => { by = k; }); b.setAttribute('aria-label', k === 't' ? '依時間排序' : `依${name}數排序`); sort.append(b); }
   range.setAttribute('role', 'group'); range.setAttribute('aria-label', '選擇期間');
-  line.append(range, close);
+  sort.setAttribute('role', 'group'); sort.setAttribute('aria-label', '排序方式');
+  tools.append(range, sort);
   chips.setAttribute('aria-label', '篩選類型');
   for (const [id, name] of [['', '全部'], ...Object.entries(SHORT_NAME)]) {
     const n = all.filter(i => !id || i.type === id).length;
     if (!id || n) chips.append(button('pf-' + id, `${name} ${n}`, id === type, () => { type = id; }));
   }
-  top.append(line, chips);
+  top.append(line, tools, chips);
 
   const list = el('div'), sum = el('div', 'ps'), total = k => items.reduce((n, i) => n + (i[k] ?? 0), 0);
   list.id = 'plist';
-  // 欄名、合計和排序合在同一列，固定在最上面
-  for (const [k, name] of SORT) {
-    const v = k === 't' ? `${big(items.length)} 則` : big(total(k)), b = button('ps-' + k, '', k === by, () => { by = k; });
-    b.append(el('span', '', name), el('b', 'num', v));
-    b.setAttribute('aria-label', k === 't' ? `${v}，依時間排序` : `${name}合計 ${v}，依${name}數排序`);
-    sum.append(b);
+  for (const [name, v] of [['則數', items.length], ['觀看', total('views')], ['讚', total('likes')], ['留言', total('comments')]]) {
+    const c = el('div');
+    c.append(el('span', '', name), el('b', 'num', big(v)));
+    sum.append(c);
   }
-  sum.setAttribute('role', 'group'); sum.setAttribute('aria-label', '合計與排序');
   list.append(sum);
   let day = null;
   for (const i of items) {
