@@ -60,7 +60,7 @@ main.wrap{padding-top:10px;padding-bottom:40px}
 #alerts ul{list-style:none;margin:0;padding:0}#alerts li{display:grid;grid-template-columns:56px 1fr;gap:10px;align-items:start;padding:8px 0;font-size:15px}#alerts li+li{border-top:1px solid var(--line)}
 #alerts li>b{font-size:13px;line-height:24px;text-align:center;border-radius:5px;background:light-dark(#fdeeec,#3b2220);color:var(--miss)}
 #alerts .low{background:light-dark(#fdf3dc,#3a301a);color:light-dark(#7d5300,#f0c567)}#alerts .hit{background:light-dark(#e5f4ec,#1c3327);color:var(--up)}
-#alerts li button{font-weight:700;margin-right:8px;text-decoration:underline;text-decoration-color:var(--slot);text-underline-offset:4px}#alerts li small{color:var(--sub);font-size:13px;margin-right:8px}
+#alerts li button{font-weight:700;margin-right:8px;text-decoration:underline;text-decoration-color:var(--slot);text-underline-offset:4px}#alerts li>span{text-wrap:pretty}#alerts li small{color:var(--sub);font-size:13px;margin-right:8px}
 #alerts li a{display:block;color:var(--sub);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-underline-offset:3px}
 
 #alerts summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:14px;font-weight:700;color:var(--sub);border-top:1px solid var(--line)}#alerts [open] summary{display:none}#alerts details li:first-of-type{border-top:1px solid var(--line)}
@@ -187,7 +187,8 @@ body.curve #curves{display:grid;gap:14px}
 #curves .cg table{width:calc(100% - 36px);font-size:15px;margin:0 18px 16px}.cg th{color:var(--sub);font-weight:500}.cg th,.cg td{text-align:right;padding:7px 4px;border-top:1px solid var(--line)}.cg :is(th,td):first-child{text-align:left}
 
 @media(max-width:640px){
-.wrap{padding:0 10px}body>header .wrap{padding-top:12px;padding-bottom:10px}h1{font-size:26px;flex:1 1 100%}.teams button{padding:0 12px;font-size:15px}
+.wrap{padding:0 10px}body>header .wrap{padding-top:12px;padding-bottom:10px}h1{font-size:24px;flex:1 1 100%}
+.teams{flex:1 1 100%;display:grid;grid-template-columns:repeat(var(--t,3),minmax(0,1fr));gap:6px}.teams button{padding:0 2px;font-size:15px;background:color-mix(in srgb,var(--on) 9%,transparent)}
 .tools{margin-bottom:12px}#sub{font-size:13px;padding:6px 0}
 #alerts{grid-template-columns:1fr}#alerts>div{padding:12px}#alerts>div+div{border-left:0;border-top:1px solid var(--line)}.views{gap:18px}.views button{font-size:15px}
 #compare :is(th,td){padding:8px 10px}#compare th:first-child{padding-left:12px;border-right:1px solid var(--line)}#compare tr+tr button{font-size:15px}
@@ -354,6 +355,8 @@ function pickTeam() {
     return b;
   }));
   $('teams').hidden = SOLO;
+  // 手機版排成等寬格子：4 隊以內一排，更多就分兩排
+  $('teams').style.setProperty('--t', teams.length <= 4 ? teams.length : Math.min(4, Math.ceil(teams.length / 2)));
   $('teams').replaceChildren(...teams.map(name => {
     const b = el('button', '', name);
     b.id = 'team-' + name;

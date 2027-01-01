@@ -68,7 +68,7 @@ export function alerts(data, members, now) {
       if (recent.length >= 3 && before.length >= 3 && b >= 50 && a <= b / 2) add(acc, 'drop', 50 + (1 - a / b) * 40, `${name}${fair ? ' 24 小時' : '一般'}觀看從 ${b.toLocaleString()} 降到 ${a.toLocaleString()}`);
       // 發得不少但幾乎沒人看：前 2～15 天
       const two = between(15, 2);
-      if (two.length >= 5 && median(two) <= 20) add(acc, 'low', 40 - median(two), `${name}近兩週 ${two.length} 則，一般只有 ${median(two)} 次觀看`);
+      if (two.length >= 5 && median(two) <= 20) add(acc, 'low', 40 - median(two), `${name}近兩週 ${two.length} 則，一般 ${median(two)} 次觀看`);
       // 爆款：近 7 天某一支達到自己平常的 5 倍以上，每人只列最突出的一支
       const base = median(between(35, 1));
       const hit = seen.filter(i => dayOf(i.t) >= today - 7).sort((x, y) => y.views - x.views)[0];
