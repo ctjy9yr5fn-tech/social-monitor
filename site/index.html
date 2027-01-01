@@ -115,7 +115,7 @@ body.compare #compare{display:block}
 .detail h3{margin:0 0 4px;font-size:15px;font-weight:700}.detail p{margin:0}.detail p+a{display:inline-block}
 .detail ul{list-style:none;margin:0;padding:0}.detail li{display:flex;gap:14px;border-top:1px solid var(--line)}
 .detail time{flex:none;min-width:46px;padding:8px 0;color:var(--sub);font-variant-numeric:tabular-nums}
-.detail li div{flex:1;padding:8px 0}.detail small{display:block;font-size:14px;color:var(--sub)}.detail small :is(b,span){display:inline-block}.detail small b{color:var(--hot);font-size:16px;font-weight:900;margin-right:14px;font-variant-numeric:tabular-nums}
+.detail li div{flex:1;padding:8px 0}.detail small{display:block;font-size:14px;color:var(--sub)}.detail small :is(b,span){display:inline-block;margin-right:14px}.detail small b{color:var(--hot);font-weight:900;font-variant-numeric:tabular-nums}
 .detail a,.pi a{color:inherit;overflow-wrap:anywhere;text-underline-offset:3px;text-decoration-color:var(--slot)}
 footer{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--sub);font-size:14px;margin:12px 4px 18px}
 footer p{flex:1 1 100%;margin:0}footer span{display:flex;align-items:center;gap:6px}
@@ -187,6 +187,7 @@ body.curve #curves{display:grid;gap:14px}
 #curves .cg table{width:calc(100% - 36px);font-size:15px;margin:0 18px 16px}.cg th{color:var(--sub);font-weight:500}.cg th,.cg td{text-align:right;padding:7px 4px;border-top:1px solid var(--line)}.cg :is(th,td):first-child{text-align:left}
 
 @media(max-width:640px){
+.detail small{display:flex;flex-wrap:wrap;align-items:baseline}.detail small span{order:1}.detail small b{font-size:16px}
 .wrap{padding:0 10px}body>header .wrap{padding-top:12px;padding-bottom:10px}h1{font-size:24px;flex:1 1 100%}
 .teams{flex:0 0 calc(100% + 20px);margin:0 -10px;padding:0 10px;flex-wrap:nowrap;gap:2px;overflow-x:auto;scrollbar-width:none}.teams::-webkit-scrollbar{display:none}.teams button{flex:1 0 auto;padding:0 5px;font-size:14px}
 .tools{margin-bottom:12px}#sub{font-size:13px;padding:6px 0}
@@ -291,17 +292,15 @@ function detail(acc, type, c) {
       when = i.approx ? '時間約略' : `${i.rough ? '約 ' : ''}${hm(i.t)}–${now ? '直播中' : i.dur ? hm(i.t + i.dur) : '已結束'}`;
       a.textContent += zhHans(span);
     }
-    const body = el('div'), nums = [i.views != null && `觀看 ${num(i.views)}`, i.likes != null && `${like} ${i.likes}`, i.comments != null && `留言 ${i.comments}`].filter(Boolean);
-    const stats = [i.live && i.watching != null && `${i.watching} 人正在看`, first24(i)].filter(Boolean);
+    const body = el('div'), stats = [i.live && i.watching != null && ['span', `${i.watching} 人正在看`], i.views != null && ['b', `觀看 ${num(i.views)}`], first24(i) && ['span', first24(i)], i.likes != null && ['b', `${like} ${i.likes}`], i.comments != null && ['b', `留言 ${i.comments}`]].filter(Boolean);
     if (ty_live(type) && !i.approx) {
       const f = data.fans?.[acc.id + ':yt'], gain = liveGain(f, i.t, i.live ? f?.last : i.t + (i.dur || 0));
-      if (gain != null) stats.push(`${i.live ? '開播到現在' : '直播期間'}訂閱 ${fanAbout(f) ? '約 ' : ''}${gain < 0 ? '−' : '+'}${Math.abs(gain)}`);
+      if (gain != null) stats.push(['span', `${i.live ? '開播到現在' : '直播期間'}訂閱 ${fanAbout(f) ? '約 ' : ''}${gain < 0 ? '−' : '+'}${Math.abs(gain)}`]);
     }
     body.append(a);
-    if (nums.length + stats.length) {
+    if (stats.length) {
       const line = el('small');
-      for (const n of nums) line.append(el('b', '', n));
-      line.append(el('span', '', stats.join('　')));
+      for (const [tag, text] of stats) line.append(el(tag, '', text));
       body.append(line);
     }
     li.append(el('time', '', when), body);
