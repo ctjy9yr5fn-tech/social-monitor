@@ -20,7 +20,7 @@ export function drawAlerts(box, data, members, now, open) {
         link.href = a.item.url; link.target = '_blank'; link.rel = 'noopener';
         text.append(link);
       }
-      li.append(el('b', a.kind, KIND[a.kind]), text);
+      li.append(a.score === 0 && a.kind === 'stop' ? el('b', 'low', '未開始') : el('b', a.kind, KIND[a.kind]), text); // 0 分：從沒發布過的新頻道
       (a.kind === 'hit' && ul.children.length >= 3 ? others : ul).append(li);
     }
     c.append(h, list.length ? ul : el('p', '', none));

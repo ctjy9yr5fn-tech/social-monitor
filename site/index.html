@@ -22,6 +22,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #1d
 body.ice{--sun:#122f6e;--on:#e6f5ff}
 body.fluff{--sun:#ffb1c4}
 body.laoma{--sun:#56306b;--on:#fbf3ff;--w:92px;--fn:110px}
+body.sada{--sun:#8f2f1c;--on:#fff4ee;--w:92px;--fn:110px}
 body.noig footer span:is(:nth-of-type(2),:nth-of-type(3)){display:none}
 body.snipe{--sun:#4a5527;--on:#f7f6e8;--w:58px}
 body.gou{--sun:#0f6f63;--on:#f1fbf7;--w:62px;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
@@ -348,7 +349,7 @@ function pickTeam() {
   types = TYPES.filter(t => members.some(m => has(m, t)));
   document.body.style.setProperty('--n', types.length);
   simplify(team === '狗哥K大'); // 這一隊整頁用簡體字
-  document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff', 狗哥K大: 'gou', 狙擊戰隊: 'snipe', 鍾神老馬: 'laoma' }[team] || '';
+  document.body.className = { 冰凍戰隊: 'ice', 龐龐毛: 'fluff', 狗哥K大: 'gou', 狙擊戰隊: 'snipe', 鍾神老馬: 'laoma', 佐田王: 'sada' }[team] || '';
   document.body.classList.toggle('noig', !members.some(m => m.instagram));
   document.body.classList.add(view);
   if (!members.some(m => m.id === who)) who = members[0].id;
